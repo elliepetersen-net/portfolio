@@ -416,7 +416,7 @@ body {
     background: var(--paper);
     padding: 0 var(--space);
     border: 1px solid var(--line);
-    border-radius: var(--radius);
+    border-radius: 0;
     box-shadow: var(--shadow);
     container-type: inline-size;
 }
@@ -1096,9 +1096,8 @@ body.presentation .hero h1 {
     z-index: 8;
 }
 .grid-guide i {
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
-    border-left: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
-    border-right: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+    background: rgb(255 0 0 / 10%);
+    border: none;
 }
 body.show-grid .grid-guide {
     display: grid;

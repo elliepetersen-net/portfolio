@@ -206,8 +206,8 @@ function Footer() {
     );
 }
 function Canvas({ route }) {
-    const { settings, update } = useTheme(),
-        { inspect, toggleInspect, selectElement } = useStudio();
+    const { settings } = useTheme(),
+        { inspect, selectElement } = useStudio();
     function capture(e) {
         if (!inspect) return;
         const el = e.target.closest("[data-token]");
@@ -261,28 +261,6 @@ function Canvas({ route }) {
                     </span>{" "}
                     Workspace <span className="slash">/</span>{" "}
                     <strong>{route.title}</strong>
-                </div>
-                <div className="canvas-tools">
-                    <button
-                        type="button"
-                        className="grid-control"
-                        data-grid-toggle
-                        aria-pressed={settings.grid}
-                        aria-label="Toggle canvas grid"
-                        onClick={() => update({ grid: !settings.grid })}
-                    >
-                        ▦ Grid
-                    </button>
-                    <button
-                        type="button"
-                        className="grid-control"
-                        data-inspect-toggle
-                        aria-pressed={settings.inspect}
-                        aria-label="Toggle component inspection"
-                        onClick={toggleInspect}
-                    >
-                        ◇ Inspect
-                    </button>
                 </div>
             </div>
             <main
