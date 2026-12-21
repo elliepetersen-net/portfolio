@@ -45,7 +45,7 @@ function Header({ route }) {
                     to="/"
                     aria-label="Ellie Petersen home"
                 >
-                    e<span>.</span>
+                    <img src="/assets/brand/logo.png" alt="" />
                 </RouterLink>
                 <div className="brand-text">
                     <strong>Ellie Petersen</strong>
