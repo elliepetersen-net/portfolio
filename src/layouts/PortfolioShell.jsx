@@ -49,7 +49,7 @@ function Header({ route }) {
                 </RouterLink>
                 <div className="brand-text">
                     <strong>Ellie Petersen</strong>
-                    <span>Product design portfolio</span>
+                    <span>Senior Product Designer</span>
                 </div>
             </div>
             <div className="view-switch" role="group" aria-label="Viewing mode">
