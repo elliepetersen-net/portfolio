@@ -808,7 +808,7 @@ body.presentation .view-switch .presentation-switch-label {
 /* Signature portfolio: warm editorial paper, generous margins and artwork-led cards.
    Scoped to Presentation Mode; the workspace and inspector keep their own surfaces. */
 body.presentation {
-    --paper: var(--presentation-paper);
+    --paper: var(--portfolio-background-page);
     --ink: var(--presentation-ink);
     --muted: var(--presentation-muted);
     --line: var(--presentation-line);
