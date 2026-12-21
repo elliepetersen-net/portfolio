@@ -1,0 +1,189 @@
+/* Live CSS: a real-time window into the portfolio's token architecture. */
+#live-system.live-system {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+}
+#live-system .live-system-intro {
+    min-width: 0;
+}
+#live-system .live-system-intro h2 {
+    margin: 12px 0 20px;
+    line-height: 1.04;
+}
+#live-system .live-system-intro p {
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 49ch;
+    margin: 0;
+}
+#live-system .live-system-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 18px;
+}
+#live-system .live-system-actions .figma-button {
+    margin: 0;
+}
+.live-css {
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius) + 6px);
+    background: var(--paper);
+    color: var(--ink);
+    overflow: hidden;
+    box-shadow: none;
+}
+.live-css-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 17px;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+}
+.file-tab {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+.file-tab strong {
+    font: 600 13px var(--mono);
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+}
+.css-file-icon {
+    font: 600 13px var(--mono);
+    color: var(--accent);
+    border: 1px solid var(--line);
+    padding: 3px 4px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.live-code {
+    padding: 18px 20px;
+    background: var(--paper);
+    overflow: auto;
+}
+.live-code pre {
+    margin: 0;
+    font: 13px/1.85 var(--mono);
+    white-space: pre;
+    tab-size: 2;
+}
+.live-code code {
+    font: inherit;
+    color: var(--muted);
+}
+.live-code code .css-name {
+    color: var(--ink);
+}
+.live-code code .css-value {
+    color: var(--accent);
+    font-weight: 600;
+}
+.component-demo {
+    padding: 17px 20px 20px;
+    border-top: 1px solid var(--line);
+    background: var(--subtle-surface);
+    color: var(--ink);
+}
+.component-demo h3 {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+.preview-components {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--gap) / 2);
+    align-items: center;
+}
+#live-system .copy-status {
+    font-size: 12px;
+    color: var(--muted);
+    max-width: 100%;
+    padding: 0 20px;
+    min-height: 0;
+    margin: 0;
+}
+.copy-status:not(:empty) {
+    padding: 8px 20px !important;
+    border-top: 1px solid var(--line);
+}
+body:not(.presentation) #live-system.live-system {
+    background: var(--subtle-surface);
+    padding: var(--space);
+    border-radius: var(--radius);
+    margin-top: 12px;
+}
+body.presentation #live-system.live-system {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(28px, 5vw, 75px);
+    padding-top: clamp(50px, 7vw, 100px);
+    padding-bottom: clamp(50px, 7vw, 100px);
+}
+body.presentation #live-system.live-system h2 {
+    font-size: clamp(2.5rem, 4.7vw, 4.5rem);
+}
+body.presentation #live-system .live-css {
+    box-shadow: none;
+    border-color: var(--line);
+}
+body.presentation #live-system .live-code {
+    padding: 22px 24px;
+}
+@media (max-width: 950px) {
+    body.presentation #live-system.live-system {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+@media (max-width: 500px) {
+    #live-system .live-css-header {
+        padding: 10px;
+    }
+    .live-code,
+    body.presentation #live-system .live-code {
+        padding: 14px 12px;
+    }
+    .live-code pre {
+        font-size: 12px;
+    }
+    .component-demo {
+        padding: 13px;
+    }
+    .preview-components {
+        gap: 7px;
+    }
+    body:not(.presentation) #live-system.live-system {
+        padding: 12px;
+    }
+    #live-system .live-system-actions .figma-button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* The demo uses the exact same portfolio roles and component skin as the pages. */
+#live-system .live-system-intro .eyebrow {
+    color: var(--portfolio-text-heading);
+}
+#live-system .component-demo {
+    background: var(--portfolio-background-page);
+    color: var(--portfolio-text-heading);
+}
+#live-system .live-css-header {
+    background: var(--portfolio-background-page);
+    color: var(--portfolio-text-heading);
+}
+#live-system .copy-css {
+    flex-shrink: 0;
+}

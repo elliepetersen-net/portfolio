@@ -1,0 +1,201 @@
+/* User-owned portfolio / foundations: reusable component visuals. */
+.figma-portfolio,
+.portfolio-foundations,
+.portfolio-component-scope {
+    --figma-page: var(--portfolio-background-page, #e8ddd6);
+    --figma-card: var(--portfolio-surface-card, #cdc1bb);
+    --figma-heading: var(--portfolio-text-heading, #3d312a);
+    --figma-body: var(--portfolio-text-body, #786053);
+    --figma-action: var(--portfolio-action-primary, #3d312a);
+    --figma-action-text: var(--portfolio-text-on-action, #e8ddd6);
+    --figma-border: var(--portfolio-border-field, #cdc1bb);
+    --figma-gallery-surface: var(
+        --portfolio-control-gallery-surface,
+        #ffffffb2
+    );
+    --figma-comparison: var(--portfolio-surface-comparison-overlay, #0000001a);
+    --figma-radius: calc(var(--radius) + 2px);
+    --figma-font: "Clash Display", Arial, sans-serif;
+}
+:is(
+    .figma-portfolio,
+    .portfolio-foundations,
+    .portfolio-component-scope
+)[data-font="sans"] {
+    --figma-font: Arial, sans-serif;
+}
+:is(
+    .figma-portfolio,
+    .portfolio-foundations,
+    .portfolio-component-scope
+)[data-font="serif"] {
+    --figma-font: Georgia, serif;
+}
+:is(
+    .figma-portfolio,
+    .portfolio-foundations,
+    .portfolio-component-scope
+)[data-font="mono"] {
+    --figma-font: ui-monospace, monospace;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field
+    label {
+    font: 400 16px/23.52px var(--figma-font);
+    color: var(--portfolio-text-field-label);
+    margin: 0;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field
+    :is(input, textarea) {
+    font: 400 16px/23.52px var(--figma-font);
+    border: 1px solid var(--figma-border);
+    border-radius: var(--figma-radius);
+    background: transparent;
+    color: var(--figma-heading);
+    padding: 16px;
+    margin: 0;
+    width: 100%;
+    box-shadow: none;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field
+    input {
+    height: 57.52px;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field
+    textarea {
+    height: 260px;
+    resize: vertical;
+    min-height: 110px;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-field
+    :is(input, textarea)::placeholder {
+    color: var(--portfolio-text-placeholder);
+    opacity: 1;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-gallery-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--figma-radius);
+    border: 0;
+    background: var(--figma-gallery-surface);
+    color: var(--portfolio-control-gallery-icon);
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    :is(.portfolio-gallery-icon, .portfolio-linked-icon) {
+    display: block;
+    flex-shrink: 0;
+    background: currentColor;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .portfolio-gallery-icon {
+    width: 24px;
+    height: 24px;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .portfolio-linked-icon {
+    width: 16px;
+    height: 16px;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .portfolio-segmented {
+    display: inline-flex;
+    gap: 8px;
+    padding: 4px;
+    align-items: center;
+    border-radius: 26px;
+    background: var(--figma-comparison);
+    max-width: 100%;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .portfolio-segmented
+    button {
+    background: transparent;
+    border: 0;
+    border-radius: 22px;
+    padding: 10px 21.5px;
+    font:
+        500 16px/24px Arial,
+        sans-serif;
+    color: var(--figma-heading);
+    white-space: nowrap;
+    cursor: pointer;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .portfolio-segmented
+    button[aria-pressed="true"] {
+    background: #0000001f;
+}
+.portfolio-foundations .figma-navigation {
+    height: 94px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8.75%;
+    background: transparent;
+    border: 0;
+    gap: 24px;
+    z-index: 2;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 46px;
+    padding: 12px 24px;
+    font: 500 calc(14px * var(--scale))/21px var(--figma-font);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--figma-action-text);
+    background: var(--figma-action);
+    border: 0;
+    border-radius: var(--figma-radius);
+    width: max-content;
+    max-width: 100%;
+    text-decoration: none;
+    box-shadow: none;
+    cursor: pointer;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-linkedin {
+    width: 46px;
+    padding: 0;
+}
+.portfolio-foundations .figma-card-copy h2 {
+    font-size: calc(24px * var(--scale));
+    line-height: 1.35;
+}
+.portfolio-foundations .figma-card-copy p {
+    font-size: calc(16px * var(--scale));
+    line-height: 1.47;
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-button:hover {
+    filter: brightness(0.88);
+}
+:is(.figma-portfolio, .portfolio-foundations, .portfolio-component-scope)
+    .figma-button:focus-visible {
+    outline: 2px solid var(--portfolio-text-heading);
+    outline-offset: 3px;
+}

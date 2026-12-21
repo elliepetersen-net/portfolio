@@ -1,0 +1,27 @@
+.ellie-ui-button {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--paper);
+    color: var(--ink);
+    padding: 10px 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+.ellie-ui-button:hover {
+    border-color: var(--accent);
+}
+.ellie-ui-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+.ellie-ui-button.primary {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+}

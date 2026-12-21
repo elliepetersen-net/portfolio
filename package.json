@@ -1,0 +1,29 @@
+{
+  "name": "ellie-petersen-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "npm run build --workspace @ellie/ui",
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run build --workspace @ellie/ui && vite build && vite build --config vite.ssr.config.js --ssr src/prerender.jsx && node scripts/prerender.mjs && node scripts/check-public.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "npm run test --workspace @ellie/ui && node --test tests/*.test.js && node scripts/project-map.mjs --check",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"packages/ellie-ui/src/**/*.css\"",
+    "docs:generate": "npm run build --workspace @ellie/ui && node scripts/project-map.mjs",
+    "docs:check": "npm run build --workspace @ellie/ui && node scripts/project-map.mjs --check"
+  },
+  "dependencies": {
+    "@ellie/ui": "1.0.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-router": "7.18.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "6.4.6"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@ellie/ui",
+  "version": "1.0.0",
+  "description": "Reusable React components and design tokens for the Ellie portfolio system",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  },
+  "scripts": {
+    "build": "vite build",
+    "test": "npm run build && npm pack --dry-run"
+  }
+}

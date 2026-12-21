@@ -1,0 +1,16 @@
+.ellie-ui-metric {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    border-radius: var(--radius);
+    padding: 19px;
+}
+.ellie-ui-metric b {
+    font-size: 36px;
+    letter-spacing: -0.05em;
+    color: var(--accent);
+    display: block;
+    line-height: 1.2;
+}
+.ellie-ui-metric span {
+    font-size: 14px;
+}

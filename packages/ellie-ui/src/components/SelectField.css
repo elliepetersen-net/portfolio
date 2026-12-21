@@ -1,0 +1,16 @@
+.ellie-ui-select-label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 7px;
+}
+.ellie-ui-select {
+    width: 100%;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px;
+    margin: 0 0 17px;
+    font: inherit;
+}

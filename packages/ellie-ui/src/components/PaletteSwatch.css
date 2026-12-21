@@ -1,0 +1,11 @@
+.ellie-ui-swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    background: var(--swatch) !important;
+}
+.ellie-ui-swatch[aria-pressed="true"] {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}

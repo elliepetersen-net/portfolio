@@ -1,0 +1,209 @@
+{
+  "formatVersion": 1,
+  "instructions": "AGENTS.md",
+  "routes": [
+    {
+      "id": "home",
+      "href": "/",
+      "label": "Overview"
+    },
+    {
+      "id": "dashboard",
+      "href": "/dashboard/",
+      "label": "Dashboard"
+    },
+    {
+      "id": "design-system",
+      "href": "/design-system/",
+      "label": "Design System"
+    },
+    {
+      "id": "lounge",
+      "href": "/lounge/",
+      "label": "Lounge"
+    },
+    {
+      "id": "system",
+      "href": "/system/",
+      "label": "Ellie UI"
+    },
+    {
+      "id": "about",
+      "href": "/about/",
+      "label": "About"
+    },
+    {
+      "id": "contact",
+      "href": "/contact/",
+      "label": "Contact"
+    }
+  ],
+  "staticProfile": "/profile/",
+  "package": "@ellie/ui",
+  "entry": "packages/ellie-ui/src/index.jsx",
+  "componentSource": "packages/ellie-ui/src/components/index.jsx",
+  "foundationsNode": "3:564",
+  "components": [
+    {
+      "name": "PortfolioButton",
+      "variants": [
+        {
+          "node": "3:646",
+          "exampleProps": {
+            "children": "View project"
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioField",
+      "variants": [
+        {
+          "node": "3:657",
+          "exampleProps": {
+            "id": "email",
+            "label": "Email"
+          }
+        },
+        {
+          "node": "3:662",
+          "exampleProps": {
+            "id": "message",
+            "label": "Message",
+            "multiline": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioGalleryArrow",
+      "variants": [
+        {
+          "node": "3:668",
+          "exampleProps": {
+            "direction": "Previous"
+          }
+        },
+        {
+          "node": "3:672",
+          "exampleProps": {
+            "direction": "Next"
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioLinkedInButton",
+      "variants": [
+        {
+          "node": "3:650",
+          "exampleProps": {
+            "href": "https://www.linkedin.com/in/petersenellie/",
+            "icon": "/assets/figma/52270475a2b467f1.svg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioNavigation",
+      "variants": [
+        {
+          "node": "3:640",
+          "exampleProps": {
+            "links": []
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioProjectCard",
+      "variants": [
+        {
+          "node": "3:683",
+          "exampleProps": {
+            "title": "Dashboard",
+            "href": "/dashboard/"
+          }
+        }
+      ]
+    },
+    {
+      "name": "PortfolioSegmentedControl",
+      "variants": [
+        {
+          "node": "5:626",
+          "exampleProps": {
+            "options": [
+              "Lounge",
+              "Dashboard"
+            ],
+            "value": 0
+          }
+        }
+      ]
+    }
+  ],
+  "colourSource": "packages/ellie-ui/src/theme/portfolio-foundations.js",
+  "colours": [
+    {
+      "role": "background/page",
+      "css": "--portfolio-background-page",
+      "signature": "#e8ddd6"
+    },
+    {
+      "role": "surface/card",
+      "css": "--portfolio-surface-card",
+      "signature": "#cdc1bb"
+    },
+    {
+      "role": "border/field",
+      "css": "--portfolio-border-field",
+      "signature": "#cdc1bb"
+    },
+    {
+      "role": "text/heading",
+      "css": "--portfolio-text-heading",
+      "signature": "#3d312a"
+    },
+    {
+      "role": "text/body",
+      "css": "--portfolio-text-body",
+      "signature": "#786053"
+    },
+    {
+      "role": "text/on-action",
+      "css": "--portfolio-text-on-action",
+      "signature": "#e8ddd6"
+    },
+    {
+      "role": "text/field-label",
+      "css": "--portfolio-text-field-label",
+      "signature": "#7c7069"
+    },
+    {
+      "role": "text/placeholder",
+      "css": "--portfolio-text-placeholder",
+      "signature": "#7c706999"
+    },
+    {
+      "role": "action/primary",
+      "css": "--portfolio-action-primary",
+      "signature": "#3d312a"
+    },
+    {
+      "role": "control/gallery-surface",
+      "css": "--portfolio-control-gallery-surface",
+      "signature": "#ffffffb2"
+    },
+    {
+      "role": "control/gallery-icon",
+      "css": "--portfolio-control-gallery-icon",
+      "signature": "#353738"
+    },
+    {
+      "role": "surface/comparison-overlay",
+      "css": "--portfolio-surface-comparison-overlay",
+      "signature": "#0000001a"
+    }
+  ]
+}

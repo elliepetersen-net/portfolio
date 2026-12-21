@@ -1,0 +1,22 @@
+.ellie-ui-heading:is(h1) {
+    font-size: clamp(52px, 7vw, 112px);
+    line-height: 0.96;
+    letter-spacing: -0.07em;
+    font-weight: 650;
+}
+.ellie-ui-heading:is(h1) em {
+    font-family: var(--serif);
+    font-weight: 400;
+    color: var(--accent);
+    letter-spacing: -0.055em;
+}
+.ellie-ui-heading:is(h2) {
+    font-size: clamp(32px, 4.4vw, 55px);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+}
+.ellie-ui-heading:is(h3) {
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}

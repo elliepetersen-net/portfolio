@@ -1,0 +1,17 @@
+.ellie-ui-toggle-group {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+.ellie-ui-toggle-group button {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 8px 10px;
+    font-size: 14px;
+}
+.ellie-ui-toggle-group button[aria-pressed="true"] {
+    border: 2px solid var(--accent);
+    font-weight: bold;
+}
