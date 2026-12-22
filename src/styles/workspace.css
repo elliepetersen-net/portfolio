@@ -413,7 +413,7 @@ body {
 .wrap {
     max-width: var(--canvas-width);
     margin: auto;
-    background: var(--paper);
+    background: var(--portfolio-background-page);
     padding: 0 var(--space);
     border: 1px solid var(--line);
     border-radius: 0;

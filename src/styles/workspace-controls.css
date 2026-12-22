@@ -85,9 +85,7 @@ body:not(.presentation)
     color: var(--chrome-text);
     background: transparent;
 }
-.properties .options button:hover {
-    background: var(--control-hover);
-}
+
 .properties .options button[aria-pressed="true"],
 .workspace-header .view-switch button[aria-pressed="true"] {
     background: var(--panel-bg);
@@ -120,7 +118,7 @@ body:not(.presentation)
     border-color: var(--chrome-line);
     background: var(--panel-bg);
 }
-.properties :is(select, .presentation-preview, .reset):hover {
+.properties :is(.presentation-preview, .reset):hover {
     background: var(--control-hover);
 }
 .properties .swatches {
@@ -215,8 +213,8 @@ body:not(.presentation) .canvas-bar {
     color: var(--chrome-text);
 }
 
-.radius-field:hover {
-    border-color: var(--chrome-line);
+.radius-field:hover:not(:focus-within) {
+    border-color: light-dark(#e6e6e6, #484848);
 }
 
 .radius-field:focus-within {
@@ -255,7 +253,7 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
 
 .properties select:hover {
     background-color: var(--panel-bg);
-    border-color: #b3b3b3;
+    border-color: light-dark(#c5c5c5, #555555);
 }
 
 .properties select:focus-visible {
@@ -317,4 +315,23 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
         color: #ffffff;
         font-size: 12px;
     }
+}
+/* Figma-style artboard name */
+
+body:not(.presentation) .canvas-bar {
+    margin-bottom: 6px;
+    padding: 0;
+    background: transparent;
+}
+
+.artboard-name {
+    font-family:
+        Inter,
+        -apple-system,
+        sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: light-dark(#0071c2, #80ccff);
 }

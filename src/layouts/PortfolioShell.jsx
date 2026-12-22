@@ -255,13 +255,9 @@ function Canvas({ route }) {
     return (
         <div className="workspace">
             <div className="canvas-bar">
-                <div>
-                    <span className="canvas-symbol" aria-hidden="true">
-                        ▧
-                    </span>{" "}
-                    Workspace <span className="slash">/</span>{" "}
-                    <strong>{route.title}</strong>
-                </div>
+                <span className="artboard-name">
+                    {route.title} · Ellie Petersen
+                </span>
             </div>
             <main
                 id="canvas"
