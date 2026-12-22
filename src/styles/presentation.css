@@ -12,9 +12,6 @@
     --gallery-gap: 45px;
     --project-border: 1px;
 }
-.presentation-switch-label {
-    display: none;
-}
 .footer-contact {
     display: none;
 }
@@ -97,41 +94,6 @@ body.presentation .presentation-nav a {
 }
 body.presentation .head-actions {
     display: none;
-}
-body.presentation .view-switch {
-    order: 5;
-    background: transparent;
-    border: 0;
-    padding: 0;
-    gap: 0;
-    box-shadow: none;
-}
-body.presentation .view-switch button[data-view="presentation"] {
-    display: none;
-}
-body.presentation .view-switch button[data-view="design"] {
-    padding: 9px 14px;
-    border: 1px solid var(--line);
-    border-radius: 100px;
-    font-size: 12px;
-    font-weight: 600;
-    background: var(--paper);
-    color: var(--ink);
-    box-shadow: none;
-    outline: 0;
-}
-body.presentation .view-switch button[data-view="design"]:hover {
-    background: var(--subtle-surface);
-    color: var(--brand-text);
-}
-body.presentation .view-switch button[data-view="design"] > span:first-child {
-    display: none;
-}
-body.presentation .design-switch-label {
-    display: none;
-}
-body.presentation .presentation-switch-label {
-    display: inline !important;
 }
 body.presentation .workspace {
     background: var(--paper);
@@ -709,13 +671,6 @@ body.presentation .reveal-in {
         margin: 0;
         padding: 8px 0 0;
     }
-    body.presentation .view-switch {
-        margin-left: auto;
-    }
-    body.presentation .view-switch button[data-view="design"] {
-        font-size: 11px;
-        padding: 7px 9px;
-    }
     body.presentation .wrap {
         --page-gutter: 20px;
     }
@@ -784,24 +739,11 @@ body.presentation .reveal-in {
 body.reduce-motion .reveal-in {
     animation: none;
 }
-.view-switch .design-switch-label {
-    font-size: 13px;
-    margin: 0;
-}
-body.presentation .view-switch .presentation-switch-label {
-    font-size: 13px;
-    margin: 0;
-}
 @media (max-width: 850px) {
     body:not(.presentation) .hero {
         margin: 0;
         padding: var(--space) min(var(--space), 5vw);
         border-radius: var(--radius);
-    }
-}
-@media (max-width: 620px) {
-    body.presentation .view-switch .presentation-switch-label {
-        font-size: 11px;
     }
 }
 
@@ -839,15 +781,6 @@ body.presentation .workspace-mark {
 body.presentation .brand-text strong {
     font-size: 16px;
     letter-spacing: -0.025em;
-}
-body.presentation .view-switch button[data-view="design"] {
-    border-radius: var(--radius);
-    background: transparent;
-    border-color: var(--line);
-}
-body.presentation .view-switch button[data-view="design"]:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
 }
 body.presentation .hero {
     padding-top: clamp(75px, 9.5vw, 145px);

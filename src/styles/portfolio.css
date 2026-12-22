@@ -4,7 +4,6 @@ header {
     top: 0;
     z-index: 10;
     background: var(--surface);
-    border-bottom: 1px solid var(--line);
 }
 .nav {
     max-width: 1440px;
@@ -68,7 +67,6 @@ nav a.active {
     grid-template-columns: 1.55fr 0.65fr;
     gap: 5%;
     align-items: end;
-    border-bottom: 1px solid var(--line);
 }
 .hero h1 {
     margin-top: 19px;
@@ -146,14 +144,8 @@ nav a.active {
     object-fit: contain;
     filter: drop-shadow(0 13px 15px #1f253526);
 }
-.cover.dashboard {
-    --cover: #e5e0f0;
-}
-.cover.ds {
-    --cover: #dce7d7;
-}
-.cover.lounge {
-    --cover: #f4dfce;
+.cover {
+    --cover: transparent;
 }
 .project.feature .cover {
     aspect-ratio: 1.5;
@@ -192,7 +184,6 @@ nav a.active {
 }
 footer {
     margin-top: 50px;
-    border-top: 1px solid var(--line);
     padding: 25px 0;
     color: var(--muted);
     font-size: 14px;
@@ -253,14 +244,8 @@ footer {
     object-fit: contain;
     filter: drop-shadow(0 12px 15px #0002);
 }
-.case-cover.dashboard {
-    --cover: #e5e0f0;
-}
-.case-cover.ds {
-    --cover: #dce7d7;
-}
-.case-cover.lounge {
-    --cover: #f4dfce;
+.case-cover {
+    --cover: transparent;
 }
 .case-body {
     display: grid;
@@ -278,7 +263,6 @@ footer {
 .toc a {
     display: block;
     padding: 10px 0;
-    border-bottom: 1px solid var(--line);
     font-size: 14px;
     color: var(--muted);
 }
@@ -291,7 +275,6 @@ article {
 article section {
     padding: 0 0 45px;
     margin: 0 0 40px;
-    border-bottom: 1px solid var(--line);
 }
 article h2 {
     font-size: 36px;
@@ -526,7 +509,6 @@ article figure {
     }
     .facts div {
         border-right: 0;
-        border-bottom: 1px solid var(--line);
     }
     .facts div:last-child {
         border: 0;
@@ -561,3 +543,4 @@ article figure {
         transition: none !important;
     }
 }
+/* Portfolio canvas typography */

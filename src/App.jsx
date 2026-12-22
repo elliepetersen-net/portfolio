@@ -13,7 +13,7 @@ function RouteScreen() {
 
 export default function App() {
     return (
-        <ThemeProvider>
+        <ThemeProvider applyToDocument={false}>
             <StudioProvider>
                 <Routes>
                     {routePaths.map(({ href }) => (
