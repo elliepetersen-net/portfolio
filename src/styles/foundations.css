@@ -15,7 +15,7 @@ body:not(.presentation) .wrap[data-page="system"] {
 body:not(.presentation) .wrap[data-page="system"] footer {
     margin-inline: var(--space);
 }
-body.presentation .figma-portfolio[data-route="system"] .portfolio-foundations {
+:is(body.presentation, div.workspace) .figma-portfolio[data-route="system"] .portfolio-foundations {
     max-width: 1568px;
     margin: 0 auto;
 }

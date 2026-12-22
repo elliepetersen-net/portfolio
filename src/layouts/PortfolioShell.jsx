@@ -1,8 +1,9 @@
 import System from "../pages/System.jsx";
 import React, { useEffect } from "react";
 import { Link as RouterLink, useLocation } from "react-router";
-import { Button, Heading, Link, useTheme, cx } from "@ellie/ui";
-import { RouterLink as PortfolioRouterLink } from "../components/RouterLink.jsx";
+import { useTheme, cx } from "@ellie/ui";
+import Icon from "../components/Icon.jsx";
+import ModeSwitch from "../components/ModeSwitch.jsx";
 import ReferenceCase from "../features/presentation/ReferenceCase.jsx";
 import {
     PresentationNavigation,
@@ -18,14 +19,8 @@ import {
     MeasurementOverlay,
 } from "../features/inspector/InspectionPanel.jsx";
 function Header({ route }) {
-    const {
-        settings,
-        toggleNav,
-        toggleProps,
-        changeView,
-        navExpanded,
-        propertiesExpanded,
-    } = useStudio();
+    const { toggleNav, toggleProps, navExpanded, propertiesExpanded } =
+        useStudio();
     return (
         <header className="workspace-header">
             <div className="brand">
@@ -38,7 +33,7 @@ function Header({ route }) {
                     aria-expanded={navExpanded}
                     onClick={toggleNav}
                 >
-                    ☰
+                    <Icon name="bars" size={20} />
                 </button>
                 <RouterLink
                     className="workspace-mark"
@@ -52,28 +47,7 @@ function Header({ route }) {
                     <span>Senior Product Designer</span>
                 </div>
             </div>
-            <div className="view-switch" role="group" aria-label="Viewing mode">
-                <button
-                    type="button"
-                    data-view="design"
-                    aria-pressed={settings.view === "design"}
-                    onClick={() => changeView("design")}
-                >
-                    <span aria-hidden="true">◫</span>{" "}
-                    <span className="design-switch-label">Design</span>
-                    <span className="presentation-switch-label">
-                        Open in Design Mode
-                    </span>
-                </button>
-                <button
-                    type="button"
-                    data-view="presentation"
-                    aria-pressed={settings.view === "presentation"}
-                    onClick={() => changeView("presentation")}
-                >
-                    <span aria-hidden="true">▷</span> Presentation
-                </button>
-            </div>
+            <ModeSwitch />
             <nav className="presentation-nav" aria-label="Portfolio navigation">
                 {navigation
                     .filter((x) => ["home", "about", "contact"].includes(x.id))
@@ -90,14 +64,6 @@ function Header({ route }) {
                     ))}
             </nav>
             <div className="head-actions">
-                <a
-                    className="resume-link"
-                    href="/assets/resume.pdf"
-                    target="_blank"
-                    rel="noopener"
-                >
-                    Résumé
-                </a>
                 <button
                     type="button"
                     id="properties-toggle"
@@ -107,7 +73,7 @@ function Header({ route }) {
                     aria-label="Toggle properties"
                     onClick={toggleProps}
                 >
-                    ⚙
+                    <Icon name="gear" size={20} />
                 </button>
             </div>
         </header>
@@ -123,7 +89,7 @@ function Sidebar({ route }) {
             aria-current={route.id === x.id ? "page" : undefined}
         >
             <span className="page-icon" aria-hidden="true">
-                {x.icon}
+                <Icon name={x.icon} size={14} />
             </span>
             {x.label}
         </RouterLink>
@@ -162,7 +128,9 @@ function Sidebar({ route }) {
                                 className="layer-link"
                                 onClick={closeNav}
                             >
-                                <span aria-hidden="true">⌗</span>
+                                <span className="page-icon" aria-hidden="true">
+                                    <Icon name="frame" size={14} />
+                                </span>
                                 {layer.title}
                             </RouterLink>
                         ))}
@@ -170,152 +138,156 @@ function Sidebar({ route }) {
                 )}
             </nav>
             <div className="sidebar-bottom">
+                <a href="/profile/">Portfolio summary</a>
                 <RouterLink to="/contact/">Get in touch</RouterLink>
                 <span>Lüneburg, Germany</span>
             </div>
         </aside>
     );
 }
-function Footer() {
-    return (
-        <footer>
-            <div className="footer-contact">
-                <div>
-                    <p>Have a project in mind?</p>
-                    <Heading>Let’s talk.</Heading>
-                </div>
-                <Button
-                    as={PortfolioRouterLink}
-                    href="/contact/"
-                    className="footer-cta"
-                >
-                    Get in touch
-                </Button>
-            </div>
-            <div className="footer-bottom">
-                <span>© 2026 Ellie Petersen · Lüneburg, Germany</span>
-                <a href="/profile/">Portfolio summary</a>
-                <Link as={PortfolioRouterLink} href="/system/">
-                    Explore the design system
-                </Link>
-                <a href="https://www.linkedin.com/in/petersenellie/">
-                    LinkedIn
-                </a>
-            </div>
-        </footer>
-    );
-}
-function Canvas({ route }) {
-    const { settings } = useTheme(),
-        { inspect, selectElement } = useStudio();
-    function capture(e) {
-        if (!inspect) return;
-        const el = e.target.closest("[data-token]");
-        if (el) {
-            e.preventDefault();
-            e.stopPropagation();
-            selectElement(el);
-        }
+
+const portfolioPages = {
+    home: PresentationHome,
+    about: PresentationAbout,
+    contact: PresentationContact,
+    system: System,
+    dashboard: ReferenceCase,
+    "design-system": ReferenceCase,
+    lounge: ReferenceCase,
+};
+
+// The reference case studies render a numbered desktop frame and a
+// responsive article. Only the article has the original section IDs.
+function scrollToLayer(hash) {
+    if (!hash) return window.scrollTo(0, 0);
+    let id = hash.slice(1);
+    try {
+        id = decodeURIComponent(id);
+    } catch {
+        return;
     }
-    function keyboard(e) {
-        if (!inspect || !["Enter", " "].includes(e.key)) return;
-        const el = e.target.closest("[data-token]");
-        if (el) {
-            e.preventDefault();
-            e.stopPropagation();
-            selectElement(el);
-        }
-    }
-    const Page = route.component;
-    useEffect(() => {
-        if (
-            settings.view !== "presentation" ||
-            settings.motion === "reduce" ||
-            matchMedia("(prefers-reduced-motion: reduce)").matches ||
-            !("IntersectionObserver" in window)
-        )
-            return;
-        const observer = new IntersectionObserver(
-            (entries) =>
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add("reveal-in");
-                        observer.unobserve(entry.target);
-                    }
-                }),
-            { threshold: 0.12 },
+    const match = /^section-(\d+)$/.exec(id);
+    if (match) {
+        const number = String(Number(match[1]) + 1).padStart(2, "0");
+        const frame = document.querySelector(
+            `#canvas .reference-case-frame > [data-name^="${number} - "]`,
         );
-        document
-            .querySelectorAll(
-                ".project,.case-cover,article figure,.photo-grid,.system-module",
+        if (frame?.getClientRects().length) return frame.scrollIntoView();
+    }
+    document.getElementById(id)?.scrollIntoView();
+}
+
+function PortfolioPage({ route, design }) {
+    const { settings, tokens } = useTheme();
+    const { inspect, selectElement } = useStudio();
+    const Page = portfolioPages[route.id] || route.component;
+
+    function capture(event) {
+        if (event.type === "keydown" && !["Enter", " "].includes(event.key))
+            return;
+        const target = event.target.closest("[data-token]");
+        if (!target || !event.currentTarget.contains(target)) return;
+        event.preventDefault();
+        event.stopPropagation();
+        selectElement(target);
+    }
+
+    // Give native elements in the exported Figma frames inspection targets.
+    const preview = React.useRef(null);
+    useEffect(() => {
+        if (!design || !inspect || !preview.current) return;
+        const targets = preview.current.querySelectorAll(
+            ".reference-case :is(h1,h2,h3,p,img,button,[data-name]):not([data-token])",
+        );
+        const added = [];
+        for (const element of targets) {
+            const tag = element.localName;
+            if (
+                tag === "div" &&
+                !element.parentElement.classList.contains(
+                    "reference-case-frame",
+                )
             )
-            .forEach((el) => observer.observe(el));
-        return () => observer.disconnect();
-    }, [settings.view, settings.motion]);
+                continue;
+            const label = element.dataset.name || tag;
+            element.dataset.token = "frame." + label;
+            const focusable =
+                !element.hasAttribute("tabindex") && tag !== "button";
+            if (focusable) element.tabIndex = 0;
+            added.push({ element, focusable });
+        }
+        return () => {
+            for (const { element, focusable } of added) {
+                delete element.dataset.token;
+                if (focusable) element.removeAttribute("tabindex");
+            }
+        };
+    }, [design, inspect, route.id, settings.font, settings.scale]);
+
     return (
-        <div className="workspace">
-            <div className="canvas-bar">
-                <span className="artboard-name">
-                    {route.title} · Ellie Petersen
-                </span>
-            </div>
+        <div
+            className="figma-portfolio"
+            ref={preview}
+            style={{
+                ...tokens,
+                colorScheme: settings.mode === "light" ? "light" : "dark",
+            }}
+            data-route={route.id}
+            data-font={settings.font}
+            data-width={settings.width}
+            data-signature={
+                settings.accent === "signature" &&
+                settings.mode === "light" &&
+                settings.intensity === "balanced"
+            }
+            onClickCapture={design && inspect ? capture : undefined}
+            onKeyDownCapture={design && inspect ? capture : undefined}
+        >
+            {!design && (
+                <>
+                    <a className="skip" href="#canvas">
+                        Skip to content
+                    </a>
+                    <ModeSwitch />
+                </>
+            )}
+            <PresentationNavigation route={route} />
             <main
                 id="canvas"
-                className="wrap"
-                data-page={route.id}
-                data-token="frame.canvas"
-                onClickCapture={capture}
-                onKeyDownCapture={keyboard}
+                data-page={design ? route.id : undefined}
+                data-token={design ? "frame.canvas" : undefined}
             >
                 <Page {...route.props} />
-                <Footer />
-                <GridGuide />
+                {design && <GridGuide />}
             </main>
-            <MeasurementOverlay />
         </div>
     );
 }
+
 export default function PortfolioShell({ route }) {
-    const { settings } = useTheme();
+    const { settings, tokens } = useTheme();
     const location = useLocation();
-    const PresentationPage = {
-        home: PresentationHome,
-        about: PresentationAbout,
-        contact: PresentationContact,
-        system: System,
-        dashboard: ReferenceCase,
-        "design-system": ReferenceCase,
-        lounge: ReferenceCase,
-    }[route.id];
+
     useEffect(() => {
-        const hash = decodeURIComponent(location.hash.slice(1));
-        requestAnimationFrame(() => {
-            if (hash) document.getElementById(hash)?.scrollIntoView();
-            else window.scrollTo(0, 0);
-        });
-    }, [location.pathname, location.hash]);
-    if (settings.view === "presentation" && PresentationPage)
+        const frame = requestAnimationFrame(() => scrollToLayer(location.hash));
+        return () => cancelAnimationFrame(frame);
+    }, [location.pathname, location.hash, location.key, settings.view]);
+
+    if (settings.view === "presentation") {
         return (
             <div
-                className="figma-portfolio"
-                data-route={route.id}
-                data-font={settings.font}
-                data-width={settings.width}
-                data-signature={
-                    settings.accent === "signature" &&
-                    settings.mode === "light" &&
-                    settings.intensity === "balanced"
-                }
+                className="presentation-background"
+                style={{
+                    backgroundColor: tokens["--portfolio-background-page"],
+                    minHeight: "100vh",
+                    width: "100%",
+                }}
             >
-                <a className="skip" href="#canvas">
-                    Skip to content
-                </a>
-                <PresentationNavigation route={route} />
-                <main id="canvas">
-                    <PresentationPage {...route.props} />
-                </main>
+                <PortfolioPage route={route} design={false} />
             </div>
         );
+    }
+
     return (
         <>
             <a className="skip" href="#canvas">
@@ -324,7 +296,20 @@ export default function PortfolioShell({ route }) {
             <Header route={route} />
             <Sidebar route={route} />
             <PropertiesPanel />
-            <Canvas route={route} />
+            <div className="workspace">
+                <div
+                    className="portfolio-artboard"
+                    style={{ "--canvas-width": tokens["--canvas-width"] }}
+                >
+                    <div className="canvas-bar">
+                        <span className="artboard-name">
+                            {route.title} · Ellie Petersen
+                        </span>
+                    </div>
+                    <PortfolioPage route={route} design />
+                </div>
+                <MeasurementOverlay />
+            </div>
         </>
     );
 }

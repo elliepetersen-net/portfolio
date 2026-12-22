@@ -39,7 +39,7 @@ body:not(.presentation)
     font-size: 12px;
     line-height: 18px;
     color: var(--chrome-text);
-    border-radius: 5px;
+    border-radius: 4px;
     text-decoration: none;
 }
 .workspace-sidebar .page-icon {
@@ -47,14 +47,18 @@ body:not(.presentation)
     font-size: 14px;
     width: 16px;
 }
-.workspace-sidebar .page-link.active {
+.workspace-sidebar .page-link.active,
+.workspace-sidebar .page-link.active:hover {
     border-left: 0;
-    background: var(--control-fill);
+    background: var(--tint);
     color: var(--chrome-text);
-    font-weight: 600;
+    font-weight: 400;
+}
+.workspace-sidebar .page-link.active .page-icon {
+    color: var(--chrome-text);
 }
 .workspace-sidebar :is(.page-link, .layer-link):hover {
-    background: var(--control-hover);
+    background: var(--control-fill);
 }
 .properties .setting {
     padding-block: 14px;
@@ -73,7 +77,8 @@ body:not(.presentation)
     background: var(--control-fill);
 }
 .properties .options button {
-    flex: 1 1 auto;
+    flex: 1 1 0;
+    min-width: 0;
     font-family: inherit;
     font-size: 12px;
     line-height: 16px;
@@ -86,8 +91,7 @@ body:not(.presentation)
     background: transparent;
 }
 
-.properties .options button[aria-pressed="true"],
-.workspace-header .view-switch button[aria-pressed="true"] {
+.properties .options button[aria-pressed="true"] {
     background: var(--panel-bg);
     color: var(--chrome-text);
     font-weight: 600;
@@ -95,10 +99,9 @@ body:not(.presentation)
     outline: none;
     box-shadow: 0 1px 2px #0000000d;
 }
-.workspace-header .view-switch {
-    background: var(--control-fill);
-    border-color: transparent;
-}
+/* Design and Presentation segmented control */
+
+/* Mobile */
 .properties select,
 .properties :is(.presentation-preview, .reset) {
     font: inherit;
@@ -334,4 +337,231 @@ body:not(.presentation) .canvas-bar {
     line-height: 16px;
     letter-spacing: 0;
     color: light-dark(#0071c2, #80ccff);
+}
+/* Workspace icon buttons */
+
+.workspace-header .icon-control {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.workspace-header .icon-control:hover {
+    background: var(--control-fill);
+}
+.workspace-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    mask-size: contain;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    -webkit-mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+}
+.workspace-sidebar .page-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    color: var(--chrome-muted);
+}
+/* Shared mode switch */
+
+.mode-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 3px;
+    height: 40px;
+    box-sizing: border-box;
+    background: light-dark(#f5f5f5, #323232);
+    border-radius: 8px;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+}
+
+.mode-switch button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 100%;
+    padding: 0 13px;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    color: light-dark(#171717, #ffffff);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.mode-switch button:hover {
+    background: light-dark(#ebebeb, #424242);
+}
+
+.mode-switch button[aria-pressed="true"] {
+    background: light-dark(#ffffff, #505050);
+    border-color: light-dark(#dedede, #626262);
+    box-shadow: 0 1px 3px #0000000d;
+}
+
+.mode-switch button:focus-visible {
+    outline: 2px solid #0071c2;
+    outline-offset: 2px;
+}
+
+.mode-switch .workspace-icon {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Design mode */
+
+.workspace-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    border-bottom: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+.workspace-header .brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+}
+
+.workspace-header .mode-switch {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    position: static;
+    transform: none;
+}
+
+.workspace-header .head-actions {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+}
+
+/* Presentation mode */
+
+.figma-portfolio > .mode-switch {
+    position: fixed;
+    top: 9px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    opacity: 0.65;
+    transition: opacity 200ms ease;
+    box-shadow:
+        0 3px 14px #352a221a,
+        0 0 0 1px #352a220d;
+}
+
+.figma-portfolio > .mode-switch:hover,
+.figma-portfolio > .mode-switch:focus-within {
+    opacity: 1;
+}
+
+@media (hover: none) {
+    .figma-portfolio > .mode-switch {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .figma-portfolio > .mode-switch {
+        transition: none;
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .mode-switch button {
+        padding: 0 9px;
+        font-size: 12px;
+    }
+
+    body.presentation .figma-portfolio .figma-navigation {
+        margin-top: 58px;
+    }
+}
+
+@media (max-width: 420px) {
+    .mode-switch .workspace-icon {
+        display: none;
+    }
+}
+/* Independent workspace appearance */
+
+body:not(.presentation) {
+    color-scheme: light;
+
+    --surface: #e9eaee;
+    --chrome: #ffffff;
+    --chrome-text: #171717;
+    --chrome-muted: #656565;
+    --chrome-line: #e5e5e5;
+
+    --accent: #0071c2;
+    --on-accent: #ffffff;
+    --tint: #e5f4ff;
+
+    --body: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --scale: 1;
+}
+
+/* Keep the mode switch independent in both views */
+
+.mode-switch {
+    color-scheme: light;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+}
+/* Workspace panel widths */
+
+body:not(.presentation) {
+    --left: 250px;
+    --right: 330px;
+}
+
+/* Tablet */
+
+@media (min-width: 851px) and (max-width: 1200px) {
+    body:not(.presentation) {
+        --left: 220px;
+    }
+
+    .workspace-sidebar {
+        width: var(--left);
+    }
 }

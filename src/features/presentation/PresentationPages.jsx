@@ -41,17 +41,7 @@ export function PresentationNavigation({ route }) {
             links={portfolioLinks}
             current={route.id}
             linkComponent={RouterLink}
-        >
-            <PortfolioButton
-                className="figma-mode-switch"
-                onClick={() => changeView("design")}
-                aria-label="Open in Design Mode"
-                title="Open in Design Mode"
-            >
-                <span aria-hidden="true">◫</span>
-                <span>Design mode</span>
-            </PortfolioButton>
-        </PortfolioNavigation>
+        ></PortfolioNavigation>
     );
 }
 export function PortfolioCard({ id }) {
