@@ -23,10 +23,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Welliba Design System components"
                             loading="eager"
-                            className="ref-123"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/DS2.png"
                         />
                     </div>
                 </div>
@@ -107,10 +107,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design audit process: Collect, Categorize and Compare"
                             loading="lazy"
-                            className="ref-136"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-audit.svg"
                         />
                     </div>
                 </div>
@@ -302,10 +302,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design system architecture"
                             loading="lazy"
-                            className="ref-178"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-architecture.svg"
                         />
                     </div>
                 </div>
@@ -371,14 +371,14 @@ export default function DesignSystemWellibaGmbH() {
                 <div
                     className="ref-191"
                     data-node-id="1:8330"
-                    data-name="Project artwork · Artwork"
+                    data-name="Design Token Architecture"
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-192"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-tokens.svg"
                         />
                     </div>
                 </div>

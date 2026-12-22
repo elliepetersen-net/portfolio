@@ -25,7 +25,7 @@
     overflow-wrap: anywhere;
     scroll-margin-top: 72px;
 }
-#canvas [data-flow] .reference-case-frame > div > :is(h1,h2,p,div,button) {
+#canvas [data-flow] .reference-case-frame > div > :is(h1, h2, p, div, button) {
     position: relative;
     inset: auto;
     translate: none;
@@ -40,7 +40,7 @@
     letter-spacing: normal;
     white-space: normal;
 }
-#canvas [data-flow] .reference-case-frame > div > :is(h1,h2) {
+#canvas [data-flow] .reference-case-frame > div > :is(h1, h2) {
     font-size: calc(clamp(23px, 3.1cqw, 30px) * var(--scale, 1));
     font-weight: 600;
     line-height: 1.19;
@@ -61,53 +61,117 @@
     padding-block: clamp(20px, 4cqw, 52px);
     max-width: 1060px;
 }
-#canvas [data-flow] .reference-case-frame > .ref-2 > :is(.ref-3,.ref-122) {
+#canvas [data-flow] .reference-case-frame > .ref-2 > :is(.ref-3, .ref-122) {
     order: 1;
     width: min(96%, 390px);
     align-self: center;
 }
 @container casePage (min-width: 740px) {
-    #canvas [data-flow] .reference-case-frame > .ref-2 {
+    /* Shared two-column layout */
+
+    #canvas [data-flow] .reference-case-frame > :is(.ref-2, .ref-134) {
         display: grid;
-        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         column-gap: 6%;
         align-content: center;
     }
-    #canvas [data-flow] .ref-2 > h1 { align-self: end; }
-    #canvas [data-flow] .reference-case-frame > .ref-2 > :is(.ref-3,.ref-122) {
+
+    /* Case study hero */
+
+    #canvas [data-flow] .ref-2 > h1 {
+        align-self: end;
+    }
+
+    #canvas [data-flow] .reference-case-frame > .ref-2 > :is(.ref-3, .ref-122) {
         grid-column: 2;
         grid-row: 1 / 3;
         justify-self: center;
     }
+
+    /* Discovery & Audit */
+
+    #canvas [data-flow] .reference-case-frame > .ref-134 > .ref-135 {
+        grid-column: 2;
+        grid-row: 1 / 5;
+        width: 100%;
+        align-self: center;
+        justify-self: center;
+        order: 0;
+    }
 }
 /* Preserve the native crop ratios of the three Figma image sheets. */
-#canvas [data-flow] .ref-3 { aspect-ratio: 32.43056 / 37.43056; }
-#canvas [data-flow] .ref-21 { aspect-ratio: 82.5 / 25.76389; }
-#canvas [data-flow] .ref-24 { aspect-ratio: 39.58333 / 46.45833; }
-#canvas [data-flow] .ref-54 { aspect-ratio: 82.5 / 63.125; }
-#canvas [data-flow] .ref-57 { aspect-ratio: 82.5 / 63.125; }
-#canvas [data-flow] .ref-72 { aspect-ratio: 47.22222 / 29.16667; }
-#canvas [data-flow] .ref-89 { aspect-ratio: 46.73611 / 62.77778; }
-#canvas [data-flow] .ref-120 { aspect-ratio: 100 / 37.56944; }
-#canvas [data-flow] .ref-122 { aspect-ratio: 39.58333 / 42.08333; }
-#canvas [data-flow] .ref-135 { aspect-ratio: 39.58333 / 20.55556; }
-#canvas [data-flow] .ref-177 { aspect-ratio: 82.5 / 61.04167; }
-#canvas [data-flow] .ref-191 { aspect-ratio: 82.5 / 21.31944; }
-#canvas [data-flow] .ref-214 { aspect-ratio: 82.5 / 53.19444; }
-#canvas [data-flow] .ref-219 { aspect-ratio: 100 / 37.5; }
-#canvas [data-flow] .ref-227 { aspect-ratio: 47.22222 / 29.16667; }
-#canvas [data-flow] .ref-291 { aspect-ratio: 82.5 / 46.38889; }
-#canvas [data-flow] .ref-359 { aspect-ratio: 39.58333 / 38.88889; }
-#canvas [data-flow] .ref-378 { aspect-ratio: 47.22222 / 29.16667; }
-#canvas [data-flow] .ref-397 { aspect-ratio: 100 / 37.56944; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-24,.ref-89,.ref-135,.ref-359) {
+#canvas [data-flow] .ref-3 {
+    aspect-ratio: 32.43056 / 37.43056;
+}
+#canvas [data-flow] .ref-21 {
+    aspect-ratio: 82.5 / 25.76389;
+}
+#canvas [data-flow] .ref-24 {
+    aspect-ratio: 39.58333 / 46.45833;
+}
+#canvas [data-flow] .ref-54 {
+    aspect-ratio: 82.5 / 63.125;
+}
+#canvas [data-flow] .ref-57 {
+    aspect-ratio: 82.5 / 63.125;
+}
+#canvas [data-flow] .ref-72 {
+    aspect-ratio: 47.22222 / 29.16667;
+}
+#canvas [data-flow] .ref-89 {
+    aspect-ratio: 46.73611 / 62.77778;
+}
+#canvas [data-flow] .ref-120 {
+    aspect-ratio: 100 / 37.56944;
+}
+#canvas [data-flow] .ref-122 {
+    aspect-ratio: 39.58333 / 42.08333;
+}
+#canvas [data-flow] .ref-135 {
+    aspect-ratio: 39.58333 / 20.55556;
+}
+#canvas [data-flow] .ref-177 {
+    aspect-ratio: 82.5 / 61.04167;
+}
+#canvas [data-flow] .ref-191 {
+    aspect-ratio: 82.5 / 21.31944;
+}
+#canvas [data-flow] .ref-214 {
+    aspect-ratio: 82.5 / 53.19444;
+}
+#canvas [data-flow] .ref-219 {
+    aspect-ratio: 100 / 37.5;
+}
+#canvas [data-flow] .ref-227 {
+    aspect-ratio: 47.22222 / 29.16667;
+}
+#canvas [data-flow] .ref-291 {
+    aspect-ratio: 82.5 / 46.38889;
+}
+#canvas [data-flow] .ref-359 {
+    aspect-ratio: 39.58333 / 38.88889;
+}
+#canvas [data-flow] .ref-378 {
+    aspect-ratio: 47.22222 / 29.16667;
+}
+#canvas [data-flow] .ref-397 {
+    aspect-ratio: 100 / 37.56944;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(.ref-24, .ref-89, .ref-135, .ref-359) {
     order: 5;
     width: min(100%, 520px);
     align-self: center;
 }
 #canvas [data-flow] .ref-23 > .ref-35,
-#canvas [data-flow] .ref-213 > .ref-216 { order: 6; text-align: center; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-239,.ref-319) {
+#canvas [data-flow] .ref-213 > .ref-216 {
+    order: 6;
+    text-align: center;
+}
+#canvas [data-flow] .reference-case-frame > div > :is(.ref-239, .ref-319) {
     align-self: center;
     width: 78.61111cqw;
     height: 60.13889cqw;
@@ -117,49 +181,161 @@
     height: 62.56944cqw;
 }
 /* Overview prose precedes each label and its value. */
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-10,.ref-13,.ref-16,.ref-130) {
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(.ref-10, .ref-13, .ref-16, .ref-130) {
     color: var(--figma-heading);
     font-weight: 600;
-    margin-top: .5em;
+    margin-top: 0.5em;
 }
-#canvas [data-flow] .ref-10 { order: 10; }
-#canvas [data-flow] .ref-11 { order: 11; }
-#canvas [data-flow] .ref-13 { order: 12; }
-#canvas [data-flow] .ref-15 { order: 13; }
-#canvas [data-flow] :is(.ref-16,.ref-130) { order: 14; }
-#canvas [data-flow] :is(.ref-18,.ref-131) { order: 15; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-11,.ref-15,.ref-18,.ref-131) { margin-top: -.8em; }
+#canvas [data-flow] .ref-10 {
+    order: 10;
+}
+#canvas [data-flow] .ref-11 {
+    order: 11;
+}
+#canvas [data-flow] .ref-13 {
+    order: 12;
+}
+#canvas [data-flow] .ref-15 {
+    order: 13;
+}
+#canvas [data-flow] :is(.ref-16, .ref-130) {
+    order: 14;
+}
+#canvas [data-flow] :is(.ref-18, .ref-131) {
+    order: 15;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(.ref-11, .ref-15, .ref-18, .ref-131) {
+    margin-top: -0.8em;
+}
 /* Pair headings with the descriptions originally drawn in separate columns. */
-#canvas [data-flow] :is(.ref-42,.ref-43,.ref-44,.ref-145,.ref-146,.ref-147,.ref-70,.ref-307) { display:none; }
-#canvas [data-flow] :is(.ref-45,.ref-148,.ref-207,.ref-77,.ref-109,.ref-382) {order:1}
-#canvas [data-flow] :is(.ref-48,.ref-151,.ref-210,.ref-82,.ref-113,.ref-384) {order:2}
-#canvas [data-flow] :is(.ref-46,.ref-149,.ref-208,.ref-78,.ref-110,.ref-386) {order:3}
-#canvas [data-flow] :is(.ref-49,.ref-152,.ref-211,.ref-83,.ref-114,.ref-388) {order:4}
-#canvas [data-flow] :is(.ref-47,.ref-150,.ref-209,.ref-79,.ref-111,.ref-390) {order:5}
-#canvas [data-flow] :is(.ref-50,.ref-153,.ref-212,.ref-81,.ref-115,.ref-392) {order:6}
-#canvas [data-flow] :is(.ref-80,.ref-112,.ref-383) {order:7}
-#canvas [data-flow] :is(.ref-84,.ref-116,.ref-396,.ref-385,.ref-387,.ref-389,.ref-391,.ref-393,.ref-394) {order:8}
-#canvas [data-flow] .reference-case-frame > :is(.ref-41,.ref-144,.ref-206,.ref-76,.ref-381) {
-    gap: .55em;
+#canvas
+    [data-flow]
+    :is(
+        .ref-42,
+        .ref-43,
+        .ref-44,
+        .ref-145,
+        .ref-146,
+        .ref-147,
+        .ref-70,
+        .ref-307
+    ) {
+    display: none;
+}
+#canvas
+    [data-flow]
+    :is(.ref-45, .ref-148, .ref-207, .ref-77, .ref-109, .ref-382) {
+    order: 1;
+}
+#canvas
+    [data-flow]
+    :is(.ref-48, .ref-151, .ref-210, .ref-82, .ref-113, .ref-384) {
+    order: 2;
+}
+#canvas
+    [data-flow]
+    :is(.ref-46, .ref-149, .ref-208, .ref-78, .ref-110, .ref-386) {
+    order: 3;
+}
+#canvas
+    [data-flow]
+    :is(.ref-49, .ref-152, .ref-211, .ref-83, .ref-114, .ref-388) {
+    order: 4;
+}
+#canvas
+    [data-flow]
+    :is(.ref-47, .ref-150, .ref-209, .ref-79, .ref-111, .ref-390) {
+    order: 5;
+}
+#canvas
+    [data-flow]
+    :is(.ref-50, .ref-153, .ref-212, .ref-81, .ref-115, .ref-392) {
+    order: 6;
+}
+#canvas [data-flow] :is(.ref-80, .ref-112, .ref-383) {
+    order: 7;
+}
+#canvas
+    [data-flow]
+    :is(
+        .ref-84,
+        .ref-116,
+        .ref-396,
+        .ref-385,
+        .ref-387,
+        .ref-389,
+        .ref-391,
+        .ref-393,
+        .ref-394
+    ) {
+    order: 8;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > :is(.ref-41, .ref-144, .ref-206, .ref-76, .ref-381) {
+    gap: 0.55em;
     padding: clamp(16px, 4cqw, 36px);
     background: var(--figma-card);
     border-radius: var(--figma-radius);
 }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-46,.ref-47,.ref-149,.ref-150,.ref-208,.ref-209,.ref-78,.ref-79,.ref-80,.ref-383) { margin-top: .85em; }
-#canvas [data-flow] .reference-case-frame > :is(.ref-108,.ref-395) {
-    display: grid;
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: .35em 1em;
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(
+        .ref-46,
+        .ref-47,
+        .ref-149,
+        .ref-150,
+        .ref-208,
+        .ref-209,
+        .ref-78,
+        .ref-79,
+        .ref-80,
+        .ref-383
+    ) {
+    margin-top: 0.85em;
 }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-109,.ref-110,.ref-111,.ref-112) {
+#canvas [data-flow] .reference-case-frame > :is(.ref-108, .ref-395) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35em 1em;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(.ref-109, .ref-110, .ref-111, .ref-112) {
     grid-row: 1;
     font-size: 1.8em;
     line-height: 1.2;
 }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-109,.ref-110) { grid-row: 1; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-113,.ref-114) { grid-row: 2; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-111,.ref-112) { grid-row: 3; margin-top:.6em; }
-#canvas [data-flow] .reference-case-frame > div > :is(.ref-115,.ref-116,.ref-396) { grid-row: 4; }
+#canvas [data-flow] .reference-case-frame > div > :is(.ref-109, .ref-110) {
+    grid-row: 1;
+}
+#canvas [data-flow] .reference-case-frame > div > :is(.ref-113, .ref-114) {
+    grid-row: 2;
+}
+#canvas [data-flow] .reference-case-frame > div > :is(.ref-111, .ref-112) {
+    grid-row: 3;
+    margin-top: 0.6em;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > div
+    > :is(.ref-115, .ref-116, .ref-396) {
+    grid-row: 4;
+}
 /* Controls remain touch sized even on a narrow phone. */
 #canvas [data-flow] .reference-case-frame > div > .reference-segment {
     align-self: center;
@@ -176,33 +352,60 @@
     white-space: normal;
 }
 #canvas [data-flow] .reference-case-frame > .ref-117 {
-    display:grid;
-    grid-template-columns: repeat(2, minmax(0,1fr));
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-#canvas [data-flow] .ref-117 > div { grid-row:1; grid-column:1/-1; }
+#canvas [data-flow] .ref-117 > div {
+    grid-row: 1;
+    grid-column: 1/-1;
+}
 #canvas [data-flow] .reference-case-frame > .ref-117 > button {
     width: 44px;
     height: 44px;
-    grid-row:2;
+    grid-row: 2;
     justify-self: start;
 }
-#canvas [data-flow] .reference-case-frame > .ref-117 > button:first-of-type { justify-self: end; }
-#canvas [data-flow] .reference-case-frame > .ref-193:has(details[open]) { min-height: 0; }
-#canvas [data-flow] .ref-194 :is(.ref-198,summary) {
+#canvas [data-flow] .reference-case-frame > .ref-117 > button:first-of-type {
+    justify-self: end;
+}
+#canvas [data-flow] .reference-case-frame > .ref-193:has(details[open]) {
+    min-height: 0;
+}
+#canvas [data-flow] .ref-194 :is(.ref-198, summary) {
     font: 600 1.2rem/1.35 var(--figma-font);
     padding-block: 14px;
 }
-#canvas [data-flow] .ref-194 :is(p,.ref-202) {
+#canvas [data-flow] .ref-194 :is(p, .ref-202) {
     font: 400 var(--reading)/1.52 var(--figma-font);
-    margin-bottom: .85em;
+    margin-bottom: 0.85em;
 }
-#canvas [data-flow] .figma-related { width:100%; }
+#canvas [data-flow] .figma-related {
+    width: 100%;
+}
 #canvas [data-flow] .reference-case-frame > div > div:has(> .ref-4) {
     flex-shrink: 0;
     max-width: 100%;
 }
-#canvas [data-flow] .reference-case-frame > :is(.ref-20,.ref-53,.ref-56,.ref-69,.ref-117,.ref-176,.ref-190,.ref-213,.ref-290) > div:has(> .ref-4) {
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > :is(
+        .ref-20,
+        .ref-53,
+        .ref-56,
+        .ref-69,
+        .ref-117,
+        .ref-176,
+        .ref-190,
+        .ref-213,
+        .ref-290
+    )
+    > div:has(> .ref-4) {
     width: 100%;
 }
-#canvas [data-flow] .ref-2 > h1 { margin: 0; }
-#canvas [data-flow] .ref-2 > p { align-self: start; }
+#canvas [data-flow] .ref-2 > h1 {
+    margin: 0;
+}
+#canvas [data-flow] .ref-2 > p {
+    align-self: start;
+}

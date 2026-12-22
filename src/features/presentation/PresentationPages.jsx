@@ -19,7 +19,7 @@ import { RouterLink } from "../../components/RouterLink.jsx";
 const asset = (name) => "/assets/figma/" + name;
 const artworks = {
     dashboard: "c4cca20896c803f3.png",
-    "design-system": "734bfa18b6a42a06.png",
+    "design-system": "DS.png",
     lounge: "a46256989e3f6a63.png",
 };
 const descriptions = {
