@@ -57,6 +57,7 @@ const accents = [
 ];
 export function PropertiesPanel() {
     const { settings, tokens, update, reset } = useTheme();
+    const [radiusInput, setRadiusInput] = React.useState(null);
     const { propertiesDrawer, closeProperties, changePanel, changeView } =
         useStudio();
     return (
@@ -227,21 +228,75 @@ export function PropertiesPanel() {
                                 ["narrow", "Narrow"],
                             ]}
                         />
-                        <Toggle
-                            name="radius"
-                            label="Corner radius"
-                            options={[
-                                ["0", "0"],
-                                ["6", "6"],
-                                ["24", "24"],
-                            ]}
-                        />
+                        <label htmlFor="corner-radius">Corner radius</label>
+                        <div className="radius-field">
+                            <svg
+                                width="16"
+                                height="16"
+                                viewBox="0 0 16 16"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.2"
+                                strokeLinecap="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M2 5V4Q2 2 4 2H5" />
+                                <path d="M11 2H12Q14 2 14 4V5" />
+                                <path d="M14 11V12Q14 14 12 14H11" />
+                                <path d="M5 14H4Q2 14 2 12V11" />
+                            </svg>
+                            <input
+                                id="corner-radius"
+                                type="number"
+                                min="0"
+                                max="64"
+                                step="1"
+                                value={radiusInput ?? settings.radius}
+                                onChange={(e) => {
+                                    const value = e.target.value;
+                                    setRadiusInput(value);
+
+                                    if (value !== "") {
+                                        const radius = Math.min(
+                                            64,
+                                            Math.max(0, Number(value)),
+                                        );
+                                        update({ radius: String(radius) });
+                                    }
+                                }}
+                                onBlur={(e) => {
+                                    const radius = Math.min(
+                                        64,
+                                        Math.max(
+                                            0,
+                                            Number(e.target.value) || 0,
+                                        ),
+                                    );
+                                    update({ radius: String(radius) });
+                                    setRadiusInput(null);
+                                }}
+                                onKeyDown={(e) => {
+                                    if (e.key === "Enter") {
+                                        e.currentTarget.blur();
+                                    }
+                                }}
+                            />
+                        </div>
                         <Toggle
                             name="shadow"
                             label="Shadows"
                             options={[
                                 ["off", "Off"],
                                 ["on", "On"],
+                            ]}
+                        />
+                    </Group>
+                    <Group title="Layout grid">
+                        <Toggle
+                            name="grid"
+                            options={[
+                                [false, "Hide grid"],
+                                [true, "Show grid"],
                             ]}
                         />
                     </Group>

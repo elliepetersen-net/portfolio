@@ -45,11 +45,11 @@ function Header({ route }) {
                     to="/"
                     aria-label="Ellie Petersen home"
                 >
-                    e<span>.</span>
+                    <img src="/assets/brand/logo.png" alt="" />
                 </RouterLink>
                 <div className="brand-text">
                     <strong>Ellie Petersen</strong>
-                    <span>Product design portfolio</span>
+                    <span>Senior Product Designer</span>
                 </div>
             </div>
             <div className="view-switch" role="group" aria-label="Viewing mode">
@@ -206,8 +206,8 @@ function Footer() {
     );
 }
 function Canvas({ route }) {
-    const { settings, update } = useTheme(),
-        { inspect, toggleInspect, selectElement } = useStudio();
+    const { settings } = useTheme(),
+        { inspect, selectElement } = useStudio();
     function capture(e) {
         if (!inspect) return;
         const el = e.target.closest("[data-token]");
@@ -255,35 +255,9 @@ function Canvas({ route }) {
     return (
         <div className="workspace">
             <div className="canvas-bar">
-                <div>
-                    <span className="canvas-symbol" aria-hidden="true">
-                        ▧
-                    </span>{" "}
-                    Workspace <span className="slash">/</span>{" "}
-                    <strong>{route.title}</strong>
-                </div>
-                <div className="canvas-tools">
-                    <button
-                        type="button"
-                        className="grid-control"
-                        data-grid-toggle
-                        aria-pressed={settings.grid}
-                        aria-label="Toggle canvas grid"
-                        onClick={() => update({ grid: !settings.grid })}
-                    >
-                        ▦ Grid
-                    </button>
-                    <button
-                        type="button"
-                        className="grid-control"
-                        data-inspect-toggle
-                        aria-pressed={settings.inspect}
-                        aria-label="Toggle component inspection"
-                        onClick={toggleInspect}
-                    >
-                        ◇ Inspect
-                    </button>
-                </div>
+                <span className="artboard-name">
+                    {route.title} · Ellie Petersen
+                </span>
             </div>
             <main
                 id="canvas"

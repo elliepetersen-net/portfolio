@@ -6,6 +6,7 @@ import "@ellie/ui/styles.css";
 import "./styles/base.css";
 import "./styles/portfolio.css";
 import "./styles/workspace.css";
+import "./styles/workspace-controls.css";
 import "./styles/presentation.css";
 import "./features/live-theme/live-theme.css";
 import "./features/presentation/figma-presentation.css";

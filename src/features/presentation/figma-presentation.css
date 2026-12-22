@@ -112,16 +112,7 @@ body.presentation .figma-portfolio .figma-navigation {
     bottom: 20px;
     right: 20px;
     z-index: 8;
-    background: var(--figma-action);
-    color: var(--figma-action-text);
-    border: 1px solid var(--figma-border);
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
     gap: 8px;
-    padding: 10px 14px;
-    font: 500 13px/1.5 var(--figma-font);
-    box-shadow: 0 3px 14px #00000018;
 }
 .figma-portfolio[data-route="home"] .figma-navigation {
     margin-bottom: -94px;
@@ -518,7 +509,6 @@ body.presentation .figma-live #live-system {
     .figma-mode-switch {
         bottom: 12px;
         right: 12px;
-        padding: 8px 12px;
     }
     .figma-contact {
         padding-bottom: 100px;

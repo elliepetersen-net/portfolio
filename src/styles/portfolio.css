@@ -177,7 +177,6 @@ nav a.active {
     font-size: clamp(26px, 3vw, 42px);
 }
 .band {
-    border-top: 1px solid var(--line);
     padding: 45px 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
