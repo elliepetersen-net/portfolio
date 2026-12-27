@@ -1,11 +1,24 @@
 export const projects = {
     dashboard: {
         id: "dashboard",
+        galleries: {
+            overview: {
+                type: "device",
+                images: [
+                    "dashboard-overview.webp",
+                    "dashboard-detail.webp",
+                    "dashboard-filter.webp",
+                    "dashboard-benchmark.webp",
+                    "dashboard-mobile.webp",
+                ],
+            },
+        },
         name: "Dashboard",
         subtitle: "Making employee data actionable",
         description:
             "An employer-facing dashboard that turns complex employee experience and psychometric data into actionable insights for managers.",
-        asset: "/assets/dashboard-cover.webp",
+        asset: "/assets/figma/dashboard-cover.svg",
+        mobileAsset: "/assets/dashboard-mobile.webp",
         theme: "dashboard",
         tag: "Enterprise analytics · B2B SaaS",
         team: "2 UX/UI Designers, 5 Frontend Developers, 1 User Tester",
@@ -14,6 +27,23 @@ export const projects = {
     },
     "design-system": {
         id: "design-system",
+        galleries: {
+            overview: {
+                type: "image",
+                includeOriginal: true,
+                images: [
+                    "ds-frame1.webp",
+                    "ds-frame2.webp",
+                    "ds-frame3.webp",
+                    "ds-frame4.webp",
+                ],
+            },
+            documentation: {
+                type: "device",
+                // Missing from public/assets at installation: "overview.webp", "details.webp", "mobile-home.webp"
+                images: ["Frame 1450.png"],
+            },
+        },
         name: "Design System",
         subtitle: "A shared language for product design",
         description:
@@ -27,11 +57,23 @@ export const projects = {
     },
     lounge: {
         id: "lounge",
+        galleries: {
+            overview: {
+                type: "device",
+                images: [
+                    "lounge-hub.webp",
+                    "lounge-activity.webp",
+                    "lounge-insights.webp",
+                    "lounge-mobile.webp",
+                ],
+            },
+        },
         name: "Lounge",
         subtitle: "Connecting insights with action",
         description:
             "An employee-facing experience hub that turns psychometric insights into opportunities for action and helps organisations understand and improve employee experience and wellbeing.",
         asset: "/assets/lounge-cover.webp",
+        mobileAsset: "/assets/lounge-mobile.webp",
         theme: "lounge",
         tag: "Employee experience · Mobile & web",
         team: "2 UX/UI Designers, 5 Frontend Developers, 1 User Tester",

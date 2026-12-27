@@ -1,12 +1,13 @@
 import React from "react";
 import { PresentationRelated } from "../PresentationPages.jsx";
 import {
-    SegmentedControl,
-    PortfolioGalleryArrow,
-    InteractiveArtwork,
+    DeviceComparison,
+    Gallery,
+    ProjectCover,
 } from "../ReferenceControls.jsx";
-const imgArrowLeft = "/assets/figma/80e6d816885ed1a9.svg";
-const imgArrowRight = "/assets/figma/648a0c54556d34dd.svg";
+import { projects } from "../../../data/projects.js";
+
+
 const imgPortfolioLogo = "/assets/figma/eddea64a489c1485.png";
 const imgDefault3 = "/assets/figma/306daea20eed788e.png";
 const imgVector = "/assets/figma/6bc8ad51d9ca9cdc.svg";
@@ -29,14 +30,7 @@ export default function LoungeWellibaGmbH() {
                     data-node-id="1:8383"
                     data-name="Image gallery item"
                 >
-                    <div className="ref-4">
-                        <img
-                            alt="Project artwork"
-                            loading="eager"
-                            className="ref-221"
-                            src={imgPortfolioLogo}
-                        />
-                    </div>
+                    <ProjectCover project={projects.lounge} className="ref-4" alt="Lounge home screen with employee activities and insights" loading="eager" />
                 </div>
                 <h1 className="ref-6" data-node-id="1:8384">
                     Lounge @ Welliba GmbH
@@ -106,37 +100,22 @@ export default function LoungeWellibaGmbH() {
                     their business priorities.
                 </p>
             </div>
-            <div
-                className="ref-69"
+            <DeviceComparison
                 data-node-id="1:8399"
-                data-name="Comparison"
-            >
-                <div
-                    className="ref-70"
-                    data-node-id="1:8400"
-                    data-name="Section surface"
-                />
-                <SegmentedControl
-                    className="ref-226"
-                    firstLabel="Old"
-                    secondLabel="New"
-                    group="0"
-                />
-                <div
-                    className="ref-227"
-                    data-node-id="1:8402"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-228"
-                            src={imgPortfolioLogo}
-                            group="0"
-                        />
-                    </div>
-                </div>
-            </div>
+                label="Lounge redesign"
+                options={[
+                    {
+                        label: "Old",
+                        src: "/assets/lounge-old.png",
+                        alt: "Original Lounge activities page",
+                    },
+                    {
+                        label: "New",
+                        src: "/assets/lounge-after.webp",
+                        alt: "Redesigned Lounge welcome screen",
+                    },
+                ]}
+            />
             <div
                 className="ref-229"
                 data-node-id="1:8405"
@@ -944,37 +923,22 @@ ization's needs, but the client made the final decision.`}</p>
                     results, and return to continue making progress.
                 </p>
             </div>
-            <div
-                className="ref-69"
+            <DeviceComparison
                 data-node-id="1:8620"
-                data-name="Comparison"
-            >
-                <div
-                    className="ref-70"
-                    data-node-id="1:8621"
-                    data-name="Section surface"
-                />
-                <SegmentedControl
-                    className="ref-377"
-                    firstLabel="Wireframe"
-                    secondLabel="High-fiedelity Design"
-                    group="1"
-                />
-                <div
-                    className="ref-378"
-                    data-node-id="1:8623"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-379"
-                            src={imgPortfolioLogo}
-                            group="1"
-                        />
-                    </div>
-                </div>
-            </div>
+                label="Lounge design process"
+                options={[
+                    {
+                        label: "Wireframe",
+                        src: "/assets/lounge-before.webp",
+                        alt: "Lounge activity hub wireframe",
+                    },
+                    {
+                        label: "High-fidelity Design",
+                        src: "/assets/lounge-hub.webp",
+                        alt: "Finished Lounge activity hub",
+                    },
+                ]}
+            />
             <div
                 className="ref-380"
                 data-node-id="1:8626"
@@ -1067,28 +1031,13 @@ ization's needs, but the client made the final decision.`}</p>
                     Flight Risk
                 </p>
             </div>
-            <div
-                className="ref-117"
+            <Gallery
+                name="overview"
                 data-node-id="1:8651"
                 data-name="Explore more"
-            >
-                <PortfolioGalleryArrow className="ref-118" />
-                <PortfolioGalleryArrow className="ref-119" direction="Next" />
-                <div
-                    className="ref-397"
-                    data-node-id="1:8654"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-398"
-                            src={imgPortfolioLogo}
-                            group="gallery"
-                        />
-                    </div>
-                </div>
-            </div>
+                frameClass="ref-397"
+                frameId="1:8654"
+             />
             <PresentationRelated id="lounge" />
         </div>
     );

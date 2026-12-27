@@ -249,7 +249,7 @@ export function PropertiesPanel() {
                                 id="corner-radius"
                                 type="number"
                                 min="0"
-                                max="64"
+                                max="40"
                                 step="1"
                                 value={radiusInput ?? settings.radius}
                                 onChange={(e) => {
@@ -258,7 +258,7 @@ export function PropertiesPanel() {
 
                                     if (value !== "") {
                                         const radius = Math.min(
-                                            64,
+                                            40,
                                             Math.max(0, Number(value)),
                                         );
                                         update({ radius: String(radius) });
@@ -266,7 +266,7 @@ export function PropertiesPanel() {
                                 }}
                                 onBlur={(e) => {
                                     const radius = Math.min(
-                                        64,
+                                        40,
                                         Math.max(
                                             0,
                                             Number(e.target.value) || 0,

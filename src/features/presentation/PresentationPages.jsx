@@ -11,6 +11,7 @@ import {
     PortfolioGalleryArrow,
 } from "@ellie/ui";
 import { projects, projectIds } from "../../data/projects.js";
+import { ProjectCover } from "./ReferenceControls.jsx";
 import { useStudio } from "../../layouts/StudioContext.jsx";
 import { LiveThemePanel } from "../live-theme/LiveThemePanel.jsx";
 import { ContactForm } from "../ContactForm.jsx";
@@ -18,8 +19,8 @@ import { RouterLink } from "../../components/RouterLink.jsx";
 
 const asset = (name) => "/assets/figma/" + name;
 const artworks = {
-    dashboard: "c4cca20896c803f3.png",
-    "design-system": "DS.png",
+    dashboard: "dashboard-cover.svg",
+    "design-system": "ds-cover.svg",
     lounge: "a46256989e3f6a63.png",
 };
 const descriptions = {
@@ -46,11 +47,18 @@ export function PresentationNavigation({ route }) {
 }
 export function PortfolioCard({ id }) {
     const p = projects[id];
+
     return (
         <PortfolioProjectCard
             title={p.name + " @ Welliba GmbH"}
             description={descriptions[id]}
-            artwork={asset(artworks[id])}
+            artwork={
+                p.mobileAsset ? (
+                    <ProjectCover project={p} />
+                ) : (
+                    asset(artworks[id])
+                )
+            }
             href={`/${id}/`}
             className={"figma-card-" + id}
             linkComponent={RouterLink}
@@ -239,10 +247,14 @@ export function PresentationRelated({ id }) {
                     .filter((x) => x !== id)
                     .map((x) => (
                         <RouterLink href={`/${x}/`} key={x}>
-                            <Image
+                            {projects[x].mobileAsset ? (
+                                <ProjectCover project={projects[x]} />
+                            ) : (
+                                <Image
                                 src={asset(artworks[x])}
                                 alt={projects[x].name + " preview"}
                             />
+                            )}
                             <Heading as="h3">
                                 {projects[x].name} @ Welliba GmbH
                             </Heading>

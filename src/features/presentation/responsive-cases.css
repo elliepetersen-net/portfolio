@@ -15,7 +15,7 @@
     height: auto;
     min-height: 0;
     width: calc(100% - 2 * var(--inset));
-    max-width: 880px;
+    max-width: 1060px;
     display: flex;
     flex-direction: column;
     gap: 1em;
@@ -115,9 +115,6 @@
 #canvas [data-flow] .ref-57 {
     aspect-ratio: 82.5 / 63.125;
 }
-#canvas [data-flow] .ref-72 {
-    aspect-ratio: 47.22222 / 29.16667;
-}
 #canvas [data-flow] .ref-89 {
     aspect-ratio: 46.73611 / 62.77778;
 }
@@ -142,17 +139,11 @@
 #canvas [data-flow] .ref-219 {
     aspect-ratio: 100 / 37.5;
 }
-#canvas [data-flow] .ref-227 {
-    aspect-ratio: 47.22222 / 29.16667;
-}
 #canvas [data-flow] .ref-291 {
     aspect-ratio: 82.5 / 46.38889;
 }
 #canvas [data-flow] .ref-359 {
     aspect-ratio: 39.58333 / 38.88889;
-}
-#canvas [data-flow] .ref-378 {
-    aspect-ratio: 47.22222 / 29.16667;
 }
 #canvas [data-flow] .ref-397 {
     aspect-ratio: 100 / 37.56944;
@@ -218,16 +209,7 @@
 /* Pair headings with the descriptions originally drawn in separate columns. */
 #canvas
     [data-flow]
-    :is(
-        .ref-42,
-        .ref-43,
-        .ref-44,
-        .ref-145,
-        .ref-146,
-        .ref-147,
-        .ref-70,
-        .ref-307
-    ) {
+    :is(.ref-42, .ref-43, .ref-44, .ref-145, .ref-146, .ref-147, .ref-307) {
     display: none;
 }
 #canvas
@@ -393,7 +375,6 @@
         .ref-20,
         .ref-53,
         .ref-56,
-        .ref-69,
         .ref-117,
         .ref-176,
         .ref-190,

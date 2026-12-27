@@ -1,12 +1,7 @@
 import React from "react";
 import { PresentationRelated } from "../PresentationPages.jsx";
-import {
-    PortfolioGalleryArrow,
-    InteractiveArtwork,
-    Accordion,
-} from "../ReferenceControls.jsx";
-const imgArrowLeft = "/assets/figma/80e6d816885ed1a9.svg";
-const imgArrowRight = "/assets/figma/648a0c54556d34dd.svg";
+import { Gallery, Accordion } from "../ReferenceControls.jsx";
+
 const imgPortfolioLogo = "/assets/figma/048cd3f74fd0b004.png";
 export default function DesignSystemWellibaGmbH() {
     return (
@@ -590,28 +585,7 @@ export default function DesignSystemWellibaGmbH() {
                     data-node-id="1:8359"
                 >{`This required balancing consistency with practical implementation priorities. I learned that evolving a live product doesn't always mean achieving consistency immediately, but making deliberate decisions about which improvements deliver the greatest value while managing the transition toward a more unified system.`}</p>
             </div>
-            <div
-                className="ref-117"
-                data-node-id="1:8360"
-                data-name="Explore more"
-            >
-                <PortfolioGalleryArrow className="ref-118" />
-                <PortfolioGalleryArrow className="ref-119" direction="Next" />
-                <div
-                    className="ref-219"
-                    data-node-id="1:8363"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-220"
-                            src={imgPortfolioLogo}
-                            group="gallery"
-                        />
-                    </div>
-                </div>
-            </div>
+            <Gallery name="documentation" />
             <PresentationRelated id="design-system" />
         </div>
     );
