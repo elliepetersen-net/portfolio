@@ -302,9 +302,7 @@ export default function PortfolioShell({ route }) {
                     style={{ "--canvas-width": tokens["--canvas-width"] }}
                 >
                     <div className="canvas-bar">
-                        <span className="artboard-name">
-                            {route.title} · Ellie Petersen
-                        </span>
+                        <span className="artboard-name">{route.title}</span>
                     </div>
                     <PortfolioPage route={route} design />
                 </div>

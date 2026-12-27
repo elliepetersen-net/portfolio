@@ -24,7 +24,9 @@ export function PortfolioProjectCard({
       data-figma-node="3:683"
     >
       <LinkComponent href={href} aria-label={"View " + title + " project"}>
-        <Image src={artwork} alt={title + " original project artwork"} />
+        {React.isValidElement(artwork) ? artwork : (
+          <Image src={artwork} alt={title + " original project artwork"} />
+        )}
       </LinkComponent>
       <div className="figma-card-copy">
         <Heading as="h2">{title}</Heading>

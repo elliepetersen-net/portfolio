@@ -1008,7 +1008,10 @@
     top: 34.48542cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-100 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-100 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1021,7 +1024,10 @@
     top: 40.6cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-101 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-101 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1034,7 +1040,10 @@
     top: 47.74514cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-102 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-102 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1047,7 +1056,10 @@
     top: 58.75833cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-103 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-103 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1060,7 +1072,10 @@
     top: 66.50556cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-104 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-104 {
     overflow-wrap: break-word;
     height: 15.83542cqw;
     font-style: normal;
@@ -1068,7 +1083,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-105 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-105 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -1079,7 +1097,10 @@
     top: 4.16667cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-106 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-106 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1090,7 +1111,10 @@
     top: 8.08819cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-107 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-107 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1101,7 +1125,10 @@
     top: 14.20278cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-108 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-108 {
     overflow-wrap: break-word;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -1112,7 +1139,10 @@
     text-align: center;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-109 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-109 {
     translate: -50% 0;
     position: absolute;
     line-height: 6.33333cqw;
@@ -1122,7 +1152,10 @@
     top: 4.16667cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-110 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-110 {
     translate: -50% 0;
     position: absolute;
     font-weight: 600;
@@ -1132,7 +1165,10 @@
     top: 4.16667cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-111 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-111 {
     translate: -50% 0;
     position: absolute;
     font-weight: 600;
@@ -1142,7 +1178,10 @@
     top: 4.16667cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-112 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-112 {
     translate: -50% 0;
     position: absolute;
     font-weight: 600;
@@ -1152,7 +1191,10 @@
     top: 4.16667cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-113 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-113 {
     translate: -50% 0;
     position: absolute;
     line-height: 2.8125cqw;
@@ -1162,7 +1204,10 @@
     top: 11.33264cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-114 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-114 {
     translate: -50% 0;
     position: absolute;
     line-height: 2.8125cqw;
@@ -1172,7 +1217,10 @@
     top: 11.33264cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-115 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-115 {
     translate: -50% 0;
     position: absolute;
     line-height: 2.8125cqw;
@@ -1182,7 +1230,10 @@
     top: 11.33264cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-116 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-116 {
     translate: -50% 0;
     position: absolute;
     line-height: 2.375cqw;
@@ -1192,13 +1243,19 @@
     top: 11.33264cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-117 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-117 {
     height: 55.03333cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-118 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-118 {
     position: absolute;
     background: var(--figma-gallery-surface, #ffffffb3);
     align-content: stretch;
@@ -1211,7 +1268,10 @@
     height: 3.05556cqw;
     top: 47.81111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-119 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-119 {
     position: absolute;
     background: var(--figma-gallery-surface, #ffffffb3);
     align-content: stretch;
@@ -1224,14 +1284,20 @@
     height: 3.05556cqw;
     top: 47.81111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-120 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-120 {
     position: absolute;
     height: 37.56944cqw;
     left: 0;
     top: 6.92917cqw;
     width: 100cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-121 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-121 {
     position: absolute;
     height: 436.14%;
     left: -48.25%;
@@ -1239,22 +1305,26 @@
     top: -203.55%;
     width: 255.58%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-122 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-122 {
     position: absolute;
     height: 42.08333cqw;
     left: 51.66667cqw;
     top: 1.04167cqw;
     width: 39.58333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-123 {
-    position: absolute;
-    height: 255.28%;
-    left: -419.47%;
-    max-width: none;
-    top: -0.5%;
-    width: 522.11%;
+.figma-portfolio .reference-case .case-hero-artwork {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-124 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-124 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1267,7 +1337,10 @@
     top: 14.36111cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-125 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-125 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1280,7 +1353,10 @@
     top: 23.34444cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-126 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-126 {
     overflow-wrap: break-word;
     height: 44.80694cqw;
     font-style: normal;
@@ -1288,7 +1364,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-127 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-127 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -1299,7 +1378,10 @@
     top: 6.94444cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-128 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-128 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1310,7 +1392,10 @@
     top: 10.86597cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-129 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-129 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1321,7 +1406,10 @@
     top: 20.24653cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-130 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-130 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -1332,7 +1420,10 @@
     top: 20.48403cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-131 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-131 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1343,7 +1434,10 @@
     top: 24.73958cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-132 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-132 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1354,7 +1448,10 @@
     top: 27.99375cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-133 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-133 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1365,20 +1462,29 @@
     top: 34.10833cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-134 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-134 {
     height: 27.99375cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-135 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-135 {
     position: absolute;
     height: 20.55556cqw;
     left: 51.66667cqw;
     top: 7.20694cqw;
     width: 39.58333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-136 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-136 {
     position: absolute;
     height: 522.64%;
     left: -421.58%;
@@ -1386,7 +1492,10 @@
     top: -300%;
     width: 522.11%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-137 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-137 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1399,7 +1508,10 @@
     top: 6.94444cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-138 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-138 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1412,7 +1524,10 @@
     top: 10.86597cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-139 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-139 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1425,7 +1540,10 @@
     top: 13.71389cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-140 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-140 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -1438,7 +1556,10 @@
     top: 21.46181cqw;
     width: 32.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-141 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-141 {
     overflow-wrap: break-word;
     height: 8.64792cqw;
     line-height: 1.63333cqw;
@@ -1449,7 +1570,10 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-142 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-142 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1457,7 +1581,10 @@
     top: 4.16667cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-143 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-143 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1465,13 +1592,19 @@
     top: 7.01458cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-144 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-144 {
     height: 30.20833cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-145 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-145 {
     position: absolute;
     background: var(--figma-card, #cdc1bb);
     height: 23.95833cqw;
@@ -1480,7 +1613,10 @@
     top: 2.08333cqw;
     width: 25.27778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-146 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-146 {
     position: absolute;
     background: var(--figma-card, #cdc1bb);
     height: 23.95833cqw;
@@ -1489,7 +1625,10 @@
     top: 2.08333cqw;
     width: 25.27778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-147 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-147 {
     position: absolute;
     background: var(--figma-card, #cdc1bb);
     height: 23.95833cqw;
@@ -1498,7 +1637,10 @@
     top: 2.08333cqw;
     width: 25.27778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-148 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-148 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1513,7 +1655,10 @@
     top: 4.30556cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-149 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-149 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1528,7 +1673,10 @@
     top: 4.30556cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-150 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-150 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1543,7 +1691,10 @@
     top: 4.30556cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-151 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-151 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1558,7 +1709,10 @@
     top: 10.75417cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-152 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-152 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1573,7 +1727,10 @@
     top: 10.75417cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-153 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-153 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -1588,7 +1745,10 @@
     top: 10.75417cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-154 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-154 {
     overflow-wrap: break-word;
     height: 49.49236cqw;
     font-style: normal;
@@ -1596,7 +1756,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-155 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-155 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -1607,7 +1770,10 @@
     top: 6.94444cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-156 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-156 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1618,7 +1784,10 @@
     top: 10.86597cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-157 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-157 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1629,7 +1798,10 @@
     top: 13.71389cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-158 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-158 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1640,7 +1812,10 @@
     top: 18.19583cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-159 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-159 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1651,7 +1826,10 @@
     top: 21.04375cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-160 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-160 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1663,7 +1841,10 @@
     letter-spacing: -0.01389cqw;
     width: 25.60625cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-161 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-161 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1674,7 +1855,10 @@
     top: 25.525cqw;
     width: 25.82778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-162 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-162 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1685,7 +1869,10 @@
     top: 28.825cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-163 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-163 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1696,7 +1883,10 @@
     top: 31.67292cqw;
     width: 24.12222cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-164 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-164 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1708,7 +1898,10 @@
     letter-spacing: -0.01389cqw;
     width: 27.52153cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-165 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-165 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1719,7 +1912,10 @@
     top: 36.60556cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-166 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-166 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1730,7 +1926,10 @@
     top: 39.45417cqw;
     width: 24.89167cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-167 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-167 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1741,7 +1940,10 @@
     top: 42.75417cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-168 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-168 {
     overflow-wrap: break-word;
     height: 26.8875cqw;
     line-height: 1.63333cqw;
@@ -1752,7 +1954,10 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-169 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-169 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1760,7 +1965,10 @@
     top: 0;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-170 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-170 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1768,7 +1976,10 @@
     top: 2.84792cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-171 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-171 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1776,7 +1987,10 @@
     top: 7.32917cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-172 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-172 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1784,7 +1998,10 @@
     top: 10.17778cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-173 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-173 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1792,7 +2009,10 @@
     top: 13.02639cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-174 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-174 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1800,7 +2020,10 @@
     top: 19.14028cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-175 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-175 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1808,20 +2031,29 @@
     top: 23.62153cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-176 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-176 {
     height: 65.20833cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-177 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-177 {
     position: absolute;
     height: 61.04167cqw;
     left: 8.75cqw;
     top: 4.18542cqw;
     width: 82.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-178 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-178 {
     position: absolute;
     height: 176%;
     left: -0.25%;
@@ -1829,7 +2061,10 @@
     top: -0.34%;
     width: 250.51%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-179 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-179 {
     overflow-wrap: break-word;
     height: 41.72222cqw;
     font-style: normal;
@@ -1839,7 +2074,10 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-180 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-180 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1848,7 +2086,10 @@
     top: 4.16667cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-181 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-181 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1857,7 +2098,10 @@
     top: 7.01528cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-182 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-182 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1866,7 +2110,10 @@
     top: 9.86389cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-183 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-183 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1875,7 +2122,10 @@
     top: 14.34514cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-184 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-184 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1884,7 +2134,10 @@
     top: 17.19306cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-185 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-185 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1893,7 +2146,10 @@
     top: 23.72569cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-186 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-186 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1902,7 +2158,10 @@
     top: 26.99167cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-187 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-187 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1911,7 +2170,10 @@
     top: 30.25764cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-188 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-188 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -1920,7 +2182,10 @@
     top: 33.52361cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-189 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-189 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -1929,20 +2194,29 @@
     top: 38.45625cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-190 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-190 {
     height: 29.67778cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-191 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-191 {
     position: absolute;
     height: 21.31944cqw;
     left: 8.75cqw;
     top: 4.19931cqw;
     width: 82.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-192 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-192 {
     position: absolute;
     height: 503.91%;
     left: -101.77%;
@@ -1950,13 +2224,19 @@
     top: -289.25%;
     width: 250.51%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-193 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-193 {
     height: 61.54722cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-194 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-194 {
     position: absolute;
     align-content: stretch;
     display: flex;
@@ -1966,7 +2246,10 @@
     top: 6.94444cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-195 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-195 {
     align-content: stretch;
     display: flex;
     flex-direction: column;
@@ -1975,7 +2258,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-196 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-196 {
     align-content: stretch;
     display: flex;
     flex-direction: column;
@@ -1985,7 +2271,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-197 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-197 {
     align-content: stretch;
     display: flex;
     gap: 0.83333cqw;
@@ -1994,7 +2283,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-198 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-198 {
     overflow-wrap: break-word;
     flex: 1 0 0;
     font-family: var(--figma-font);
@@ -2006,14 +2298,20 @@
     font-size: 1.94444cqw;
     color: var(--figma-heading, #3d312a);
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-199 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-199 {
     overflow: hidden;
     position: relative;
     flex-shrink: 0;
     width: 1.66667cqw;
     height: 1.66667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-200 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-200 {
     position: absolute;
     background: var(--figma-heading, #3d312a);
     height: 0.13889cqw;
@@ -2021,7 +2319,10 @@
     top: 0.76389cqw;
     width: 1.11111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-201 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-201 {
     align-content: stretch;
     display: flex;
     flex-direction: column;
@@ -2032,7 +2333,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-202 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-202 {
     overflow-wrap: break-word;
     font-family: Arial, sans-serif;
     font-weight: 400;
@@ -2045,18 +2349,27 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-203 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-203 {
     line-height: 1.63333cqw;
     margin-bottom: 1.21528cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-204 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-204 {
     background: var(--figma-card, #cdc1bb);
     height: 1px;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-205 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-205 {
     overflow-wrap: break-word;
     height: 17.15417cqw;
     font-style: normal;
@@ -2064,7 +2377,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-206 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-206 {
     overflow-wrap: break-word;
     height: 17.88611cqw;
     font-style: normal;
@@ -2072,7 +2388,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-207 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-207 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -2083,7 +2402,10 @@
     top: 4.16667cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-208 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-208 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -2094,7 +2416,10 @@
     top: 4.16667cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-209 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-209 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -2105,7 +2430,10 @@
     top: 4.16667cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-210 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-210 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2116,7 +2444,10 @@
     top: 8.08819cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-211 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-211 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2127,7 +2458,10 @@
     top: 8.08819cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-212 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-212 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2138,20 +2472,29 @@
     top: 8.08819cqw;
     width: 25.34722cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-213 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-213 {
     height: 64.40556cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-214 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-214 {
     position: absolute;
     height: 53.19444cqw;
     left: 8.75cqw;
     top: 4.18403cqw;
     width: 82.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-215 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-215 {
     position: absolute;
     height: 201.96%;
     left: -100.76%;
@@ -2159,7 +2502,10 @@
     top: -0.39%;
     width: 250.51%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-216 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-216 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -2174,7 +2520,10 @@
     top: 58.78056cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-217 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-217 {
     overflow-wrap: break-word;
     height: 30.59792cqw;
     font-style: normal;
@@ -2182,7 +2531,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-218 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-218 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2193,14 +2545,20 @@
     top: 21.53194cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-219 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-219 {
     position: absolute;
     height: 37.5cqw;
     left: 0;
     top: 6.95833cqw;
     width: 100cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-220 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-220 {
     position: absolute;
     height: 343.78%;
     left: -0.25%;
@@ -2208,7 +2566,10 @@
     top: -197.33%;
     width: 248%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-221 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-221 {
     position: absolute;
     height: 364.01%;
     left: -382.23%;
@@ -2216,7 +2577,10 @@
     top: -180.52%;
     width: 629.76%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-222 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-222 {
     overflow-wrap: break-word;
     height: 45.12153cqw;
     font-style: normal;
@@ -2224,7 +2588,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-223 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-223 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2235,7 +2602,10 @@
     top: 18.61319cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-224 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-224 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2246,7 +2616,10 @@
     top: 26.36042cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-225 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-225 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2257,7 +2630,10 @@
     top: 40.22222cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-226 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-226 {
     translate: -50% 0;
     position: absolute;
     background: var(--figma-comparison, #0000001a);
@@ -2271,14 +2647,20 @@
     border-radius: 1.80556cqw;
     top: 4.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-227 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-227 {
     position: absolute;
     height: 29.16667cqw;
     left: 26.38889cqw;
     top: 11.68403cqw;
     width: 47.22222cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-228 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-228 {
     position: absolute;
     height: 467.14%;
     left: -332.06%;
@@ -2286,7 +2668,10 @@
     top: -231.67%;
     width: 432.5%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-229 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-229 {
     overflow-wrap: break-word;
     height: 37.89097cqw;
     font-style: normal;
@@ -2294,7 +2679,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-230 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-230 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2305,7 +2693,10 @@
     top: 10.86597cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-231 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-231 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2316,7 +2707,10 @@
     top: 21.04375cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-232 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-232 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2327,7 +2721,10 @@
     top: 23.89236cqw;
     width: 73.91389cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-233 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-233 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2338,7 +2735,10 @@
     top: 25.525cqw;
     width: 76.38472cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-234 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-234 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2349,7 +2749,10 @@
     top: 27.15833cqw;
     width: 79.23611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-235 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-235 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2360,7 +2763,10 @@
     top: 32.09097cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-236 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-236 {
     overflow-wrap: break-word;
     height: 9.72083cqw;
     font-style: normal;
@@ -2368,7 +2774,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-237 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-237 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2379,13 +2788,19 @@
     top: 8.0875cqw;
     width: 53.95833cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-238 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-238 {
     height: 71.11111cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-239 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-239 {
     position: absolute;
     height: 60.13889cqw;
     left: 10.69444cqw;
@@ -2393,7 +2808,10 @@
     top: 5.49583cqw;
     width: 78.61111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-240 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-240 {
     translate: -50% 0;
     position: absolute;
     background: white;
@@ -2407,7 +2825,10 @@
     top: 0;
     width: 78.61111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-241 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-241 {
     translate: 0 -50%;
     position: absolute;
     height: 54.58333cqw;
@@ -2415,49 +2836,73 @@
     top: 50%;
     width: 0;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-242 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-242 {
     position: absolute;
     inset: 0 -0.03472cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-243 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-243 {
     display: block;
     max-width: none;
     width: 100%;
     height: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-244 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-244 {
     position: absolute;
     height: 0;
     left: 28.40278cqw;
     top: 12.08333cqw;
     width: 47.43056cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-245 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-245 {
     position: absolute;
     inset: -0.03472cqw 0;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-246 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-246 {
     position: absolute;
     height: 0;
     left: 28.40278cqw;
     top: 26.66667cqw;
     width: 47.43056cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-247 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-247 {
     position: absolute;
     height: 0;
     left: 28.40278cqw;
     top: 41.25cqw;
     width: 47.43056cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-248 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-248 {
     position: absolute;
     left: 8.05556cqw;
     width: 10.34722cqw;
     height: 10.34722cqw;
     top: 2.77778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-249 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-249 {
     position: absolute;
     background: #3b736c;
     left: 0;
@@ -2467,13 +2912,19 @@
     height: 10.34722cqw;
     top: 0;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-250 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-250 {
     position: absolute;
     display: contents;
     left: 0.55556cqw;
     top: 0.55556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-251 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-251 {
     position: absolute;
     left: -2.77778cqw;
     mask-mode: alpha;
@@ -2487,14 +2938,20 @@
     height: 15.83333cqw;
     top: 0.55556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-252 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-252 {
     position: absolute;
     inset: 0;
     overflow: hidden;
     pointer-events: none;
     border-radius: 0.27778cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-253 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-253 {
     position: absolute;
     height: 116.59%;
     left: -43.52%;
@@ -2502,7 +2959,10 @@
     top: -0.88%;
     width: 175%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-254 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-254 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -2518,7 +2978,10 @@
     top: 14.23611cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-255 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-255 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -2534,7 +2997,10 @@
     top: 16.73611cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-256 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-256 {
     overflow-wrap: break-word;
     position: absolute;
     align-content: stretch;
@@ -2548,7 +3014,10 @@
     top: 20.06944cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-257 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-257 {
     font-family: Arial, sans-serif;
     font-weight: 400;
     font-weight: 400;
@@ -2557,7 +3026,10 @@
     color: #545872;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-258 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-258 {
     flex: 1 0 0;
     font-family: Arial, sans-serif;
     font-weight: 700;
@@ -2567,14 +3039,20 @@
     color: #303453;
     text-align: right;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-259 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-259 {
     position: absolute;
     height: 0;
     left: 2.77778cqw;
     top: 22.29167cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-260 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-260 {
     overflow-wrap: break-word;
     position: absolute;
     align-content: stretch;
@@ -2588,14 +3066,20 @@
     top: 23.40278cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-261 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-261 {
     position: absolute;
     height: 0;
     left: 2.77778cqw;
     top: 25.625cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-262 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-262 {
     overflow-wrap: break-word;
     position: absolute;
     align-content: stretch;
@@ -2609,14 +3093,20 @@
     top: 26.73611cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-263 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-263 {
     position: absolute;
     height: 0;
     left: 2.77778cqw;
     top: 28.95833cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-264 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-264 {
     overflow-wrap: break-word;
     position: absolute;
     align-content: stretch;
@@ -2630,14 +3120,20 @@
     top: 30.06944cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-265 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-265 {
     position: absolute;
     height: 0;
     left: 2.77778cqw;
     top: 32.29167cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-266 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-266 {
     overflow-wrap: break-word;
     position: absolute;
     align-content: stretch;
@@ -2651,7 +3147,10 @@
     top: 33.40278cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-267 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-267 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -2666,21 +3165,33 @@
     width: 47.70833cqw;
     white-space: pre-wrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-268 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-268 {
     line-height: normal;
     margin-bottom: 0;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-269 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-269 {
     line-height: normal;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-270 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-270 {
     position: absolute;
     height: 10.13889cqw;
     left: 28.40278cqw;
     top: 14.30556cqw;
     width: 37.08333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-271 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-271 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -2695,7 +3206,10 @@
     text-transform: uppercase;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-272 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-272 {
     position: absolute;
     align-content: stretch;
     display: flex;
@@ -2705,13 +3219,19 @@
     left: 0;
     top: 3.125cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-273 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-273 {
     height: 1.96722cqw;
     position: relative;
     flex-shrink: 0;
     width: 1.57236cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-274 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-274 {
     position: absolute;
     display: block;
     inset: 0;
@@ -2719,7 +3239,10 @@
     width: 100%;
     height: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-275 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-275 {
     overflow-wrap: break-word;
     font-family: Arial, sans-serif;
     font-weight: 400;
@@ -2732,21 +3255,30 @@
     color: #545872;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-276 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-276 {
     position: absolute;
     height: 10.13889cqw;
     left: 28.40278cqw;
     top: 28.88889cqw;
     width: 32.43056cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-277 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-277 {
     position: absolute;
     height: 12.70833cqw;
     left: 28.40278cqw;
     top: 43.47222cqw;
     width: 38.26389cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-278 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-278 {
     overflow-wrap: break-word;
     font-family: Arial, sans-serif;
     font-weight: 700;
@@ -2759,20 +3291,29 @@
     color: #545872;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-279 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-279 {
     font-family: Arial, sans-serif;
     font-weight: 400;
     font-weight: 400;
     line-height: normal;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-280 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-280 {
     position: absolute;
     height: 9.375cqw;
     left: 2.77778cqw;
     top: 39.65278cqw;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-281 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-281 {
     position: absolute;
     background: #f0faf9;
     height: 9.375cqw;
@@ -2781,29 +3322,44 @@
     top: 0;
     width: 20.90278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-282 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-282 {
     position: absolute;
     inset: 18.22% 85.09% 70.37% 8.04%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-283 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-283 {
     position: absolute;
     display: flex;
     inset: 71.11% 8.07% 17.48% 85.05%;
     align-items: center;
     justify-content: center;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-284 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-284 {
     flex: none;
     height: 100cqh;
     rotate: 180deg;
     width: 100cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-285 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-285 {
     position: relative;
     width: 100%;
     height: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-286 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-286 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -2815,7 +3371,10 @@
     font-size: 0.90278cqw;
     color: #303453;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-287 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-287 {
     overflow-wrap: break-word;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2828,32 +3387,47 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-288 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-288 {
     position: absolute;
     left: 8.75cqw;
     top: 4.16667cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-289 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-289 {
     position: absolute;
     left: 8.75cqw;
     top: 8.64792cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-290 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-290 {
     height: 50.57292cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-291 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-291 {
     position: absolute;
     height: 46.38889cqw;
     left: 8.75cqw;
     top: 4.17222cqw;
     width: 82.5cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-292 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-292 {
     position: absolute;
     height: 293.71%;
     left: -140.57%;
@@ -2861,7 +3435,10 @@
     top: -0.45%;
     width: 247.56%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-293 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-293 {
     overflow-wrap: break-word;
     height: 36.82292cqw;
     font-style: normal;
@@ -2871,7 +3448,10 @@
     color: var(--figma-body, #786053);
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-294 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-294 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2880,7 +3460,10 @@
     top: 4.16667cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-295 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-295 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2889,7 +3472,10 @@
     top: 8.64792cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-296 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-296 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2898,7 +3484,10 @@
     top: 11.49653cqw;
     width: 49.25903cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-297 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-297 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2907,7 +3496,10 @@
     top: 13.12917cqw;
     width: 45.83125cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-298 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-298 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2916,7 +3508,10 @@
     top: 14.7625cqw;
     width: 44.35417cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-299 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-299 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2926,7 +3521,10 @@
     letter-spacing: -0.01389cqw;
     width: 34.05278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-300 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-300 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -2935,7 +3533,10 @@
     top: 18.02847cqw;
     width: 39.19375cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-301 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-301 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2944,7 +3545,10 @@
     top: 21.32847cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-302 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-302 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2953,7 +3557,10 @@
     top: 25.80972cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-303 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-303 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -2962,7 +3569,10 @@
     top: 30.29097cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-304 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-304 {
     overflow-wrap: break-word;
     height: 14.13194cqw;
     font-style: normal;
@@ -2970,13 +3580,19 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-305 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-305 {
     height: 72.24167cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-306 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-306 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -2989,7 +3605,10 @@
     top: 4.16667cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-307 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-307 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3002,7 +3621,10 @@
     top: 10.61528cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-308 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-308 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3015,7 +3637,10 @@
     top: 13.46389cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-309 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-309 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3028,7 +3653,10 @@
     top: 17.94514cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-310 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-310 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3041,7 +3669,10 @@
     top: 24.05972cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-311 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-311 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3054,7 +3685,10 @@
     top: 30.17361cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-312 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-312 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3067,7 +3701,10 @@
     top: 36.28819cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-313 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-313 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3080,7 +3717,10 @@
     top: 39.13611cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-314 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-314 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3093,7 +3733,10 @@
     top: 43.61806cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-315 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-315 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3106,7 +3749,10 @@
     top: 49.73194cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-316 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-316 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3119,7 +3765,10 @@
     top: 54.21319cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-317 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-317 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3132,7 +3781,10 @@
     top: 57.06181cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-318 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-318 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3145,7 +3797,10 @@
     top: 63.17639cqw;
     width: 46.80556cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-319 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-319 {
     position: absolute;
     height: 62.56944cqw;
     left: 8.75cqw;
@@ -3153,13 +3808,19 @@
     top: 4.83194cqw;
     width: 33.33333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-320 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-320 {
     position: absolute;
     display: contents;
     left: 0;
     top: 0;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-321 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-321 {
     position: absolute;
     background: white;
     border-width: 1px;
@@ -3172,7 +3833,10 @@
     top: 0;
     width: 33.33333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-322 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-322 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3181,7 +3845,10 @@
     top: 13.95833cqw;
     width: 30cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-323 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-323 {
     position: absolute;
     background: #dceaf2;
     height: 4.93056cqw;
@@ -3190,7 +3857,10 @@
     top: 7.36111cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-324 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-324 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3199,7 +3869,10 @@
     top: 27.15278cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-325 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-325 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3208,7 +3881,10 @@
     top: 27.15278cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-326 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-326 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3217,7 +3893,10 @@
     top: 27.15278cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-327 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-327 {
     position: absolute;
     background: #f7ebcb;
     height: 4.93056cqw;
@@ -3226,7 +3905,10 @@
     top: 20.55556cqw;
     width: 14.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-328 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-328 {
     position: absolute;
     background: #e9dff7;
     height: 4.93056cqw;
@@ -3235,7 +3917,10 @@
     top: 20.55556cqw;
     width: 14.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-329 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-329 {
     position: absolute;
     background: #fac396;
     height: 4.93056cqw;
@@ -3244,7 +3929,10 @@
     top: 7.36111cqw;
     width: 19.44444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-330 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-330 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -3258,7 +3946,10 @@
     top: 4.65278cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-331 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-331 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3274,15 +3965,24 @@
     top: 22.22222cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-332 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-332 {
     line-height: 1.59722cqw;
     font-size: 1.11111cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-333 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-333 {
     line-height: 1.59722cqw;
     font-size: 0.83333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-334 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-334 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3298,7 +3998,10 @@
     top: 22.22222cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-335 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-335 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3314,7 +4017,10 @@
     top: 15.625cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-336 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-336 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3330,7 +4036,10 @@
     top: 9.02778cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-337 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-337 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3346,7 +4055,10 @@
     top: 9.02778cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-338 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-338 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3362,7 +4074,10 @@
     top: 28.81944cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-339 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-339 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3378,7 +4093,10 @@
     top: 28.81944cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-340 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-340 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3394,7 +4112,10 @@
     top: 28.81944cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-341 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-341 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -3408,13 +4129,19 @@
     top: 1.66667cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-342 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-342 {
     position: absolute;
     display: contents;
     left: 0;
     top: 35.41667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-343 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-343 {
     position: absolute;
     background: white;
     border-width: 1px;
@@ -3427,7 +4154,10 @@
     top: 35.41667cqw;
     width: 33.33333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-344 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-344 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3436,7 +4166,10 @@
     top: 55.97222cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-345 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-345 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3445,7 +4178,10 @@
     top: 55.97222cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-346 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-346 {
     position: absolute;
     background: #ace5df;
     height: 4.93056cqw;
@@ -3454,7 +4190,10 @@
     top: 55.97222cqw;
     width: 8.88889cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-347 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-347 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3470,7 +4209,10 @@
     top: 57.63889cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-348 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-348 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3486,7 +4228,10 @@
     top: 57.63889cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-349 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-349 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3502,7 +4247,10 @@
     top: 57.63889cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-350 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-350 {
     position: absolute;
     background: #dceaf2;
     height: 4.93056cqw;
@@ -3511,7 +4259,10 @@
     top: 49.375cqw;
     width: 14.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-351 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-351 {
     position: absolute;
     background: #f7ebcb;
     height: 4.93056cqw;
@@ -3520,7 +4271,10 @@
     top: 42.77778cqw;
     width: 30cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-352 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-352 {
     position: absolute;
     background: #fac396;
     height: 4.93056cqw;
@@ -3529,7 +4283,10 @@
     top: 49.375cqw;
     width: 14.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-353 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-353 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -3543,7 +4300,10 @@
     top: 40.06944cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-354 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-354 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3559,7 +4319,10 @@
     top: 44.44444cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-355 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-355 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3575,7 +4338,10 @@
     top: 51.04167cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-356 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-356 {
     translate: -50% 0;
     overflow-wrap: break-word;
     position: absolute;
@@ -3591,7 +4357,10 @@
     top: 51.04167cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-357 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-357 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: Arial, sans-serif;
@@ -3605,20 +4374,29 @@
     top: 37.08333cqw;
     white-space: nowrap;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-358 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-358 {
     height: 47.22153cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-359 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-359 {
     position: absolute;
     height: 38.88889cqw;
     left: 8.75cqw;
     top: 4.15278cqw;
     width: 39.58333cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-360 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-360 {
     position: absolute;
     height: 350.36%;
     left: -0.53%;
@@ -3626,7 +4404,10 @@
     top: -173.75%;
     width: 515.96%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-361 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-361 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3639,7 +4420,10 @@
     top: 17.77569cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-362 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-362 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3652,7 +4436,10 @@
     top: 21.69722cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-363 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-363 {
     overflow-wrap: break-word;
     position: absolute;
     font-family: var(--figma-font);
@@ -3665,7 +4452,10 @@
     top: 26.17847cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-364 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-364 {
     overflow-wrap: break-word;
     height: 56.23264cqw;
     font-style: normal;
@@ -3673,7 +4463,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-365 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-365 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -3684,7 +4477,10 @@
     top: 8.08819cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-366 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-366 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3695,7 +4491,10 @@
     top: 15.41736cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-367 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-367 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -3706,7 +4505,10 @@
     top: 18.26597cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-368 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-368 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3717,7 +4519,10 @@
     top: 21.11389cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-369 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-369 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -3728,7 +4533,10 @@
     top: 25.59583cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-370 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-370 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3739,7 +4547,10 @@
     top: 28.44375cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-371 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-371 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3750,7 +4561,10 @@
     top: 31.29236cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-372 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-372 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3761,7 +4575,10 @@
     top: 35.77361cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-373 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-373 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 700;
@@ -3772,7 +4589,10 @@
     top: 38.62153cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-374 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-374 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3783,7 +4603,10 @@
     top: 41.47014cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-375 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-375 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3794,7 +4617,10 @@
     top: 45.95139cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-376 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-376 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3805,7 +4631,10 @@
     top: 48.8cqw;
     width: 82.56944cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-377 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-377 {
     position: absolute;
     background: var(--figma-comparison, #0000001a);
     align-content: stretch;
@@ -3818,14 +4647,20 @@
     border-radius: 1.80556cqw;
     top: 4.16667cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-378 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-378 {
     position: absolute;
     height: 29.16667cqw;
     left: 26.38889cqw;
     top: 11.67083cqw;
     width: 47.22222cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-379 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-379 {
     position: absolute;
     height: 467.14%;
     left: -0.44%;
@@ -3833,13 +4668,19 @@
     top: -366.43%;
     width: 432.5%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-380 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-380 {
     height: 9.47153cqw;
     position: relative;
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-381 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-381 {
     overflow-wrap: break-word;
     height: 17.55208cqw;
     font-style: normal;
@@ -3847,7 +4688,10 @@
     flex-shrink: 0;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-382 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-382 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -3858,7 +4702,10 @@
     top: 4.16667cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-383 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-383 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -3869,7 +4716,10 @@
     top: 4.16667cqw;
     width: 39.65278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-384 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-384 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3880,7 +4730,10 @@
     top: 7.75347cqw;
     width: 24.94653cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-385 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-385 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3891,7 +4744,10 @@
     top: 7.75347cqw;
     width: 20.79097cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-386 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-386 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3902,7 +4758,10 @@
     top: 9.38681cqw;
     width: 13.64444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-387 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-387 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3913,7 +4772,10 @@
     top: 9.38681cqw;
     width: 15.33611cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-388 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-388 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3924,7 +4786,10 @@
     top: 11.02014cqw;
     width: 19.26736cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-389 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-389 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3936,7 +4801,10 @@
     letter-spacing: -0.01389cqw;
     width: 20.85278cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-390 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-390 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3947,7 +4815,10 @@
     top: 12.65278cqw;
     width: 12.12708cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-391 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-391 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3958,7 +4829,10 @@
     top: 12.65278cqw;
     width: 19.89167cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-392 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-392 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3969,7 +4843,10 @@
     top: 14.28611cqw;
     width: 11.19028cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-393 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-393 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3980,7 +4857,10 @@
     top: 14.28611cqw;
     width: 23.87361cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-394 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-394 {
     position: absolute;
     font-family: var(--figma-font);
     font-weight: 400;
@@ -3991,7 +4871,10 @@
     top: 15.91875cqw;
     width: 13.55903cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-395 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-395 {
     overflow-wrap: break-word;
     font-family: var(--figma-font);
     font-weight: 600;
@@ -4002,7 +4885,10 @@
     text-align: center;
     width: 100%;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-396 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-396 {
     translate: -50% 0;
     position: absolute;
     line-height: 2.8125cqw;
@@ -4012,14 +4898,20 @@
     top: 11.33264cqw;
     width: 18.19444cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-397 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-397 {
     position: absolute;
     height: 37.56944cqw;
     left: 0;
     top: 6.92569cqw;
     width: 100cqw;
 }
-:is(body.presentation, div.workspace) .figma-portfolio .reference-case .ref-398 {
+:is(body.presentation, div.workspace)
+    .figma-portfolio
+    .reference-case
+    .ref-398 {
     position: absolute;
     height: 435.03%;
     left: -48.25%;

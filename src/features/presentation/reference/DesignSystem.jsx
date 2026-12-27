@@ -1,12 +1,7 @@
 import React from "react";
 import { PresentationRelated } from "../PresentationPages.jsx";
-import {
-    PortfolioGalleryArrow,
-    InteractiveArtwork,
-    Accordion,
-} from "../ReferenceControls.jsx";
-const imgArrowLeft = "/assets/figma/80e6d816885ed1a9.svg";
-const imgArrowRight = "/assets/figma/648a0c54556d34dd.svg";
+import { Gallery, Accordion } from "../ReferenceControls.jsx";
+
 const imgPortfolioLogo = "/assets/figma/048cd3f74fd0b004.png";
 export default function DesignSystemWellibaGmbH() {
     return (
@@ -23,10 +18,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Welliba Design System components"
                             loading="eager"
-                            className="ref-123"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/DS2.png"
                         />
                     </div>
                 </div>
@@ -107,10 +102,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design audit process: Collect, Categorize and Compare"
                             loading="lazy"
-                            className="ref-136"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-audit.svg"
                         />
                     </div>
                 </div>
@@ -302,10 +297,10 @@ export default function DesignSystemWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design system architecture"
                             loading="lazy"
-                            className="ref-178"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-architecture.svg"
                         />
                     </div>
                 </div>
@@ -371,14 +366,14 @@ export default function DesignSystemWellibaGmbH() {
                 <div
                     className="ref-191"
                     data-node-id="1:8330"
-                    data-name="Project artwork · Artwork"
+                    data-name="Design Token Architecture"
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-192"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/ds-tokens.svg"
                         />
                     </div>
                 </div>
@@ -590,28 +585,7 @@ export default function DesignSystemWellibaGmbH() {
                     data-node-id="1:8359"
                 >{`This required balancing consistency with practical implementation priorities. I learned that evolving a live product doesn't always mean achieving consistency immediately, but making deliberate decisions about which improvements deliver the greatest value while managing the transition toward a more unified system.`}</p>
             </div>
-            <div
-                className="ref-117"
-                data-node-id="1:8360"
-                data-name="Explore more"
-            >
-                <PortfolioGalleryArrow className="ref-118" />
-                <PortfolioGalleryArrow className="ref-119" direction="Next" />
-                <div
-                    className="ref-219"
-                    data-node-id="1:8363"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-220"
-                            src={imgPortfolioLogo}
-                            group="gallery"
-                        />
-                    </div>
-                </div>
-            </div>
+            <Gallery name="documentation" />
             <PresentationRelated id="design-system" />
         </div>
     );

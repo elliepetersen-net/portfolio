@@ -1,189 +1,473 @@
-/* Live CSS: a real-time window into the portfolio's token architecture. */
-#live-system.live-system {
+/* One card for the presentation and the artboard. */
+#live-system.live-system.portfolio-component-scope[data-font] {
+    --panel-card: var(
+        --figma-card,
+        var(--portfolio-surface-card, var(--surface))
+    );
+    --panel-body: var(--figma-body, var(--portfolio-text-body, var(--muted)));
+    --panel-heading: var(
+        --figma-heading,
+        var(--portfolio-text-heading, var(--ink))
+    );
+    --panel-font: var(--figma-font, var(--display));
+    --panel-radius: var(--figma-radius, var(--radius));
+    container: liveTokens / inline-size;
+    --edge: color-mix(in srgb, var(--line) 75%, var(--panel-card));
+    --bar: color-mix(in srgb, var(--paper) 72%, var(--panel-card));
+    --highlight: color-mix(in srgb, var(--accent) 7%, var(--paper));
+    --lift: color-mix(in srgb, var(--ink) 9%, transparent);
+    background: var(--panel-card);
+    border: 0;
+    border-radius: var(--figma-radius);
+    padding: 0 clamp(16px, 3.4%, 40px);
+    margin: 0;
+    font: 400 calc(16px * var(--scale))/1.5 var(--panel-font);
+    color: var(--panel-heading);
+}
+#live-system .token-main {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns: minmax(0, 500fr) minmax(0, 582fr);
+    gap: 24px;
     align-items: center;
+    padding-block: clamp(24px, 4cqw, 40px);
 }
-#live-system .live-system-intro {
+#live-system .token-intro {
+    display: grid;
+    gap: 24px;
     min-width: 0;
 }
-#live-system .live-system-intro h2 {
-    margin: 12px 0 20px;
-    line-height: 1.04;
-}
-#live-system .live-system-intro p {
-    font-size: 1rem;
-    line-height: 1.6;
-    max-width: 49ch;
+#live-system .token-intro h2 {
     margin: 0;
-}
-#live-system .live-system-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 18px;
-}
-#live-system .live-system-actions .figma-button {
-    margin: 0;
-}
-.live-css {
-    min-width: 0;
-    max-width: 100%;
-    border: 1px solid var(--line);
-    border-radius: calc(var(--radius) + 6px);
-    background: var(--paper);
-    color: var(--ink);
-    overflow: hidden;
-    box-shadow: none;
-}
-.live-css-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 12px 17px;
-    border-bottom: 1px solid var(--line);
-    background: var(--surface);
-    color: var(--ink);
-}
-.file-tab {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    min-width: 0;
-}
-.file-tab strong {
-    font: 600 13px var(--mono);
-    letter-spacing: -0.02em;
+    color: var(--panel-heading);
+    font: 600 calc(clamp(36px, 6.51cqw, 72px) * var(--scale))/1.05
+        var(--panel-font);
+    letter-spacing: normal;
     overflow-wrap: anywhere;
 }
-.css-file-icon {
-    font: 600 13px var(--mono);
-    color: var(--accent);
-    border: 1px solid var(--line);
-    padding: 3px 4px;
-    border-radius: 4px;
-    white-space: nowrap;
-}
-.live-code {
-    padding: 18px 20px;
-    background: var(--paper);
-    overflow: auto;
-}
-.live-code pre {
-    margin: 0;
-    font: 13px/1.85 var(--mono);
-    white-space: pre;
-    tab-size: 2;
-}
-.live-code code {
+#live-system .token-intro p {
+    color: var(--panel-body);
     font: inherit;
-    color: var(--muted);
+    line-height: 1.8125;
+    letter-spacing: -0.011em;
+    margin: 0;
 }
-.live-code code .css-name {
-    color: var(--ink);
-}
-.live-code code .css-value {
-    color: var(--accent);
-    font-weight: 600;
-}
-.component-demo {
-    padding: 17px 20px 20px;
-    border-top: 1px solid var(--line);
-    background: var(--subtle-surface);
-    color: var(--ink);
-}
-.component-demo h3 {
-    margin: 0 0 12px;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0;
-}
-.preview-components {
+#live-system .token-actions,
+#live-system .token-examples {
     display: flex;
     flex-wrap: wrap;
-    gap: calc(var(--gap) / 2);
+    gap: 12px;
     align-items: center;
 }
-#live-system .copy-status {
-    font-size: 12px;
-    color: var(--muted);
-    max-width: 100%;
-    padding: 0 20px;
-    min-height: 0;
+#live-system .token-actions .figma-button {
     margin: 0;
 }
-.copy-status:not(:empty) {
-    padding: 8px 20px !important;
-    border-top: 1px solid var(--line);
+#live-system .token-editor {
+    border: 1px solid var(--edge);
+    border-radius: calc(var(--panel-radius) + 6px);
+    background: var(--paper);
+    color: var(--ink);
+    box-shadow:
+        0 2px 5px var(--lift),
+        0 16px 34px var(--lift);
+    overflow: hidden;
+    min-width: 0;
+    font: 400 calc(12px * var(--scale))/1.4 var(--mono);
 }
-body:not(.presentation) #live-system.live-system {
-    background: var(--subtle-surface);
-    padding: var(--space);
-    border-radius: var(--radius);
-    margin-top: 12px;
+#live-system
+    :is(
+        .token-window,
+        .token-toolbar,
+        .token-status,
+        .token-tab,
+        .token-path,
+        .token-status span,
+        .token-label
+    ) {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
-body.presentation #live-system.live-system {
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-    gap: clamp(28px, 5vw, 75px);
-    padding-top: clamp(50px, 7vw, 100px);
-    padding-bottom: clamp(50px, 7vw, 100px);
+#live-system :is(.token-window, .token-toolbar, .token-status) {
+    justify-content: space-between;
+    border-bottom: 1px solid var(--edge);
 }
-body.presentation #live-system.live-system h2 {
-    font-size: clamp(2.5rem, 4.7vw, 4.5rem);
+#live-system :is(.token-window, .token-status) {
+    background: var(--bar);
+    color: var(--muted);
 }
-body.presentation #live-system .live-css {
+#live-system .token-window {
+    min-height: 53px;
+    padding: 0 21px;
+    font-size: 0.917em;
+}
+#live-system .token-window span:last-child {
+    width: 36px;
+    text-align: right;
+    font-size: 1.36em;
+}
+#live-system .token-toolbar {
+    padding-right: 12px;
+    flex-wrap: wrap;
+    row-gap: 8px;
+    align-items: stretch;
+}
+#live-system .token-tab {
+    white-space: nowrap;
+    min-width: max-content;
+    border-top: 2px solid currentColor;
+    border-right: 1px solid var(--edge);
+    min-height: 56px;
+    padding: 0 20px;
+    flex: 1 1 0;
+    max-width: 201px;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+#live-system .token-toolbar > .figma-button {
+    align-self: center;
+    flex: none;
+    gap: 8px;
+    white-space: nowrap;
+}
+#live-system .token-glyph {
+    flex: none;
+    display: inline-block;
+    background: currentColor;
+    mask-repeat: no-repeat;
+    mask-position: center;
+}
+#live-system .glyph-controls {
+    --dot-size: 16px;
+    --dot-gap: 8px;
+    --dot-offset: calc(var(--dot-size) + var(--dot-gap));
+
+    flex: none;
+    width: var(--dot-size);
+    height: var(--dot-size);
+    margin-inline: var(--dot-offset);
+    border-radius: 50%;
+    background: #f1c846;
+    box-shadow:
+        calc(-1 * var(--dot-offset)) 0 #ea6765,
+        var(--dot-offset) 0 #69c266;
+}
+#live-system .glyph-file {
+    width: 17px;
+    height: 17px;
+    color: var(--accent);
+}
+#live-system .glyph-dot {
+    width: 6px;
+    height: 6px;
+    margin-left: auto;
+    color: #ea6765;
+}
+#live-system .glyph-copy {
+    width: 16px;
+    height: 16px;
+}
+#live-system .glyph-divider {
+    width: 10px;
+    height: 10px;
+}
+#live-system .glyph-live {
+    width: 7px;
+    height: 7px;
+    color: var(--accent);
+}
+#live-system .glyph-ok {
+    width: 12px;
+    height: 12px;
+}
+#live-system .token-source {
+    background: color-mix(in srgb, var(--paper) 97%, var(--panel-card));
+    padding-bottom: 21px;
+}
+#live-system .token-path {
+    min-height: 51px;
+    padding: 0 21px;
+    color: var(--muted);
+    font-size: 0.917em;
+    flex-wrap: wrap;
+}
+#live-system .token-path span:last-child,
+#live-system .token-line strong {
+    color: var(--accent);
+    font-weight: 400;
+}
+#live-system .token-source pre,
+#live-system .token-source code {
+    display: block;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    color: inherit;
+    background: transparent;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: inherit;
+}
+#live-system .token-source pre {
+    font-size: 1.1667em;
+}
+#live-system .token-line {
+    display: block;
+    min-height: 2.06em;
+    padding: 0 12px 0 4.5em;
+    line-height: 2.06;
+    position: relative;
+}
+#live-system .token-line::before {
+    content: attr(data-line);
+    position: absolute;
+    left: 1em;
+    width: 3em;
+    font-size: 0.786em;
+    line-height: 2.62;
+    color: var(--muted);
+    text-align: right;
+    user-select: none;
+}
+#live-system .token-line b {
+    color: var(--accent);
+    font-weight: 400;
+}
+#live-system .token-line em {
+    color: var(--muted);
+}
+#live-system .token-line i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    margin-right: 6px;
+    background: var(--accent);
+}
+#live-system .token-line[data-active] {
+    background: var(--highlight);
+    box-shadow: inset 2px 0 var(--accent);
+}
+#live-system .token-status {
+    padding: 7px 18px;
+    min-height: 36px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--edge);
+    font-size: 0.833em;
+}
+#live-system .token-demo {
+    padding: 24px 26px 21px;
+}
+#live-system .token-demo h3 {
+    font: 400 0.833em/1.6 var(--mono);
+    color: var(--muted);
+    letter-spacing: 0.1em;
+    margin: 0 0 19px;
+    text-transform: uppercase;
+}
+#live-system .token-examples {
+    gap: 14px 36px;
+}
+#live-system .token-examples .portfolio-segmented {
+    flex-wrap: wrap;
+}
+#live-system .token-examples .portfolio-segmented button {
+    color: var(--ink);
+}
+#live-system .token-controls {
+    display: grid;
+    grid-template-columns: 53.3% 1fr;
+    padding: 32px 0;
+    border-top: 1px solid var(--edge);
+}
+#live-system .token-controls > div {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+    gap: 12px;
+}
+#live-system .token-controls > div + div {
+    border-left: 1px solid var(--edge);
+    padding-left: 32px;
+}
+#live-system .token-label {
+    color: var(--panel-heading);
+    font: 500 1em/1.125 var(--panel-font);
+    letter-spacing: -0.018em;
+    gap: 13px;
+    margin: 0;
+}
+#live-system .token-label :is(span, output) {
+    color: var(--panel-body);
+    font-weight: 400;
+}
+#live-system .token-label output {
+    margin-left: auto;
+}
+#live-system .token-swatches {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+#live-system .token-swatches .swatch {
+    width: 34px;
+    height: 34px;
+    border: 6.5px solid transparent;
+    background-clip: content-box !important;
+    outline: none;
     box-shadow: none;
-    border-color: var(--line);
+    position: relative;
 }
-body.presentation #live-system .live-code {
-    padding: 22px 24px;
+#live-system .token-swatches .swatch::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--swatch);
+    border-radius: 50%;
+    mask: var(--shape, none) no-repeat center;
 }
-@media (max-width: 950px) {
-    body.presentation #live-system.live-system {
+#live-system .token-swatches [data-value="rose"] {
+    --shape: url("/assets/figma/59937f23a8d3d7db.svg");
+}
+#live-system .token-swatches [data-value="blue"] {
+    --shape: url("/assets/figma/7c53dd4cf355043c.svg");
+}
+#live-system .token-swatches [data-value="peach"] {
+    --shape: url("/assets/figma/d0c3fc228150ec2c.svg");
+}
+#live-system .token-swatches .swatch[aria-pressed="true"] {
+    outline: 1px solid var(--swatch);
+    outline-offset: -2px;
+}
+#live-system .token-swatches .swatch::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--on-accent);
+    mask: url("/assets/figma/aa275cfbc79fa7ea.svg") no-repeat center;
+    opacity: 0;
+}
+#live-system .token-swatches .swatch[aria-pressed="true"]::after {
+    opacity: 1;
+}
+#live-system #token-radius {
+    appearance: none;
+    width: 100%;
+    height: 34px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: linear-gradient(
+            to right,
+            var(--accent) var(--progress),
+            var(--paper) var(--progress)
+        )
+        center / 100% 4px no-repeat;
+    cursor: pointer;
+    accent-color: var(--accent);
+}
+#live-system #token-radius::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 0;
+    background: var(--accent);
+    mask: url("/assets/figma/76430108896488f0.svg") center no-repeat;
+}
+#live-system #token-radius::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border: 0;
+    background: var(--accent);
+    mask: url("/assets/figma/76430108896488f0.svg") center no-repeat;
+}
+#live-system :is(button, input, a):not(.figma-button):focus-visible,
+#live-system .token-swatches button.swatch:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+@container liveTokens (max-width: 965px) {
+    #live-system .token-main {
         grid-template-columns: 1fr;
         gap: 32px;
     }
+    #live-system .token-intro h2 {
+        font-size: calc(clamp(34px, 7cqw, 62px) * var(--scale));
+    }
+    #live-system .token-intro br {
+        display: none;
+    }
+    #live-system .token-intro p {
+        max-width: 43ch;
+    }
 }
-@media (max-width: 500px) {
-    #live-system .live-css-header {
-        padding: 10px;
+@container liveTokens (max-width: 630px) {
+    #live-system .token-controls {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 24px 0;
     }
-    .live-code,
-    body.presentation #live-system .live-code {
-        padding: 14px 12px;
+    #live-system .token-controls > div + div {
+        border: 0;
+        padding: 0;
     }
-    .live-code pre {
-        font-size: 12px;
+    #live-system .token-tab,
+    #live-system .token-window,
+    #live-system .token-status,
+    #live-system .token-path {
+        padding-inline: 12px;
     }
-    .component-demo {
-        padding: 13px;
+    #live-system .token-toolbar {
+        padding-right: 8px;
     }
-    .preview-components {
-        gap: 7px;
+    #live-system .token-demo {
+        padding: 18px 12px;
     }
-    body:not(.presentation) #live-system.live-system {
-        padding: 12px;
+    #live-system .token-line {
+        padding-left: 3.3em;
+        padding-right: 6px;
     }
-    #live-system .live-system-actions .figma-button {
-        width: 100%;
-        justify-content: center;
+    #live-system .token-line:before {
+        left: 0;
+        width: 2.8em;
+    }
+    #live-system .token-source pre {
+        font-size: 1em;
+    }
+    #live-system .token-examples .portfolio-segmented button {
+        padding: 8px 12px;
+    }
+}
+@container liveTokens (max-width: 350px) {
+    #live-system .token-tab {
+        padding-inline: 6px;
+        gap: 4px;
+        max-width: none;
+    }
+    #live-system .glyph-dot,
+    #live-system .glyph-copy,
+    #live-system .token-status span[aria-hidden] {
+        display: none;
+    }
+    #live-system .token-toolbar {
+        gap: 4px;
+    }
+    #live-system .token-window {
+        padding-inline: 8px;
+        gap: 4px;
+    }
+    #live-system .token-path {
+        gap: 5px;
     }
 }
 
-/* The demo uses the exact same portfolio roles and component skin as the pages. */
-#live-system .live-system-intro .eyebrow {
-    color: var(--portfolio-text-heading);
-}
-#live-system .component-demo {
-    background: var(--portfolio-background-page);
-    color: var(--portfolio-text-heading);
-}
-#live-system .live-css-header {
-    background: var(--portfolio-background-page);
-    color: var(--portfolio-text-heading);
-}
-#live-system .copy-css {
-    flex-shrink: 0;
+@container liveTokens (max-width: 290px) {
+    #live-system .token-toolbar {
+        flex-direction: column;
+        padding: 0 0 8px;
+    }
+    #live-system .token-tab {
+        flex: auto;
+        justify-content: center;
+        border-right: 0;
+    }
 }

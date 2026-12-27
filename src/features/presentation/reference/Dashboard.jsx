@@ -1,13 +1,13 @@
 import React from "react";
+import { projects } from "../../../data/projects.js";
 import { PresentationRelated } from "../PresentationPages.jsx";
 import {
-    SegmentedControl,
-    PortfolioGalleryArrow,
-    InteractiveArtwork,
+    DeviceComparison,
+    Gallery,
+    ProjectCover,
 } from "../ReferenceControls.jsx";
-const imgArrowLeft = "/assets/figma/80e6d816885ed1a9.svg";
-const imgArrowRight = "/assets/figma/648a0c54556d34dd.svg";
-const imgPortfolioLogo = "/assets/figma/b452a341c0a7e6c8.png";
+
+const imgPortfolioLogo = "/assets/figma/dashboard-cover.svg";
 export default function DashboardWellibaGmbH() {
     return (
         <div className="ref-1 reference-case-frame">
@@ -21,14 +21,7 @@ export default function DashboardWellibaGmbH() {
                     data-node-id="1:8131"
                     data-name="Image gallery item"
                 >
-                    <div className="ref-4">
-                        <img
-                            alt="Project artwork"
-                            loading="eager"
-                            className="ref-5"
-                            src={imgPortfolioLogo}
-                        />
-                    </div>
+                    <ProjectCover project={projects.dashboard} className="ref-4" alt="Employee experience dashboard with a score chart and key metrics" loading="eager" />
                 </div>
                 <h1 className="ref-6" data-node-id="1:8132">
                     Dashboard @ Welliba GmbH
@@ -98,10 +91,10 @@ export default function DashboardWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Connected product ecosystem from employee experience to actionable insights"
                             loading="lazy"
-                            className="ref-22"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/Connected_Product_Ecosystem 2.svg"
                         />
                     </div>
                 </div>
@@ -118,10 +111,10 @@ export default function DashboardWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-25"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/Frame 2713.svg"
                         />
                     </div>
                 </div>
@@ -267,10 +260,10 @@ export default function DashboardWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-55"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/Torsten_UJ.svg"
                         />
                     </div>
                 </div>
@@ -287,10 +280,10 @@ export default function DashboardWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-58"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/Torsten_UP.svg"
                         />
                     </div>
                 </div>
@@ -330,32 +323,22 @@ export default function DashboardWellibaGmbH() {
                     data-node-id="1:8188"
                 >{`Dashboard therefore wasn't designed simply to display more data. Its purpose was to help managers understand what the data means and decide where to focus their attention.`}</p>
             </div>
-            <div
-                className="ref-69"
+            <DeviceComparison
                 data-node-id="1:8189"
-                data-name="Comparison"
-            >
-                <div
-                    className="ref-70"
-                    data-node-id="1:8190"
-                    data-name="Section surface"
-                />
-                <SegmentedControl className="ref-71" group="0" />
-                <div
-                    className="ref-72"
-                    data-node-id="1:8192"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-73"
-                            src={imgPortfolioLogo}
-                            group="0"
-                        />
-                    </div>
-                </div>
-            </div>
+                label="Lounge and Dashboard"
+                options={[
+                    {
+                        label: "Lounge",
+                        src: "/assets/lounge-experience.png",
+                        alt: "Employee experience questions in Lounge",
+                    },
+                    {
+                        label: "Dashboard",
+                        src: "/assets/dashboard-overview.webp",
+                        alt: "Employer dashboard overview",
+                    },
+                ]}
+            />
             <div
                 className="ref-74"
                 data-node-id="1:8195"
@@ -440,10 +423,10 @@ export default function DashboardWellibaGmbH() {
                 >
                     <div className="ref-4">
                         <img
-                            alt="Project artwork"
+                            alt="Design Tokens"
                             loading="lazy"
-                            className="ref-90"
-                            src={imgPortfolioLogo}
+                            className="case-hero-artwork"
+                            src="/assets/Frame 2712.svg"
                         />
                     </div>
                 </div>
@@ -554,28 +537,13 @@ export default function DashboardWellibaGmbH() {
                     Engagement Rate
                 </p>
             </div>
-            <div
-                className="ref-117"
+            <Gallery
+                name="overview"
                 data-node-id="1:8238"
                 data-name="Explore more"
-            >
-                <PortfolioGalleryArrow className="ref-118" />
-                <PortfolioGalleryArrow className="ref-119" direction="Next" />
-                <div
-                    className="ref-120"
-                    data-node-id="1:8241"
-                    data-name="Image gallery item"
-                >
-                    <div className="ref-4">
-                        <InteractiveArtwork
-                            alt=""
-                            className="ref-121"
-                            src={imgPortfolioLogo}
-                            group="gallery"
-                        />
-                    </div>
-                </div>
-            </div>
+                frameClass="ref-120"
+                frameId="1:8241"
+            />
             <PresentationRelated id="dashboard" />
         </div>
     );
