@@ -1,6 +1,7 @@
 import { mkdir, writeFile, access } from "node:fs/promises";
 import { profile as p } from "../src/data/profile.js";
 import { projects, projectIds } from "../src/data/projects.js";
+import { showSystemPage } from "../src/data/route-paths.js";
 import assert from "node:assert/strict";
 
 const origin = new URL(process.env.SITE_ORIGIN || "https://ellie-petersen-design-system.royal-lemon-7011.chatgpt.site");
@@ -15,7 +16,7 @@ const descriptions = {
   "/": p.summary,
   "/about/": p.name + " is a " + p.title + " from Hong Kong based in " + p.location + ". Read about her design background and photography.",
   "/contact/": "Contact Ellie Petersen about product design, UX, UI and design systems.",
-  "/system/": "Explore Ellie Petersen’s portfolio design system with interactive React components and semantic colour variables.",
+  ...(showSystemPage && {"/system/": "Explore Ellie Petersen’s portfolio design system with interactive React components and semantic colour variables."}),
   "/profile/": p.summary
 };
 const ids = Object.keys(p.contributions);
@@ -32,7 +33,7 @@ function metadata(path) {
   if (path === "/" || path === "/profile/") items.push(...ids.map(work));
   if (path === "/profile/" || path === "/about/") items.push({"@type":"ProfilePage", url:url(path), mainEntity:{"@id":person["@id"]}});
   const json = JSON.stringify({"@context":"https://schema.org","@graph":items}).replaceAll("<","\\u003c");
-  return `<meta name="description" content="${esc(descriptions[path])}"><link rel="canonical" href="${esc(url(path))}"><link rel="alternate" type="text/plain" href="/llms.txt" title="Portfolio summary"><script type="application/ld+json">${json}</script>`;
+  return `<meta name="description" content="${esc(descriptions[path])}"><link rel="canonical" href="${esc(url(path))}"><link rel="author" href="/profile/"><link rel="alternate" type="text/plain" href="/llms.txt" title="Portfolio summary"><script type="application/ld+json">${json}</script>`;
 }
 export function addMetadata(html, path) {
   assert.ok(descriptions[path], "Add a public description for " + path);
@@ -44,7 +45,7 @@ export function profileFiles(paths) {
   const all = [...paths, "/profile/"];
   assert.deepEqual([...all].sort(), Object.keys(descriptions).sort());
 
-  const links = [["Portfolio","/"],["About","/about/"],["Résumé (PDF)","/assets/resume.pdf"],["LinkedIn",p.linkedin],["Contact","/contact/"],["Interactive design system","/system/"]];
+  const links = [["Portfolio","/"],["About","/about/"],["Résumé (PDF)","/assets/resume.pdf"],["LinkedIn",p.linkedin],["Contact","/contact/"], ...(showSystemPage ? [["Interactive design system","/system/"]] : [])];
   const sections = ids.map(id => {
     const project = projects[id];
     return { path: "/"+id+"/", heading: project.name + " at Welliba GmbH", facts: project.role + " · " + project.timeline, text: p.contributions[id] };

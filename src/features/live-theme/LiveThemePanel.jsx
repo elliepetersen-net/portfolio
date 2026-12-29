@@ -1,21 +1,22 @@
+import WindowBar from "../../components/WindowBar.jsx";
 import React, { useEffect, useRef, useState } from "react";
 import {
     Frame,
     Heading,
-    PaletteSwatch,
+    Text,
     PortfolioButton,
     PortfolioLinkedInButton,
     PortfolioSegmentedControl,
-    palettes,
+    liveGroups,
     serializeCSS,
     useTheme,
 } from "@ellie/ui";
 import { useStudio } from "../../layouts/StudioContext.jsx";
+import { profile } from "../../data/profile.js";
+import { showSystemPage } from "../../data/route-paths.js";
 import { RouterLink } from "../../components/RouterLink.jsx";
 
 const figures = {
-    file: "c1730a723ac933b9",
-    dot: "dbcee686e75404ea",
     copy: "f1ed6e15d15da929",
     divider: "7548ea3ac9e84f34",
     live: "52856f4a148e469d",
@@ -34,18 +35,9 @@ function Glyph({ name }) {
 }
 
 // The preview and clipboard share the same ordered declarations.
-const groups = [
-    [
-        "The foundation",
-        ["--accent", "--on-accent", "--paper", "--surface", "--ink", "--muted"],
-    ],
-    ["Space & shape", ["--radius", "--gap", "--space", "--scale"]],
-    ["A little personality", ["--display", "--body"]],
-];
 function stylesheet(tokens) {
     const rows = [{ text: ":root {" }];
-    groups.forEach(([title, keys], i) => {
-        if (i) rows.push({ text: "" });
+    liveGroups.forEach(([title, keys]) => {
         rows.push({ text: "  /* " + title + " */", comment: true });
         const declarations = serializeCSS(tokens, keys)
             .split("\n")
@@ -58,7 +50,7 @@ function stylesheet(tokens) {
     return rows;
 }
 
-function ThemeEditor({ tokens, active }) {
+function ThemeEditor({ tokens, isDesign }) {
     const [status, setStatus] = useState("");
     const [comparison, setComparison] = useState(0);
     const code = useRef(null);
@@ -91,26 +83,19 @@ function ThemeEditor({ tokens, active }) {
             data-token="component.live-theme"
             data-figma-node="73:3904"
         >
-            <div className="token-window">
-                <span className="glyph-controls" aria-hidden="true" />
-                <span>design-system / theme</span>
-                <span aria-hidden="true">⌘</span>
-            </div>
-            <div className="token-toolbar">
-                <div className="token-tab">
-                    <Glyph name="file" />
-                    live-theme.css
-                    <Glyph name="dot" />
-                </div>
-                <PortfolioButton id="copy-live-css" onClick={copy}>
-                    <Glyph name="copy" />
-                    {status.startsWith("CSS copied") ? "Copied" : "Copy CSS"}
-                </PortfolioButton>
-            </div>
+            <WindowBar className="token-window" title="design-system / theme" />
             <div className="token-source">
-                <div className="token-path" aria-hidden="true">
-                    theme <Glyph name="divider" /> live-theme.css{" "}
-                    <Glyph name="divider" /> <span>:root</span>
+                <div className="token-path">
+                    <span className="token-breadcrumb" aria-hidden="true">
+                        theme <Glyph name="divider" /> live-theme.css{" "}
+                        <Glyph name="divider" /> <span>:root</span>
+                    </span>
+                    <PortfolioButton id="copy-live-css" onClick={copy}>
+                        <Glyph name="copy" />
+                        {status.startsWith("CSS copied")
+                            ? "Copied"
+                            : "Copy CSS"}
+                    </PortfolioButton>
                 </div>
                 <pre aria-label="Current CSS custom properties">
                     <code ref={code} id="live-theme-code">
@@ -119,12 +104,16 @@ function ThemeEditor({ tokens, active }) {
                                 className="token-line"
                                 key={key || i}
                                 data-line={i + 1}
-                                data-active={key === active || undefined}
+                                data-active={
+                                    key === "--portfolio-action-primary" ||
+                                    undefined
+                                }
                             >
                                 {key ? (
                                     <>
                                         {"  " + key + ": "}
-                                        {key === "--accent" && (
+                                        {key ===
+                                            "--portfolio-action-primary" && (
                                             <i aria-hidden="true" />
                                         )}
                                         <b>{value}</b>;
@@ -148,7 +137,8 @@ function ThemeEditor({ tokens, active }) {
             <div className="token-status">
                 <span role="status">
                     <Glyph name="live" />
-                    {status || "All changes are live"}
+                    {status ||
+                        (isDesign ? "All changes are live" : "CSS preview")}
                 </span>
                 <span aria-hidden="true">
                     UTF-8 / CSS <Glyph name="ok" />
@@ -162,7 +152,7 @@ function ThemeEditor({ tokens, active }) {
                             View project
                         </PortfolioButton>
                         <PortfolioLinkedInButton
-                            href="https://www.linkedin.com/in/petersenellie/"
+                            href={profile.linkedin}
                             icon="/assets/figma/52270475a2b467f1.svg"
                         />
                     </div>
@@ -178,26 +168,9 @@ function ThemeEditor({ tokens, active }) {
     );
 }
 
-const accents = ["signature", "rose", "blue", "peach"];
-const names = {
-    signature: "Warm earth",
-    rose: "Berry",
-    blue: "Cobalt",
-    peach: "Coral",
-    sage: "Forest",
-    lavender: "Violet",
-    teal: "Teal",
-};
-const maxRadius = 40;
-
 export function LiveThemePanel() {
-    const { tokens, settings, update } = useTheme();
-    const { openTokenLab } = useStudio();
-    const [active, setActive] = useState("--accent");
-    const options = accents.includes(settings.accent)
-        ? accents
-        : [settings.accent, ...accents.slice(1)];
-    const radius = Math.max(0, Math.min(maxRadius, Number(settings.radius)));
+    const { tokens, settings } = useTheme();
+    const { openTokenLab, isDesign } = useStudio();
     return (
         <Frame
             className="live-system portfolio-component-scope"
@@ -208,16 +181,13 @@ export function LiveThemePanel() {
         >
             <div className="token-main">
                 <div className="token-intro">
-                    <Heading>
-                        Designed as <br />a system. <br />
-                        Built as a <br />
-                        product.
+                    <Heading as="h2" variant="heading-1">
+                        Designed as a system. Built as a product.
                     </Heading>
-                    <p>
-                        Colour, shape, spacing and typography. <br />
-                        One connected system, not a collection <br />
-                        of beautiful accidents.
-                    </p>
+                    <Text variant="body-lg">
+                        Colour, shape, spacing and typography. One connected
+                        system, not a collection of beautiful accidents.
+                    </Text>
                     <div className="token-actions">
                         <PortfolioButton
                             id="open-token-lab"
@@ -225,59 +195,14 @@ export function LiveThemePanel() {
                         >
                             Token Lab
                         </PortfolioButton>
-                        <PortfolioButton as={RouterLink} href="/system/">
-                            Explore
-                        </PortfolioButton>
+                        {showSystemPage && (
+                            <PortfolioButton as={RouterLink} href="/system/">
+                                Explore
+                            </PortfolioButton>
+                        )}
                     </div>
                 </div>
-                <ThemeEditor tokens={tokens} active={active} />
-            </div>
-            <div className="token-controls">
-                <div role="group" aria-labelledby="token-accent">
-                    <div className="token-label" id="token-accent">
-                        <span aria-hidden="true">01</span> Accent colour
-                    </div>
-                    <div className="token-swatches">
-                        {options.map((value) => (
-                            <PaletteSwatch
-                                key={value}
-                                label={names[value] || value}
-                                value={value}
-                                colour={
-                                    palettes[value][
-                                        settings.mode === "light" ? 0 : 1
-                                    ]
-                                }
-                                selected={settings.accent === value}
-                                onClick={() => {
-                                    setActive("--accent");
-                                    update({ accent: value });
-                                }}
-                            />
-                        ))}
-                    </div>
-                </div>
-                <div>
-                    <label className="token-label" htmlFor="token-radius">
-                        <span aria-hidden="true">02</span> Corner radius
-                        <output htmlFor="token-radius">{radius}px</output>
-                    </label>
-                    <input
-                        type="range"
-                        id="token-radius"
-                        min="0"
-                        max={maxRadius}
-                        value={radius}
-                        aria-valuetext={radius + " pixels"}
-                        style={{
-                            "--progress": (radius / maxRadius) * 100 + "%",
-                        }}
-                        onChange={(e) => {
-                            setActive("--radius");
-                            update({ radius: e.target.value });
-                        }}
-                    />
-                </div>
+                <ThemeEditor tokens={tokens} isDesign={isDesign} />
             </div>
         </Frame>
     );

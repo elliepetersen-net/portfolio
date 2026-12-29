@@ -24,7 +24,7 @@ npm run preview
 
 `npm run format` applies Prettier to application JavaScript, JSX, and CSS in `src/`, plus the design-system package CSS, using four-space indentation.
 
-The production build outputs seven prerendered React pages and one standalone HTML profile in `dist/`, with a shared React and CSS bundle. The client mounts with the visitor's stored preferences. Sites hosts the static output; no application server or external image downloads are needed.
+The production build outputs a prerendered React page for every entry in `src/data/route-paths.js` and one standalone HTML profile in `dist/`, with a shared React and CSS bundle. The client mounts with the visitor's stored preferences. Sites hosts the static output; no application server or external image downloads are needed.
 
 ## Project structure
 
@@ -35,10 +35,10 @@ packages/ellie-ui/      Local npm workspace: reusable design system
   src/styles/           Shared component styles
   src/index.jsx         Public exports
 src/
-  data/                 Route paths, project metadata and case content
-  pages/                Portfolio pages and shared case study template
+  data/                 Route paths, project facts and the public profile
+  pages/                The Ellie UI showcase page
   layouts/              Design/presentation workspace shell and state
-  features/             Inspection, live CSS, theme controls, galleries, contact
+  features/             Presentation pages, case studies, inspection, live CSS, theme controls, galleries, contact
   styles/               Portfolio-specific styles, separate from the UI library
   App.jsx               Shared React app composition
   main.jsx              Client entry
@@ -70,18 +70,18 @@ export default function Example() {
 - `PortfolioButton` renders an anchor for an href and a native button for an action. Use `PortfolioLinkedInButton` for the branded icon. The generic `Button` serves workspace UI.
 - `PortfolioField` covers both text fields and text areas via `multiline`. `PortfolioSegmentedControl` uses a zero-based value and reports the selected index. Gallery arrows take Previous or Next.
 - For a first exercise, trace the View project label from `src/features/presentation/PresentationPages.jsx` to `PortfolioProjectCard` and its nested `PortfolioButton`. Look up `action/primary` in the project map, then try changing the accent in Design mode. Package styles target the library's component classes; portfolio foundation styles use the portfolio's named scope and the app supplies Clash Display and page layout.
-- `Card`, `Grid`, `Frame`, `Metric`, `Figure`, `Heading`, `Text`: reusable structure.
-- `ToggleGroup`, `SelectField`, `PaletteSwatch`, `Field`: controlled form primitives.
+- `Frame`, `Heading`, `Text`, `Image`: reusable structure. `Heading` and `Text` take a `variant` from `packages/ellie-ui/src/theme/typography.js`, the one place that sets text size, weight and line height. Do not set fonts in page CSS.
+- `ToggleGroup`, `SelectField`, `PaletteSwatch`: controlled form primitives.
 - `ThemeProvider`, `useTheme`: settings, updating/resetting, resolved CSS variables.
-- `resolveTokens(settings)`, `serializeCSS(tokens)`, `colourRatio(a,b)`: pure utilities for themed previews, CSS export, and contrast tests.
+- `resolveTokens(settings)`, `serializeCSS(tokens)`, `liveGroups`, `colourRatio(a,b)`: pure utilities for themed previews, CSS export, and contrast tests.
 
 Run `npm run build --workspace @ellie/ui` to build the package, or `npm test --workspace @ellie/ui` to build and inspect the package tarball without publishing it. See [the package README](packages/ellie-ui/README.md) for standalone-consumer setup.
 
 ## Theme architecture
 
-Palette primitives resolve into semantic variables consumed by the component styles. Settings for light/dark/high-contrast, accent, scale, spacing, radius, shadow and presentation intensity change the resolved values centrally. The live CSS panel reads those same values from context. The inspector reads the real rendered DOM, not hardcoded measurements. Components expose semantic `data-token` attributes to make them selectable without depending on their implementation.
+Palette primitives resolve into semantic variables consumed by the component styles. Settings for light/dark/high-contrast, accent, scale, spacing, radius, shadow and colour intensity change the resolved values centrally. The live CSS panel reads those same values from context, using the `liveGroups` list in `tokens.js`. The hover colour is derived from the action colour and stops short of failing AA contrast. The inspector reads the real rendered DOM, not hardcoded measurements. Components expose semantic `data-token` attributes to make them selectable without depending on their implementation.
 
-New components belong in the library only if they can be used without portfolio content or navigation. New case studies belong in app data/routes and reuse the case-study page template. Presentation and workspace chrome remain app styles.
+New components belong in the library only if they can be used without portfolio content or navigation. New case studies belong in app data/routes and reuse the shared case study sections and blocks. Presentation and workspace chrome remain app styles.
 
 ## Checks
 

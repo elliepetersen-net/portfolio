@@ -11,14 +11,14 @@ import {
     PresentationAbout,
     PresentationContact,
 } from "../features/presentation/PresentationPages.jsx";
-import { navigation } from "../data/routes.jsx";
+import { navigation, systemPageAvailable } from "../data/routes.jsx";
 import { useStudio } from "./StudioContext.jsx";
 import { PropertiesPanel } from "../features/theme/PropertiesPanel.jsx";
 import {
     GridGuide,
     MeasurementOverlay,
 } from "../features/inspector/InspectionPanel.jsx";
-function Header({ route }) {
+function Header() {
     const { toggleNav, toggleProps, navExpanded, propertiesExpanded } =
         useStudio();
     return (
@@ -33,7 +33,7 @@ function Header({ route }) {
                     aria-expanded={navExpanded}
                     onClick={toggleNav}
                 >
-                    <Icon name="bars" size={20} />
+                    <Icon name="bars" size={24} />
                 </button>
                 <RouterLink
                     className="workspace-mark"
@@ -48,21 +48,6 @@ function Header({ route }) {
                 </div>
             </div>
             <ModeSwitch />
-            <nav className="presentation-nav" aria-label="Portfolio navigation">
-                {navigation
-                    .filter((x) => ["home", "about", "contact"].includes(x.id))
-                    .map((x) => (
-                        <RouterLink
-                            key={x.id}
-                            to={x.href}
-                            aria-current={
-                                route.id === x.id ? "page" : undefined
-                            }
-                        >
-                            {x.id === "home" ? "Home" : x.label}
-                        </RouterLink>
-                    ))}
-            </nav>
             <div className="head-actions">
                 <button
                     type="button"
@@ -73,7 +58,7 @@ function Header({ route }) {
                     aria-label="Toggle properties"
                     onClick={toggleProps}
                 >
-                    <Icon name="gear" size={20} />
+                    <Icon name="gear" size={24} />
                 </button>
             </div>
         </header>
@@ -115,9 +100,9 @@ function Sidebar({ route }) {
                 <div className="nav-group">Pages</div>
                 {pageLink(navigation[0])}
                 <div className="subpages">
-                    {navigation.slice(1, 5).map(pageLink)}
+                    {navigation.slice(1, -2).map(pageLink)}
                 </div>
-                {navigation.slice(5).map(pageLink)}
+                {navigation.slice(-2).map(pageLink)}
                 {route.layers.length > 0 && (
                     <>
                         <div className="nav-group">On this canvas</div>
@@ -150,14 +135,13 @@ const portfolioPages = {
     home: PresentationHome,
     about: PresentationAbout,
     contact: PresentationContact,
-    system: System,
+    ...(systemPageAvailable && { system: System }),
     dashboard: ReferenceCase,
     "design-system": ReferenceCase,
     lounge: ReferenceCase,
 };
 
-// The reference case studies render a numbered desktop frame and a
-// responsive article. Only the article has the original section IDs.
+// Case study layer links use zero-based section IDs and numbered frame names.
 function scrollToLayer(hash) {
     if (!hash) return window.scrollTo(0, 0);
     let id = hash.slice(1);
@@ -180,7 +164,7 @@ function scrollToLayer(hash) {
 function PortfolioPage({ route, design }) {
     const { settings, tokens } = useTheme();
     const { inspect, selectElement } = useStudio();
-    const Page = portfolioPages[route.id] || route.component;
+    const Page = portfolioPages[route.id];
 
     function capture(event) {
         if (event.type === "keydown" && !["Enter", " "].includes(event.key))
@@ -293,7 +277,7 @@ export default function PortfolioShell({ route }) {
             <a className="skip" href="#canvas">
                 Skip to content
             </a>
-            <Header route={route} />
+            <Header />
             <Sidebar route={route} />
             <PropertiesPanel />
             <div className="workspace">

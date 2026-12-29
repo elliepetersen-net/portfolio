@@ -13,7 +13,7 @@ body:not(.presentation)
     --ink: var(--chrome-text);
     --muted: var(--chrome-muted);
     --line: var(--chrome-line);
-    --radius: 5px;
+    --radius: 4px;
     font-family:
         Inter,
         -apple-system,
@@ -35,7 +35,7 @@ body:not(.presentation)
 }
 
 .workspace-sidebar :is(.page-link, .layer-link, .subpages .page-link) {
-    padding: 5px 8px;
+    padding: var(--space-4) var(--space-8);
     font-size: 12px;
     line-height: 18px;
     color: var(--chrome-text);
@@ -61,7 +61,7 @@ body:not(.presentation)
     background: var(--control-fill);
 }
 .properties .setting {
-    padding-block: 14px;
+    padding-block: var(--space-16);
 }
 .properties .setting label {
     font-size: 11px;
@@ -71,9 +71,9 @@ body:not(.presentation)
 .properties .options {
     display: flex;
     flex-wrap: wrap;
-    padding: 2px;
-    gap: 2px;
-    border-radius: 6px;
+    padding: var(--space-4);
+    gap: var(--space-4);
+    border-radius: 4px;
     background: var(--control-fill);
 }
 .properties .options button {
@@ -83,10 +83,10 @@ body:not(.presentation)
     font-size: 12px;
     line-height: 16px;
     font-weight: 500;
-    min-height: 26px;
+    min-height: 24px;
     border: 1px solid transparent;
     border-radius: 4px;
-    padding: 4px;
+    padding: 0 var(--space-4);
     color: var(--chrome-text);
     background: transparent;
 }
@@ -106,14 +106,18 @@ body:not(.presentation)
 .properties :is(.presentation-preview, .reset) {
     font: inherit;
     font-size: 12px;
-    padding: 6px 8px;
-    border-radius: 5px;
+    padding: var(--space-4) var(--space-8);
+    border-radius: 4px;
     color: var(--chrome-text);
     border: 1px solid transparent;
     background: var(--control-fill);
     display: flex;
     align-items: center;
     line-height: 1;
+}
+.properties .presentation-preview {
+    width: 100%;
+    margin-top: var(--space-8);
 }
 .properties :is(.presentation-preview, .reset) {
     justify-content: center;
@@ -126,7 +130,7 @@ body:not(.presentation)
 }
 .properties .swatches {
     grid-template-columns: repeat(auto-fit, minmax(24px, 1fr));
-    gap: 8px;
+    gap: var(--space-8);
 }
 .properties .swatch {
     width: 24px;
@@ -156,16 +160,16 @@ body:not(.presentation) .canvas-bar {
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    gap: 4px;
-    padding: 8px;
+    gap: var(--space-4);
+    padding: var(--space-8);
     border-bottom: 1px solid var(--chrome-line);
 }
 
 .properties .panel-tabs button {
     background: transparent;
     border: none;
-    border-radius: 6px;
-    padding: 6px 8px;
+    border-radius: 4px;
+    padding: var(--space-4) var(--space-8);
     font-size: 12px;
     font-weight: 400;
     color: var(--panel-muted);
@@ -191,13 +195,13 @@ body:not(.presentation) .canvas-bar {
 .radius-field {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: var(--space-4);
     width: 100%;
-    height: 28px;
-    padding: 0 6px;
+    height: 32px;
+    padding: 0 var(--space-4);
     background: var(--control-fill);
     border: 1px solid transparent;
-    border-radius: 5px;
+    border-radius: 4px;
     color: var(--panel-muted);
 }
 .radius-field svg {
@@ -229,7 +233,7 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
 }
 /* Spacing between consecutive segmented controls */
 .properties .options + .options {
-    margin-top: 8px;
+    margin-top: var(--space-8);
 }
 /* Figma-style dropdowns */
 
@@ -239,14 +243,14 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
     align-items: center;
     line-height: 1;
     width: 100%;
-    height: 28px;
-    padding: 0 28px 0 8px;
+    height: 32px;
+    padding: 0 var(--space-32) 0 var(--space-8);
     font-size: 12px;
     font-weight: 400;
     color: var(--chrome-text);
     background-color: var(--panel-bg);
     border: 1px solid var(--chrome-line);
-    border-radius: 6px;
+    border-radius: 4px;
     cursor: pointer;
 
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M3 4.5L6 7.5L9 4.5' stroke='%23757575' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
@@ -280,9 +284,9 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
         background: #1e1e1e;
         color: #ffffff;
         border: none;
-        border-radius: 12px;
-        padding: 8px;
-        margin-block: 4px;
+        border-radius: 8px;
+        padding: var(--space-8);
+        margin-block: var(--space-4);
         box-shadow:
             0 4px 16px rgba(0, 0, 0, 0.18),
             0 2px 6px rgba(0, 0, 0, 0.12);
@@ -291,11 +295,11 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
     .properties select option {
         display: flex;
         align-items: center;
-        gap: 6px;
-        min-height: 26px;
-        padding: 5px 8px;
+        gap: var(--space-4);
+        min-height: 24px;
+        padding: var(--space-4) var(--space-8);
         border: none;
-        border-radius: 5px;
+        border-radius: 4px;
         background: transparent;
         color: #ffffff;
         font-size: 12px;
@@ -322,7 +326,7 @@ body:not(.presentation) .properties .radius-field input:focus-visible {
 /* Figma-style artboard name */
 
 body:not(.presentation) .canvas-bar {
-    margin-bottom: 6px;
+    margin-bottom: var(--space-4);
     padding: 0;
     background: transparent;
 }
@@ -351,7 +355,7 @@ body:not(.presentation) .canvas-bar {
     flex-shrink: 0;
     box-sizing: border-box;
     padding: 0;
-    border-radius: 6px;
+    border-radius: 4px;
     cursor: pointer;
 }
 
@@ -383,8 +387,8 @@ body:not(.presentation) .canvas-bar {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 2px;
-    padding: 3px;
+    gap: var(--space-4);
+    padding: var(--space-4);
     height: 40px;
     box-sizing: border-box;
     background: light-dark(#f5f5f5, #323232);
@@ -401,12 +405,12 @@ body:not(.presentation) .canvas-bar {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
+    gap: var(--space-4);
     height: 100%;
-    padding: 0 13px;
+    padding: 0 var(--space-16);
     box-sizing: border-box;
     border: 1px solid transparent;
-    border-radius: 5px;
+    border-radius: 4px;
     background: transparent;
     color: light-dark(#171717, #ffffff);
     font-family: inherit;
@@ -471,7 +475,7 @@ body:not(.presentation) .canvas-bar {
 
 .figma-portfolio > .mode-switch {
     position: fixed;
-    top: 9px;
+    top: 8px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 100;
@@ -503,12 +507,12 @@ body:not(.presentation) .canvas-bar {
 
 @media (max-width: 700px) {
     .mode-switch button {
-        padding: 0 9px;
+        padding: 0 var(--space-8);
         font-size: 12px;
     }
 
     body.presentation .figma-portfolio .figma-navigation {
-        margin-top: 58px;
+        margin-top: 56px;
     }
 }
 
@@ -550,18 +554,27 @@ body:not(.presentation) {
 /* Workspace panel widths */
 
 body:not(.presentation) {
-    --left: 250px;
-    --right: 330px;
+    --left: 248px;
+    --right: 328px;
 }
 
 /* Tablet */
 
 @media (min-width: 851px) and (max-width: 1200px) {
     body:not(.presentation) {
-        --left: 220px;
+        --left: 216px;
     }
 
     .workspace-sidebar {
         width: var(--left);
     }
+}
+
+/* Panel controls share one 32px height */
+.properties :is(.presentation-preview, .reset, .panel-tabs button) {
+    min-height: 32px;
+}
+.properties select {
+    height: 32px;
+    gap: var(--space-8);
 }

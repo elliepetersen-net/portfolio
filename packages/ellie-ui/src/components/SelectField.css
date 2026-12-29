@@ -2,7 +2,7 @@
     display: block;
     font-size: 14px;
     font-weight: bold;
-    margin: 0 0 7px;
+    margin: 0 0 var(--space-8);
 }
 .ellie-ui-select {
     width: 100%;
@@ -10,7 +10,7 @@
     color: var(--ink);
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    padding: 12px;
-    margin: 0 0 17px;
+    padding: var(--space-8);
+    margin: 0 0 var(--space-16);
     font: inherit;
 }

@@ -3,13 +3,12 @@ export const projects = {
         id: "dashboard",
         galleries: {
             overview: {
-                type: "device",
                 images: [
-                    "dashboard-overview.webp",
-                    "dashboard-detail.webp",
-                    "dashboard-filter.webp",
-                    "dashboard-benchmark.webp",
-                    "dashboard-mobile.webp",
+                    "/assets/dashboard-overview.webp",
+                    "/assets/dashboard-detail.webp",
+                    "/assets/dashboard-filter.webp",
+                    "/assets/dashboard-benchmark.webp",
+                    "/assets/dashboard-mobile.webp",
                 ],
             },
         },
@@ -17,7 +16,8 @@ export const projects = {
         subtitle: "Making employee data actionable",
         description:
             "An employer-facing dashboard that turns complex employee experience and psychometric data into actionable insights for managers.",
-        asset: "/assets/figma/dashboard-cover.svg",
+        intro: "An employer-facing dashboard that collects complex employee experience and psychometric data generated through Lounge and turns it into actionable insights for managers.",
+        asset: "/assets/dashboard-cover.svg",
         mobileAsset: "/assets/dashboard-mobile.webp",
         theme: "dashboard",
         tag: "Enterprise analytics · B2B SaaS",
@@ -29,26 +29,21 @@ export const projects = {
         id: "design-system",
         galleries: {
             overview: {
-                type: "image",
-                includeOriginal: true,
                 images: [
-                    "ds-frame1.webp",
-                    "ds-frame2.webp",
-                    "ds-frame3.webp",
-                    "ds-frame4.webp",
+                    "/assets/colors-brand.webp",
+                    "/assets/colors-accent.webp",
+                    "/assets/buttons.svg",
+                    "/assets/dropdowns.svg",
                 ],
-            },
-            documentation: {
-                type: "device",
-                // Missing from public/assets at installation: "overview.webp", "details.webp", "mobile-home.webp"
-                images: ["Frame 1450.png"],
             },
         },
         name: "Design System",
         subtitle: "A shared language for product design",
         description:
             "A scalable design system built for everyone at Welliba, from psychologists translating psychometric concepts into interfaces, to designers creating experiences and developers bringing them to production.",
-        asset: "/assets/ds-cover.webp",
+        intro: "A scalable design system built for everyone at Welliba, from psychologists translating psychometric concepts into interfaces, to designers creating experiences and developers bringing them to production.",
+        asset: "/assets/ds-cover.svg",
+        cover: "/assets/figma/ds-cover.svg",
         theme: "ds",
         tag: "Design systems · Product leadership",
         team: "3 UX/UI Designers, 5 Frontend Developers",
@@ -59,12 +54,14 @@ export const projects = {
         id: "lounge",
         galleries: {
             overview: {
-                type: "device",
                 images: [
-                    "lounge-hub.webp",
-                    "lounge-activity.webp",
-                    "lounge-insights.webp",
-                    "lounge-mobile.webp",
+                    "/assets/Lounge/lounge.svg",
+                    "/assets/Lounge/activities.svg",
+                    "/assets/Lounge/insights-1.svg",
+                    "/assets/Lounge/insights-2.svg",
+                    "/assets/Lounge/eNPS.svg",
+                    "/assets/Lounge/mood.svg",
+                    "/assets/Lounge/lounge-mobile.webp",
                 ],
             },
         },
@@ -72,8 +69,9 @@ export const projects = {
         subtitle: "Connecting insights with action",
         description:
             "An employee-facing experience hub that turns psychometric insights into opportunities for action and helps organisations understand and improve employee experience and wellbeing.",
-        asset: "/assets/lounge-cover.webp",
-        mobileAsset: "/assets/lounge-mobile.webp",
+        intro: "An employee-facing experience hub that turns psychometric insights into opportunities for action, while generating meaningful data that helps organisations understand and improve the employee experience (EX) and well-being.",
+        asset: "/assets/Lounge/lounge-cover.svg",
+        mobileAsset: "/assets/Lounge/lounge-mobile.webp",
         theme: "lounge",
         tag: "Employee experience · Mobile & web",
         team: "2 UX/UI Designers, 5 Frontend Developers, 1 User Tester",

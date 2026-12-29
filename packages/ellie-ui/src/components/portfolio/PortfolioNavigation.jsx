@@ -1,5 +1,6 @@
 import React from "react";
 import { Image } from "../Image.jsx";
+import { typeProps } from "../../theme/typography.js";
 import { cx } from "../utils.js";
 
 export function PortfolioNavigation({
@@ -24,6 +25,7 @@ export function PortfolioNavigation({
           <LinkComponent
             key={id}
             href={href}
+            {...typeProps("body-md")}
             aria-current={current === id ? "page" : undefined}
           >
             {label}

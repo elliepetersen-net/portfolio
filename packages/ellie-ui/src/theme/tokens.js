@@ -1,7 +1,6 @@
+import { strongWeight } from "./typography.js";
 import {
-    portfolioColourRoles,
     portfolioCSSName,
-    portfolioColourKeys,
     portfolioVariables,
 } from "./portfolio-foundations.js";
 export const palettes = {
@@ -16,7 +15,7 @@ export const palettes = {
 export const defaults = {
     mode: "light",
     accent: "signature",
-    radius: "6",
+    radius: "8",
     density: "comfortable",
     inspect: false,
     font: "editorial",
@@ -24,15 +23,12 @@ export const defaults = {
     width: "standard",
     shadow: "off",
     motion: "system",
-    view: "design",
+    view: "presentation",
     grid: false,
     measure: true,
     panel: "properties",
     intensity: "balanced",
-    layout: "editorial",
-    images: "immersive",
     sections: "bands",
-    borders: "subtle",
 };
 export function colourRatio(f, b) {
     const calc = (h) => {
@@ -51,20 +47,43 @@ export function colourRatio(f, b) {
     );
 }
 
+function mix(a, b, weight) {
+    const channel = (hex, i) => parseInt(hex.slice(1 + i * 2, 3 + i * 2), 16);
+    return (
+        "#" +
+        [0, 1, 2]
+            .map((i) =>
+                Math.round(
+                    channel(a, i) * weight + channel(b, i) * (1 - weight),
+                )
+                    .toString(16)
+                    .padStart(2, "0"),
+            )
+            .join("")
+    );
+}
+
+// Tint the action by up to 20%, stopping while its label still meets AA.
+export function hoverColour(action, text) {
+    for (let percent = 80; percent < 100; percent += 2) {
+        const colour = mix(action, text, percent / 100);
+        if (parseFloat(colourRatio(text, colour)) >= 4.5) return colour;
+    }
+    return action;
+}
+
 export function resolveTokens(settings = {}) {
     const s = { ...defaults, ...settings };
     const p = palettes[s.accent] || palettes.blue,
         dark = s.mode !== "light",
         hc = s.mode === "contrast";
-    const font = {
-        editorial: ['"Clash Display", Arial, sans-serif', "Georgia, serif"],
-        sans: ["Arial, Helvetica, sans-serif", "Arial, Helvetica, sans-serif"],
-        serif: ["Georgia, serif", "Georgia, serif"],
-        mono: [
-            "ui-monospace, Consolas, monospace",
-            "ui-monospace, Consolas, monospace",
-        ],
-    }[s.font] || ['"Clash Display", Arial, sans-serif', "Georgia, serif"];
+    const fonts = {
+        editorial: '"Clash Display", Arial, sans-serif',
+        sans: "Arial, Helvetica, sans-serif",
+        serif: "Georgia, serif",
+        mono: "ui-monospace, Consolas, monospace",
+    };
+    const font = fonts[s.font] || fonts.editorial;
     const vars = {
         "--surface": hc ? "#000000" : dark ? "#18191d" : "#e9eaee",
         "--paper": hc ? "#000000" : dark ? "#24252a" : "#ffffff",
@@ -80,19 +99,19 @@ export function resolveTokens(settings = {}) {
         "--chrome-line": hc ? "#ffffff" : dark ? "#41434b" : "#dfe1e7",
         "--radius": s.radius + "px",
         "--gap":
-            ({ compact: 12, comfortable: 24, spacious: 36 }[s.density] || 24) +
+            ({ compact: 16, comfortable: 24, spacious: 40 }[s.density] || 24) +
             "px",
         "--space":
-            ({ compact: 20, comfortable: 32, spacious: 48 }[s.density] || 32) +
+            ({ compact: 24, comfortable: 32, spacious: 48 }[s.density] || 32) +
             "px",
+        "--weight-strong": String(strongWeight),
         "--scale": String((Number(s.scale) || 100) / 100),
         "--canvas-width":
             ({ narrow: 800, standard: 1160, wide: 1440 }[s.width] || 1160) +
             "px",
         "--shadow": s.shadow === "on" ? "0 8px 24px #00000020" : "none",
-        "--display": font[0],
-        "--body": font[0],
-        "--serif": font[1],
+        "--display": font,
+        "--body": font,
     };
     const intensity = ["minimal", "balanced", "bold"].includes(s.intensity)
         ? s.intensity
@@ -116,48 +135,8 @@ export function resolveTokens(settings = {}) {
               ? "#f3f4f6"
               : p[3];
     Object.assign(vars, {
-        "--presentation-paper": dark ? vars["--paper"] : "#f5ebe3",
-        "--presentation-ink": dark ? vars["--ink"] : "#3d312a",
-        "--presentation-muted": dark ? vars["--muted"] : "#6a5145",
-        "--presentation-line": dark ? vars["--line"] : "#c5b4a8",
-        "--brand-surface": brandSurface,
-        "--brand-text": brandText,
-        "--brand-heading-accent": hc
-            ? "#ffde59"
-            : intensity === "bold"
-              ? "#ffffff"
-              : intensity === "minimal"
-                ? vars["--accent"]
-                : dark
-                  ? p[1]
-                  : s.accent === "peach"
-                    ? p[3]
-                    : p[0],
-        "--subtle-surface":
-            intensity === "minimal"
-                ? vars["--paper"]
-                : hc
-                  ? "#282500"
-                  : dark
-                    ? p[3]
-                    : p[2],
-        "--inverse-surface": hc
-            ? "#000000"
-            : intensity === "minimal"
-              ? vars["--ink"]
-              : p[3],
-        "--inverse-text": intensity === "minimal" ? vars["--paper"] : "#ffffff",
-        "--inverse-accent": intensity === "minimal" ? vars["--paper"] : p[1],
-        "--brand-action": intensity === "bold" ? "#ffffff" : vars["--accent"],
-        "--brand-on-action": intensity === "bold" ? p[0] : vars["--on-accent"],
-        "--project-border":
-            s.borders === "none"
-                ? "0px"
-                : s.borders === "strong"
-                  ? "2px"
-                  : "1px",
         "--gallery-gap":
-            ({ compact: 24, comfortable: 45, spacious: 70 }[s.density] || 45) +
+            ({ compact: 24, comfortable: 48, spacious: 72 }[s.density] || 48) +
             "px",
     });
 
@@ -188,34 +167,43 @@ export function resolveTokens(settings = {}) {
               "surface/comparison-overlay": dark ? "#ffffff26" : "#0000001a",
           });
     Object.assign(vars, portfolio);
-    // Retain legacy reference aliases for existing case-study markup.
-    for (const [alias, role] of Object.entries({
-        page: "background/page",
-        card: "surface/card",
-        heading: "text/heading",
-        body: "text/body",
-        action: "action/primary",
-        "action-text": "text/on-action",
-        border: "border/field",
-    }))
-        vars["--reference-" + alias] = portfolio[portfolioCSSName(role)];
+    const action = portfolio[portfolioCSSName("action/primary")];
+    const onAction = portfolio[portfolioCSSName("text/on-action")];
+    Object.assign(vars, {
+        "--motion-duration-fast": "200ms",
+        "--motion-duration-slow": "320ms",
+        "--motion-easing-standard": "cubic-bezier(.22,.61,.36,1)",
+        "--action-primary-hover": hoverColour(action, onAction),
+        "--text-on-action-hover": onAction,
+    });
     return vars;
 }
-export const liveKeys = [
-    "--accent",
-    "--on-accent",
-    ...portfolioColourKeys,
-    "--presentation-paper",
-    "--presentation-ink",
-    "--brand-surface",
-    "--subtle-surface",
-    "--inverse-surface",
-    "--radius",
-    "--gap",
-    "--space",
-    "--scale",
-    "--display",
+// Everything the shared action, surfaces and type need, in display order.
+export const liveGroups = [
+    [
+        "Colour",
+        [
+            "background/page",
+            "surface/card",
+            "text/heading",
+            "text/body",
+            "action/primary",
+            "text/on-action",
+        ].map(portfolioCSSName),
+    ],
+    [
+        "Interaction",
+        [
+            "--action-primary-hover",
+            "--text-on-action-hover",
+            "--motion-duration-fast",
+            "--motion-easing-standard",
+        ],
+    ],
+    ["Space & shape", ["--radius", "--gap", "--space", "--scale"]],
+    ["Typography", ["--display"]],
 ];
+const liveKeys = liveGroups.flatMap(([, keys]) => keys);
 export function serializeCSS(tokens, keys = liveKeys) {
     return (
         ":root {\n" +

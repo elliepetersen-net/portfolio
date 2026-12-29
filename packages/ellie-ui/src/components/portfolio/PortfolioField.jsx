@@ -1,4 +1,5 @@
 import React from "react";
+import { typeProps } from "../../theme/typography.js";
 
 export function PortfolioField({
   id,
@@ -6,6 +7,7 @@ export function PortfolioField({
   label,
   placeholder,
   multiline = false,
+  style,
   ...props
 }) {
   const Tag = multiline ? "textarea" : "input";
@@ -17,8 +19,14 @@ export function PortfolioField({
       }
       data-figma-node={multiline ? "3:662" : "3:657"}
     >
-      <label htmlFor={id}>{label}</label>
-      <Tag id={id} name={name} placeholder={placeholder} {...props} />
+      <label htmlFor={id} {...typeProps("body-md")}>{label}</label>
+      <Tag
+        id={id}
+        name={name}
+        placeholder={placeholder}
+        {...typeProps("body-md", style)}
+        {...props}
+      />
     </div>
   );
 }

@@ -77,9 +77,8 @@ export function InspectionPanel() {
     );
 }
 export function GridGuide() {
-    const result = useMeasuredLayout();
     return (
-        <div className="grid-guide" aria-hidden="true" style={result?.guides}>
+        <div className="grid-guide" aria-hidden="true">
             {Array.from({ length: 12 }, (_, i) => (
                 <i key={i} />
             ))}

@@ -23,11 +23,6 @@
       "label": "Lounge"
     },
     {
-      "id": "system",
-      "href": "/system/",
-      "label": "Ellie UI"
-    },
-    {
       "id": "about",
       "href": "/about/",
       "label": "About"
@@ -168,7 +163,7 @@
     {
       "role": "text/body",
       "css": "--portfolio-text-body",
-      "signature": "#786053"
+      "signature": "#604a3e"
     },
     {
       "role": "text/on-action",
@@ -178,12 +173,12 @@
     {
       "role": "text/field-label",
       "css": "--portfolio-text-field-label",
-      "signature": "#7c7069"
+      "signature": "#604a3e"
     },
     {
       "role": "text/placeholder",
       "css": "--portfolio-text-placeholder",
-      "signature": "#7c706999"
+      "signature": "#6a5145"
     },
     {
       "role": "action/primary",

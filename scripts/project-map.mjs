@@ -10,6 +10,7 @@ const server = await createServer({ server: { middlewareMode: true, hmr: false, 
 try {
   const ui = await server.ssrLoadModule("@ellie/ui");
   const { navigation, getRoute } = await server.ssrLoadModule("/src/data/routes.jsx");
+  const { showSystemPage } = await server.ssrLoadModule("/src/data/route-paths.js");
   const { LiveThemePanel } = await server.ssrLoadModule("/src/features/live-theme/LiveThemePanel.jsx");
   const { StudioProvider } = await server.ssrLoadModule("/src/layouts/StudioContext.jsx");
   const { MemoryRouter } = await server.ssrLoadModule("react-router");
@@ -37,7 +38,8 @@ try {
     const tag = demo.match(new RegExp('<button[^>]*id="' + id + '"[^>]*>'))?.[0];
     assert.match(tag || "", /data-figma-node="3:646"/, id + " must use the portfolio action");
   }
-  assert.match(demo, /<a[^>]*data-figma-node="3:646"[^>]*href="\/system\/"|<a[^>]*href="\/system\/"[^>]*data-figma-node="3:646"/);
+  if (showSystemPage) assert.match(demo, /<a[^>]*data-figma-node="3:646"[^>]*href="\/system\/"|<a[^>]*href="\/system\/"[^>]*data-figma-node="3:646"/);
+  else assert.doesNotMatch(demo, /\/system\//);
   assert.doesNotMatch(demo, /sample-(primary|secondary|tertiary)/);
   const routes = navigation.map(({id, href, label}) => {
     assert.equal(getRoute(href).id, id);

@@ -115,7 +115,7 @@ export function StudioProvider({ children }) {
         Object.entries(flags).forEach(([key, value]) =>
             b.classList.toggle(key, Boolean(value)),
         );
-        ["intensity", "layout", "images", "sections", "borders"].forEach(
+        ["intensity", "sections"].forEach(
             (key) => (b.dataset[key] = settings[key]),
         );
         if (!inspect) setSelected(null);
