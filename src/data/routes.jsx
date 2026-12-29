@@ -1,22 +1,38 @@
-import Home from "../pages/Home.jsx";
-import About from "../pages/About.jsx";
-import Contact from "../pages/Contact.jsx";
-import System from "../pages/System.jsx";
-import CaseStudy from "../pages/CaseStudy.jsx";
-import dashboard from "./dashboard.jsx";
-import designSystem from "./design-system.jsx";
-import lounge from "./lounge.jsx";
 import { projects } from "./projects.js";
-import { routePaths } from "./route-paths.js";
-const caseSections = {
-    dashboard: dashboard,
-    "design-system": designSystem,
-    lounge: lounge,
+import { routePaths, showSystemPage } from "./route-paths.js";
+
+// Hidden pages can still be opened by address in development.
+export const systemPageAvailable = showSystemPage || import.meta.env.DEV;
+
+const caseLayers = {
+    dashboard: [
+        { id: "section-0", title: "Overview & challenge" },
+        { id: "section-1", title: "Discovery" },
+        { id: "section-2", title: "User journey" },
+        { id: "section-3", title: "From Lounge to Dashboard" },
+        { id: "section-4", title: "Design process" },
+        { id: "section-5", title: "Feedback & iteration" },
+        { id: "section-6", title: "Impact" },
+    ],
+    "design-system": [
+        { id: "section-0", title: "Overview & challenge" },
+        { id: "section-1", title: "Discovery & audit" },
+        { id: "section-2", title: "Strategy & architecture" },
+        { id: "section-3", title: "Building the system" },
+        { id: "section-4", title: "Impact" },
+        { id: "section-5", title: "Reflection" },
+    ],
+    lounge: [
+        { id: "section-0", title: "Overview & challenge" },
+        { id: "section-1", title: "Discovery" },
+        { id: "section-2", title: "Understanding the user" },
+        { id: "section-3", title: "UX strategy & design decisions" },
+        { id: "section-4", title: "Impact" },
+    ],
 };
 const pages = {
     home: {
         title: "Portfolio",
-        component: Home,
         layers: [
             { id: "headline", title: "Headline" },
             { id: "work", title: "Selected work" },
@@ -25,7 +41,6 @@ const pages = {
     },
     about: {
         title: "About",
-        component: About,
         layers: [
             { id: "about-intro", title: "Introduction" },
             { id: "photography", title: "Photography" },
@@ -33,21 +48,20 @@ const pages = {
     },
     contact: {
         title: "Contact",
-        component: Contact,
         layers: [{ id: "contact-intro", title: "Contact" }],
     },
-    system: {
-        title: "Design system",
-        component: System,
-        layers: [{ id: "foundations", title: "Foundations" }],
-    },
+    ...(systemPageAvailable && {
+        system: {
+            title: "Design system",
+            layers: [{ id: "foundations", title: "Foundations" }],
+        },
+    }),
 };
-for (const [id, sections] of Object.entries(caseSections))
+for (const [id, layers] of Object.entries(caseLayers))
     pages[id] = {
         title: projects[id].name,
-        component: CaseStudy,
-        props: { id, sections },
-        layers: sections,
+        props: { id },
+        layers,
     };
 export function getRoute(pathname) {
     const id = pathname.replace(/^\/|\/$/g, "") || "home";

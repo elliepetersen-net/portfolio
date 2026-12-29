@@ -4,7 +4,6 @@ import {
     ToggleGroup,
     PaletteSwatch,
     SelectField,
-    TokenValue,
     palettes,
     colourRatio,
     useTheme,
@@ -130,7 +129,7 @@ export function PropertiesPanel() {
                         </div>
                         <div className="property-value">
                             <span>action.primary</span>
-                            <code>{tokens["--accent"]}</code>
+                            <code>{tokens["--portfolio-action-primary"]}</code>
                         </div>
                     </Group>
                     <Group title="Presentation style">
@@ -143,41 +142,12 @@ export function PropertiesPanel() {
                                 ["bold", "Bold"],
                             ]}
                         />
-                        <Select
-                            name="layout"
-                            id="presentation-layout"
-                            label="Project layout"
-                            options={[
-                                ["editorial", "Portfolio grid"],
-                                ["gallery", "Featured gallery"],
-                                ["modular", "Modular grid"],
-                            ]}
-                        />
-                        <Select
-                            name="images"
-                            id="image-treatment"
-                            label="Image treatment"
-                            options={[
-                                ["immersive", "Full bleed"],
-                                ["framed", "Framed"],
-                                ["floating", "Floating"],
-                            ]}
-                        />
                         <Toggle
                             name="sections"
                             label="Section style"
                             options={[
                                 ["bands", "Bands"],
                                 ["continuous", "Continuous"],
-                            ]}
-                        />
-                        <Toggle
-                            name="borders"
-                            label="Borders"
-                            options={[
-                                ["none", "None"],
-                                ["subtle", "Subtle"],
-                                ["strong", "Strong"],
                             ]}
                         />
                         <Button
@@ -250,7 +220,7 @@ export function PropertiesPanel() {
                                 type="number"
                                 min="0"
                                 max="40"
-                                step="1"
+                                step="4"
                                 value={radiusInput ?? settings.radius}
                                 onChange={(e) => {
                                     const value = e.target.value;
@@ -310,11 +280,11 @@ export function PropertiesPanel() {
                             ]}
                         />
                         <div className="contrast-readout">
-                            <span>Text / surface</span>
+                            <span>Body text / page</span>
                             <strong id="contrast-ratio">
                                 {colourRatio(
-                                    tokens["--ink"],
-                                    tokens["--paper"],
+                                    tokens["--portfolio-text-body"],
+                                    tokens["--portfolio-background-page"],
                                 )}
                             </strong>
                         </div>
@@ -322,8 +292,8 @@ export function PropertiesPanel() {
                             <span>Button text</span>
                             <strong id="button-ratio">
                                 {colourRatio(
-                                    tokens["--on-accent"],
-                                    tokens["--accent"],
+                                    tokens["--portfolio-text-on-action"],
+                                    tokens["--portfolio-action-primary"],
                                 )}
                             </strong>
                         </div>
@@ -365,8 +335,9 @@ export function PropertiesPanel() {
                             ]}
                         />
                         <p className="panel-help">
-                            The canvas uses 12 columns. Selected elements show
-                            measured padding and gutters.
+                            The page uses 12 columns, or 4 on phones. Spacing
+                            shows the distance between elements in pixels, plus
+                            padding.
                         </p>
                     </Group>
                     <InspectionPanel />

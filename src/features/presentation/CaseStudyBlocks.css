@@ -1,0 +1,62 @@
+#canvas .reference-case-frame > .case-blocks {
+    display: grid;
+    grid-template-columns: repeat(var(--columns, 1), minmax(0, 1fr));
+    gap: var(--gallery-gap) var(--grid-gap);
+    width: var(--case-content-width);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    color: var(--figma-body);
+}
+#canvas .case-blocks > li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+#canvas .case-blocks > li > :is(h3, p) {
+    margin: 0;
+    letter-spacing: normal;
+}
+#canvas .case-blocks h3 {
+    color: var(--figma-heading);
+    text-wrap: balance;
+}
+#canvas .reference-case-frame > .case-blocks[data-layout="cards"] {
+    row-gap: var(--grid-gap);
+}
+#canvas .case-blocks[data-layout="cards"] > li {
+    padding: var(--space);
+    background: var(--figma-card);
+    border-radius: var(--figma-radius);
+    justify-content: top;
+    text-align: center;
+}
+.case-blocks[data-layout="metrics"] {
+    --columns: 2;
+    text-align: center;
+}
+#canvas .case-blocks[data-layout="metrics"] p {
+    color: var(--figma-heading);
+    text-wrap: balance;
+}
+@container casePage (min-width: 721px) {
+    .case-blocks:is([data-count="2"], [data-count="4"]) {
+        --columns: 2;
+    }
+    /* Neighbouring text columns need more air than the gutter gives. */
+    #canvas .case-blocks[data-layout="columns"] > li {
+        padding-inline-end: var(--space-32);
+    }
+}
+@container casePage (min-width: 981px) {
+    .case-blocks[data-count="3"] {
+        --columns: 3;
+    }
+}
+@container casePage (min-width: 1241px) {
+    .case-blocks[data-count="4"] {
+        --columns: 4;
+    }
+}

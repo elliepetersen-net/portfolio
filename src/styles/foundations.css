@@ -3,76 +3,51 @@
     background: var(--figma-page);
     color: var(--figma-body);
     font: 400 calc(16px * var(--scale))/1.47 var(--figma-font);
-    padding: clamp(24px, 4.1vw, 64px);
+    padding: clamp(var(--space-24), round(4.1vw, 8px), var(--space-64))
+        var(--figma-gutter);
     display: flex;
     flex-direction: column;
-    gap: 44px;
+    gap: var(--space-48);
     container-type: inline-size;
 }
-body:not(.presentation) .wrap[data-page="system"] {
-    padding: 0;
-}
-body:not(.presentation) .wrap[data-page="system"] footer {
-    margin-inline: var(--space);
-}
-:is(body.presentation, div.workspace) .figma-portfolio[data-route="system"] .portfolio-foundations {
-    max-width: 1568px;
-    margin: 0 auto;
-}
 .portfolio-foundations :is(h1, h2, h3) {
-    font-family: var(--figma-font);
     color: var(--figma-heading);
-    font-weight: 600;
     letter-spacing: normal;
     margin: 0;
-    line-height: 1.36;
 }
 .portfolio-foundations .foundation-intro h1 {
-    font-size: clamp(36px, 5cqw, 64px);
-    line-height: 1.1;
-    margin: 12px 0;
+    margin: var(--space-16) 0;
 }
 .portfolio-foundations .foundation-intro p {
     margin: 0;
-    font-size: 18px;
     color: var(--figma-body);
 }
 .portfolio-foundations .foundation-intro .foundation-label {
-    font:
-        500 13px/1.36 Arial,
-        sans-serif;
     letter-spacing: 1.8px;
 }
 .portfolio-foundations .foundation-section {
     border-top: 1px solid var(--figma-border);
-    padding-top: 18px;
+    padding-top: var(--space-16);
     display: flex;
     flex-direction: column;
-    gap: 18px;
-}
-.portfolio-foundations .foundation-section > h2 {
-    font-size: 26px;
-    line-height: 1.36;
+    gap: var(--space-16);
 }
 .portfolio-foundations .foundation-section > .foundation-guidance {
-    margin-top: -13px;
+    margin-top: -16px;
 }
 .portfolio-foundations .foundation-guidance {
-    font:
-        400 14px/1.36 Arial,
-        sans-serif;
     color: var(--figma-body);
     margin: 0;
 }
 .foundation-swatches {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 16px;
+    gap: var(--space-16) var(--grid-gap);
 }
 .foundation-swatch {
     display: flex;
     flex-direction: column;
-    gap: 7px;
+    gap: var(--space-8);
     min-width: 0;
 }
 .foundation-swatch-color {
@@ -81,16 +56,10 @@ body:not(.presentation) .wrap[data-page="system"] footer {
     border: 1px solid var(--figma-border);
 }
 .foundation-swatch span {
-    font:
-        500 13px/1.36 Arial,
-        sans-serif;
     color: var(--figma-heading);
     overflow-wrap: anywhere;
 }
 .foundation-swatch code {
-    font:
-        400 12px/1.36 Arial,
-        sans-serif;
     color: var(--figma-body);
     overflow-wrap: anywhere;
 }
@@ -98,57 +67,54 @@ body:not(.presentation) .wrap[data-page="system"] footer {
 .foundation-example {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: var(--space-8);
     min-width: 0;
 }
 .foundation-nav-boundary {
     border: 1px solid var(--figma-border);
-    border-radius: 12px;
-}
-.portfolio-foundations .foundation-section h3 {
-    font-size: 18px;
+    border-radius: 16px;
 }
 .foundation-examples {
     display: grid;
-    grid-template-columns: minmax(0, 570fr) minmax(0, 822fr);
-    gap: 48px;
+    grid-template-columns: var(--grid-template);
+    gap: var(--space-32) var(--grid-gap);
     align-items: start;
+}
+.foundation-examples > .foundation-example {
+    grid-column: var(--grid-narrow-left);
+    margin-inline-end: var(--grid-inset);
+}
+.foundation-examples > .foundation-controls {
+    grid-column: var(--grid-wide-right);
 }
 .foundation-controls {
     display: flex;
     flex-direction: column;
-    gap: 26px;
+    gap: var(--space-24);
     min-width: 0;
 }
 .foundation-inline {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 12px;
+    gap: var(--space-16);
 }
 .foundation-control-row {
     display: flex;
-    gap: 40px;
+    gap: var(--space-40);
     flex-wrap: wrap;
 }
 .foundation-segments {
-    gap: 16px;
+    gap: var(--space-16);
 }
 .foundation-usage {
     border: 1px solid var(--figma-border);
-    border-radius: 12px;
-    padding: 20px 24px;
+    border-radius: 16px;
+    padding: var(--space-24) var(--space-24);
 }
 .portfolio-foundations .foundation-usage p {
-    font:
-        400 14px/1.45 Arial,
-        sans-serif;
     color: var(--figma-body);
-    margin: 8px 0 0;
-}
-.portfolio-foundations .figma-card-copy h2 {
-    font-size: 24px;
-    line-height: 1.35;
+    margin: var(--space-8) 0 0;
 }
 .portfolio-foundations .figma-card-copy p {
     margin: 0;
@@ -159,25 +125,77 @@ body:not(.presentation) .wrap[data-page="system"] footer {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
     .foundation-examples {
-        grid-template-columns: 1fr;
-        gap: 30px;
+        grid-template-columns: minmax(0, 1fr);
     }
-    .foundation-example .figma-card {
-        max-width: 570px;
+    .foundation-examples > * {
+        grid-column: 1 !important;
+        margin-inline-end: 0 !important;
     }
 }
-@container (max-width:450px) {
+@container (max-width:512px) {
     .foundation-swatches {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .foundation-navigation .figma-navigation {
-        padding: 0 14px;
-        gap: 12px;
+        padding: 0 var(--space-16);
+        gap: var(--space-16);
     }
     .foundation-navigation nav {
-        gap: 10px;
+        gap: var(--space-8);
     }
-    .foundation-navigation nav a {
-        font-size: 14px;
+}
+
+.type-specimens {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+.type-specimens > div {
+    display: grid;
+    grid-template-columns: var(--grid-template);
+    column-gap: var(--grid-gap);
+    align-items: center;
+    border-top: 1px solid var(--figma-border);
+    padding-block: var(--space-16);
+}
+.type-specimens dd {
+    grid-column: 5 / -1;
+}
+.type-specimens dt {
+    grid-column: 1 / span 4;
+    display: grid;
+    gap: var(--space-4);
+}
+.type-specimens code,
+.type-specimens dd {
+    margin: 0;
+    color: var(--figma-heading);
+}
+@container (max-width: 700px) {
+    .type-specimens > div {
+        row-gap: var(--space-16);
     }
+    .type-specimens :is(dt, dd) {
+        grid-column: 1 / -1;
+    }
+}
+
+.spacing-steps {
+    display: grid;
+    gap: var(--space-8);
+    margin: 0;
+}
+.spacing-steps > div {
+    display: grid;
+    grid-template-columns: var(--grid-template);
+    column-gap: var(--grid-gap);
+    align-items: center;
+}
+.spacing-steps dt {
+    grid-column: 1 / span 2;
+}
+.spacing-steps dd {
+    grid-column: 3 / -1;
+    height: 16px;
+    margin: 0;
+    background: var(--figma-action);
 }

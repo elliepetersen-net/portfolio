@@ -38,7 +38,11 @@ export function ThemeProvider({
       })),
     [],
   );
-  const reset = useCallback(() => setSettings({ ...defaults }), []);
+  // Resetting the appearance should not switch the visitor's current mode.
+  const reset = useCallback(
+    () => setSettings(({ view }) => ({ ...defaults, view })),
+    [],
+  );
   useLayoutEffect(() => {
     try {
       localStorage.setItem(storageKey, JSON.stringify(settings));

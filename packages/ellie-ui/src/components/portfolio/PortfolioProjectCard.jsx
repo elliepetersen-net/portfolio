@@ -29,8 +29,8 @@ export function PortfolioProjectCard({
         )}
       </LinkComponent>
       <div className="figma-card-copy">
-        <Heading as="h2">{title}</Heading>
-        <Text>{description}</Text>
+        <Heading as="h3" variant="heading-3">{title}</Heading>
+        <Text variant="body-md">{description}</Text>
       </div>
       <PortfolioButton as={LinkComponent} href={href}>
         {actionLabel}

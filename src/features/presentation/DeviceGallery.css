@@ -23,9 +23,6 @@
     aspect-ratio: 1.66;
     container-type: inline-size;
 }
-.device-hero > .device-frame {
-    width: 97%;
-}
 .device-slide {
     position: absolute;
     width: 55.5%;
@@ -130,8 +127,8 @@
     align-items: center;
     width: 100%;
     flex-shrink: 0;
-    gap: clamp(16px, 3cqw, 48px);
-    padding-block: clamp(16px, 3cqw, 48px);
+    gap: clamp(var(--space-16), round(3cqw, 8px), var(--space-48));
+    padding-block: clamp(var(--space-16), round(3cqw, 8px), var(--space-48));
     box-sizing: border-box;
 }
 .device-comparison > .reference-segment {
@@ -141,14 +138,9 @@
 }
 .device-comparison > .comparison-preview {
     align-self: center;
-    width: min(100%, 48cqw);
+    width: var(--grid-width-8);
     margin: 0;
     padding: 0;
-}
-@container casePage (max-width: 1199px) {
-    .device-comparison > .comparison-preview {
-        width: min(100%, 720px);
-    }
 }
 .device-comparison .device-display:focus-visible {
     outline-offset: 2px;

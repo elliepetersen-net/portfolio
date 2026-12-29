@@ -1,0 +1,161 @@
+/* Shared by all case studies, in both presentation and design views. */
+.reference-case {
+    --case-content-width: calc(100% - 2 * var(--figma-gutter));
+
+    /* Vertical rhythm of every case study. */
+    --case-header-gap: var(--space-40); /* section header to its content */
+    --case-subsection-gap: var(--space-24); /* before the next subsection */
+    --case-columns-gap: var(--space-40); /* between two-column subsections */
+    --case-text-gap: var(--space-16); /* headings and paragraphs */
+    --case-section-gap: clamp(
+        var(--space-32),
+        round(5cqw, 8px),
+        var(--space-64)
+    ); /* between sections */
+}
+
+/* Sections and text groups already space their children by --case-text-gap, so
+   headers and subsections only add the difference. */
+#canvas [data-flow] .reference-case-frame > div > h2:not(:last-child),
+#canvas [data-flow] .reference-case-frame .case-copy > h2 {
+    margin-bottom: calc(var(--case-header-gap) - var(--case-text-gap));
+}
+#canvas [data-flow] .reference-case-frame :not(h2) + h3[data-variant] {
+    margin-top: calc(var(--case-subsection-gap) - var(--case-text-gap));
+}
+/* The same distances when the content is the next block on the page. */
+#canvas [data-flow] .reference-case-frame > div:has(> h2:only-child) + * {
+    margin-top: calc(var(--case-header-gap) - var(--case-section-gap));
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > :is(
+        div:has(> h3:first-child),
+        div:has(> .case-copy:first-child > h3:first-child)
+    ) {
+    margin-top: calc(var(--case-subsection-gap) - var(--case-section-gap));
+}
+
+/* Two-column subsections in a row. */
+#canvas
+    .reference-case[data-flow]
+    .reference-case-frame
+    > div[data-case-layout="split"]
+    + div[data-case-layout="split"] {
+    margin-top: calc(var(--case-columns-gap) - var(--case-section-gap));
+}
+
+/* Cards belong to the text above them, so they follow it like a paragraph. */
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > [data-case-layout="reading"]
+    + .case-blocks[data-layout="cards"] {
+    margin-top: calc(var(--case-text-gap) - var(--case-section-gap));
+}
+
+#canvas [data-flow] .reference-case-frame > [data-case-layout="reading"] > * {
+    max-width: var(--text-width);
+}
+
+#canvas [data-flow] .reference-case-frame > [data-case-layout="split"] {
+    align-items: center;
+}
+/* Stacked on small screens, the text follows its artwork. */
+#canvas [data-flow] .reference-case-frame > [data-media="left"] {
+    row-gap: var(--case-subsection-gap);
+}
+#canvas [data-flow] [data-case-layout="split"] > .case-copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--case-text-gap);
+    width: 100%;
+    align-self: flex-start;
+}
+#canvas .case-copy > :is(h2, h3, p) {
+    margin: 0;
+    letter-spacing: normal;
+    text-wrap: pretty;
+}
+#canvas
+    [data-flow]
+    .reference-case-frame
+    > [data-case-layout="split"]
+    > :is(.device-frame, div:has(> .ref-4)) {
+    width: 100%;
+}
+#canvas [data-case-layout="split"] > p {
+    text-align: center;
+}
+
+#canvas [data-flow] .reference-case-frame > div > .case-artwork {
+    width: 100%;
+}
+.reference-case .case-artwork img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@container casePage (min-width: 981px) {
+    #canvas [data-flow] .reference-case-frame > [data-case-layout="split"] {
+        display: grid;
+        grid-template-columns: var(--grid-template);
+        column-gap: var(--grid-gap);
+        align-items: start;
+        justify-items: center;
+    }
+    /* The header keeps its own row, so both columns start level below it. */
+    #canvas
+        [data-flow]
+        .reference-case-frame
+        > :is([data-case-layout="split"], [data-case-layout="overview"])
+        > h2 {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+    #canvas [data-flow] [data-case-layout="split"] > .case-copy {
+        grid-column: var(--grid-wide-left);
+        width: calc(100% - var(--grid-inset));
+        justify-self: start;
+        align-self: start;
+    }
+    /* A caption stays directly under its artwork. */
+    #canvas
+        [data-flow]
+        .reference-case-frame
+        > [data-case-layout="split"]:has(> p) {
+        grid-template-rows: auto auto 1fr;
+    }
+    #canvas [data-flow] [data-case-layout="split"]:has(> p) > .case-copy {
+        grid-row-end: span 2;
+    }
+    #canvas
+        [data-flow]
+        .reference-case-frame
+        > [data-case-layout="split"]
+        > :not(.case-copy, h2) {
+        align-self: start;
+        grid-column: var(--grid-narrow-right);
+    }
+    /* Artwork on the left, centred against the text. */
+    #canvas
+        [data-flow]
+        .reference-case-frame
+        > [data-case-layout="split"][data-media="left"]
+        > :not(.case-copy, h2) {
+        grid-column: var(--grid-narrow-left);
+        justify-self: start;
+        align-self: center;
+        width: calc(100% - var(--grid-inset));
+    }
+    #canvas
+        [data-flow]
+        [data-case-layout="split"][data-media="left"]
+        > .case-copy {
+        grid-column: var(--grid-wide-right);
+        width: 100%;
+        align-self: center;
+    }
+}

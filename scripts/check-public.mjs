@@ -1,6 +1,7 @@
 import { readFile, readdir } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { profile } from "../src/data/profile.js";
+import { showSystemPage } from "../src/data/route-paths.js";
 const read = file => readFile("dist/" + file, "utf8");
 const plain = await read("llms.txt");
 assert.ok(plain.startsWith("\uFEFF# ") && plain.includes(profile.location), "Preserve the UTF-8 marker for plain text readers");
@@ -21,6 +22,10 @@ for (const path of paths) {
   }
 }
 for (const path of await readdir("dist", {recursive:true})) {
+  if (!showSystemPage) {
+    assert.doesNotMatch(path, /^system($|\/)/, "The hidden Ellie UI page was published");
+    if (/\.(html|txt|xml|js)$/.test(path)) assert.ok(!(await read(path)).includes("/system/"), path + " links to the hidden Ellie UI page");
+  }
   assert.doesNotMatch(path, /(^|\/)(AGENTS\.md|project-map\.json|README\.md|\.env|\.git)($|\/)/);
 }
 console.log("Checked " + paths.length + " static pages, JSON-LD, public summaries and documentation exclusions.");

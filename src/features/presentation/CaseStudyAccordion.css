@@ -1,0 +1,100 @@
+.case-accordion {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+.case-accordion > li {
+    padding-block: var(--space-8);
+}
+.case-accordion > li:not(:last-child) {
+    border-bottom: 1px solid var(--figma-border);
+}
+.case-accordion button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-16);
+    width: 100%;
+    margin: 0;
+    padding: var(--space-16) 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+}
+/* Keep the focus outline clear of the text below. */
+#canvas .case-accordion button:focus-visible {
+    outline-offset: 0;
+}
+.case-accordion .glyph-plus {
+    position: relative;
+    flex: none;
+    width: 24px;
+    height: 24px;
+}
+.case-accordion .glyph-plus::before,
+.case-accordion .glyph-plus::after {
+    content: "";
+    position: absolute;
+    inset: 11px 4px;
+    background: currentColor;
+}
+.case-accordion .glyph-plus::after {
+    rotate: 90deg;
+    transition: scale var(--motion-duration-fast) var(--motion-easing-standard);
+}
+.case-accordion [aria-expanded="true"] .glyph-plus::after {
+    scale: 0 1;
+}
+.case-accordion-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows var(--motion-duration-fast)
+        var(--motion-easing-standard);
+}
+.case-accordion-panel[data-open="true"] {
+    grid-template-rows: 1fr;
+}
+.case-accordion-panel > div {
+    display: grid;
+    gap: var(--space-16);
+    min-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity var(--motion-duration-fast)
+        var(--motion-easing-standard);
+}
+.case-accordion-panel[data-open="true"] > div {
+    opacity: 1;
+}
+.case-accordion-panel p:last-child {
+    padding-bottom: var(--space-16);
+}
+@container casePage (min-width: 1024px) {
+    #canvas [data-flow] .reference-case-frame > [data-case-layout="accordion"] {
+        display: grid;
+        grid-template-columns: var(--grid-template);
+        column-gap: var(--grid-gap);
+        align-items: first baseline;
+    }
+    #canvas [data-case-layout="accordion"] > h2 {
+        grid-column: var(--grid-narrow-left);
+        padding-inline-end: var(--grid-inset);
+    }
+    .case-accordion {
+        grid-column: var(--grid-wide-right);
+    }
+    /* Line the first topic up with the section heading. */
+    .case-accordion > li:first-child,
+    .case-accordion > li:first-child button {
+        padding-top: 0;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .case-accordion .glyph-plus::after {
+        transition: none;
+    }
+}

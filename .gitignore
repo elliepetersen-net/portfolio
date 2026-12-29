@@ -23,3 +23,5 @@ dist/
 
 # Test coverage
 coverage/
+# Local Claude instructions
+CLAUDE.local.md

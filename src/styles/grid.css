@@ -1,0 +1,43 @@
+/* The portfolio column grid. Change the gutter or the placements here and every
+   page follows, including the guide shown by "Show grid" in Design mode. */
+.figma-portfolio {
+    --grid-columns: 12;
+    --grid-gap: 16px;
+    --grid-template: repeat(var(--grid-columns), minmax(0, 1fr));
+
+    /* Two blocks side by side: artwork takes this many of the 12 columns and
+       text the rest. 6 is an even split. */
+    --grid-narrow: 6;
+    --grid-narrow-left: 1 / span var(--grid-narrow);
+    --grid-wide-right: calc(var(--grid-narrow) + 1) / -1;
+    --grid-wide-left: 1 / calc(-1 - var(--grid-narrow));
+    --grid-narrow-right: calc(-1 - var(--grid-narrow)) / -1;
+    /* Extra room beside the gutter, taken from the left block so that both
+       blocks still start on a column. */
+    --grid-inset: 32px;
+
+    /* Text with nothing beside it: how many of the 12 columns it fills. */
+    --text-columns: 10;
+    --text-width: calc(
+        (100% + var(--grid-gap)) * var(--text-columns) / 12 - var(--grid-gap)
+    );
+
+    /* Width of 8 columns, for centred media. */
+    --grid-width-8: calc((100% + var(--grid-gap)) * 8 / 12 - var(--grid-gap));
+}
+@container portfolioViewport (max-width: 980px) {
+    .figma-portfolio {
+        --grid-width-8: 100%;
+        --text-width: 100%;
+    }
+}
+@container portfolioViewport (max-width: 560px) {
+    .figma-portfolio {
+        --grid-columns: 4;
+        --grid-narrow-left: 1 / -1;
+        --grid-wide-right: 1 / -1;
+        --grid-wide-left: 1 / -1;
+        --grid-narrow-right: 1 / -1;
+        --grid-inset: 0px;
+    }
+}

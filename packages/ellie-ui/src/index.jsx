@@ -1,4 +1,6 @@
 import "./styles/index.css";
+export { spacing } from "./theme/spacing.js";
+export { typography, lineHeightPx } from "./theme/typography.js";
 
 export { ThemeProvider, useTheme } from "./theme/ThemeProvider.jsx";
 export {
@@ -6,29 +8,21 @@ export {
   defaults,
   resolveTokens,
   colourRatio,
-  liveKeys,
+  liveGroups,
   serializeCSS,
 } from "./theme/tokens.js";
 export {
   Button,
-  Link,
   Heading,
   Text,
-  Card,
-  Grid,
-  Metric,
-  Steps,
   Image,
-  Figure,
   Frame,
-  TokenValue,
   ToggleGroup,
   SelectField,
   PaletteSwatch,
-  Field,
   cx,
 } from "./components/index.jsx";
-export { portfolioColourRoles, portfolioCSSName, portfolioColourKeys } from "./theme/portfolio-foundations.js";
+export { portfolioColourRoles, portfolioCSSName } from "./theme/portfolio-foundations.js";
 export {
   PortfolioNavigation,
   PortfolioButton,

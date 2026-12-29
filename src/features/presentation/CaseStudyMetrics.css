@@ -1,0 +1,70 @@
+.case-blocks[data-layout="metrics"] {
+    --metric-duration: 900ms; /* one character rolling in */
+    --metric-stagger: 110ms; /* delay between characters */
+    --metric-gap: 800ms; /* delay between metrics */
+    --metric-easing: cubic-bezier(0.16, 1, 0.3, 1); /* fast start, no bounce */
+}
+.metric-value {
+    position: relative;
+    white-space: nowrap;
+}
+.metric-character {
+    display: inline-block;
+}
+/* The whole number for screen readers, which would spell out the characters. */
+.metric-spoken {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+/* As wide as its words, so the label slides in from its own edge. */
+#canvas .metric-label {
+    width: fit-content;
+    align-self: center;
+}
+
+/* Hidden only where the animation will run, so nothing is lost in print or with
+   reduced motion. */
+@media screen and (prefers-reduced-motion: no-preference) {
+    body:not(.reduce-motion)
+        [data-motion="waiting"]
+        :is(.metric-value, .metric-label) {
+        opacity: 0;
+    }
+    [data-motion="play"] .metric-character {
+        animation: metric-roll var(--metric-duration) var(--metric-easing)
+            calc(
+                var(--metric) * var(--metric-gap) + var(--character) *
+                    var(--metric-stagger)
+            )
+            backwards;
+    }
+    [data-motion="play"] .metric-label {
+        animation: metric-slide var(--metric-duration) var(--metric-easing)
+            calc(var(--metric) * var(--metric-gap)) backwards;
+    }
+}
+/* The clip moves against the text, so its edge stays still on the page. It sits
+   20% outside the line to leave room for the arrows. */
+@keyframes metric-roll {
+    from {
+        transform: translateY(120%);
+        clip-path: inset(-20% -20% 100%);
+    }
+    to {
+        transform: none;
+        clip-path: inset(-20%);
+    }
+}
+@keyframes metric-slide {
+    from {
+        transform: translateX(-100%);
+        clip-path: inset(0 0 0 100%);
+    }
+    to {
+        transform: none;
+        clip-path: inset(0);
+    }
+}
